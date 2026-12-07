@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 11 * * *"   # every day at 11:00 UTC
   workflow_dispatch:        # lets you run it any time from the Actions tab
+    inputs:
+      dry_run:
+        description: "Test only: print what would be found, save nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,9 +37,10 @@ jobs:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}       # optional
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }} # optional
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }} # optional: AI summaries
-        run: python -m radar.crawl
+        run: python -m radar.crawl ${{ inputs.dry_run && '--dry-run' || '' }}
 
       - name: Save results to the repo
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "research-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -43,6 +49,7 @@ jobs:
           git pull --rebase origin main && git push
 
       - name: Email digest (only if email secrets are set)
+        if: ${{ !inputs.dry_run }}
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}

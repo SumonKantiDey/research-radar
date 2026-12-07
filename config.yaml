@@ -116,6 +116,7 @@ sources:
   semantic_scholar: true
   openalex: true
   pubmed: true
+  acl_anthology: true   # checks the ACL Anthology daily for newly added papers
 
 # arXiv categories to include in the arXiv search.
 arxiv_categories: [cs.CL, cs.AI, cs.HC, cs.CY, cs.LG, cs.SD, eess.AS]

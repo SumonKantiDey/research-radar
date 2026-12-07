@@ -222,6 +222,69 @@ def fetch_pubmed(queries, days: int) -> list[dict]:
     return out
 
 
+ACL_URL = "https://aclanthology.org/anthology+abstracts.bib.gz"
+_BIB_FIELD = re.compile(r'(\w+)\s*=\s*(?:"((?:[^"\\]|\\.)*?)"|\{((?:[^{}]|\{[^{}]*\})*)\}|(\w+))\s*,?\s*(?=\n\s*\w+\s*=|\n?\s*\}\s*$)', re.S)
+_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug",
+                                       "sep", "oct", "nov", "dec"], 1)}
+
+
+def _bib_clean(v: str) -> str:
+    v = re.sub(r"\\[a-zA-Z]+\s*", "", v or "")
+    return re.sub(r"\s+", " ", v.replace("{", "").replace("}", "").replace("``", '"').replace("''", '"')).strip()
+
+
+def parse_bib(text: str):
+    for chunk in re.split(r"\n(?=@)", text):
+        m = re.match(r"@(\w+)\{([^,]+),", chunk)
+        if not m or m.group(1).lower() in ("proceedings", "book", "string"):
+            continue
+        f = {k.lower(): (q or b or w)
+             for k, q, b, w in _BIB_FIELD.findall(chunk)}
+        yield f
+
+
+def fetch_acl(state: Path, preview: bool) -> list[dict]:
+    """New papers added to the ACL Anthology since the last run.
+
+    The Anthology has no search API, so we download its full bibliography (with abstracts)
+    and keep a list of paper IDs we've already seen. The very first run only records the
+    IDs (so you aren't flooded with the whole back catalogue). With preview=True (dry run)
+    and no saved state, this year's papers are scored instead so you can see it working.
+    """
+    import gzip
+    r = get(ACL_URL, tries=2)
+    if not r:
+        return []
+    text = gzip.decompress(r.content).decode("utf-8", "replace")
+    known = set(state.read_text().split()) if state.exists() else None
+    year = str(dt.date.today().year)
+    out, ids = [], []
+    for f in parse_bib(text):
+        url = (f.get("url") or "").strip()
+        pid = url.rstrip("/").rsplit("/", 1)[-1]
+        if not pid or not f.get("title"):
+            continue
+        ids.append(pid)
+        if known is None and not (preview and f.get("year") == year):
+            continue
+        if known is not None and pid in known:
+            continue
+        mon = _MONTHS.get((f.get("month") or "")[:3].lower())
+        out.append(_paper(
+            title=_bib_clean(f["title"]), abstract=_bib_clean(f.get("abstract", "")),
+            authors=[_bib_clean(a) for a in re.split(r"\s+and\s+", f.get("author", "")) if a.strip()],
+            date=f"{f.get('year', '')}-{mon:02d}" if mon else f.get("year", ""),
+            venue=_bib_clean(f.get("booktitle") or f.get("journal") or "ACL Anthology"),
+            url=url, pdf=url.rstrip("/") + ".pdf", doi=(f.get("doi") or "").lower(),
+            source="ACL Anthology"))
+    log(f"  ACL Anthology: {len(ids)} papers in the bibliography, "
+        f"{'first run, recording them' if known is None else f'{len(out)} new since last run'}")
+    if not preview:
+        state.parent.mkdir(parents=True, exist_ok=True)
+        state.write_text("\n".join(sorted(set(ids))) + "\n")
+    return out
+
+
 # ----------------------------------------------------------------- scoring
 
 def norm_title(t: str) -> str:
@@ -316,6 +379,7 @@ def main() -> int:
         ("semantic_scholar", lambda: fetch_semantic_scholar(queries, since)),
         ("openalex", lambda: fetch_openalex(queries, since)),
         ("pubmed", lambda: fetch_pubmed(queries, days)),
+        ("acl_anthology", lambda: fetch_acl(ROOT / "data" / "acl_seen.txt", args.dry_run)),
     ]
     counts = {}
     for name, fn in fetchers:
