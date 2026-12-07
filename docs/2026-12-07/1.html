@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transformation-aware residual correction for mental health signal detection in low-resource language</title><style>
+:root{--fg:#1b1f2a;--muted:#6b7280;--line:#e5e7eb;--accent:#2b59c3;--bar:#1f3b7a;--bg:#f2f2ee;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa2b1;--line:#2a2f3a;--accent:#8fb0ff;--bar:#1a2a50;--bg:#0d0f13;--card:#171a21}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 Verdana,Geneva,system-ui,sans-serif;color:var(--fg);background:var(--bg)}
+.wrap{max-width:900px;margin:0 auto;background:var(--card);min-height:100vh}
+header{background:var(--bar);color:#fff;padding:8px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+header a{color:#fff;text-decoration:none}header .brand{font-weight:700}
+header .crumb{opacity:.85;font-size:.9rem}
+main{padding:10px 14px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+ol.list{margin:0;padding:0 0 0 2.4em}
+ol.list li{padding:6px 0 7px}
+ol.list li::marker{color:var(--muted)}
+.t{color:var(--fg);font-size:1rem}.t:visited{color:var(--muted)}
+.dom{color:var(--muted);font-size:.8rem}
+.sub{color:var(--muted);font-size:.78rem;margin-top:2px}
+.sub a{color:var(--muted)}
+table.days{border-collapse:collapse;width:100%}
+table.days td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.days .d{white-space:nowrap;font-weight:600}
+table.days .n{white-space:nowrap;color:var(--muted);text-align:right}
+table.days .top{color:var(--muted);font-size:.85rem}
+h1{font-size:1.25rem;line-height:1.35;margin:10px 0 6px}
+.meta{color:var(--muted);font-size:.85rem;margin-bottom:12px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.btn{border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:.9rem}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+section{margin:0 0 18px}section h2{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.why{border-left:3px solid var(--accent);padding-left:10px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 4px 0 0;color:var(--muted)}
+nav.pn{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:24px;font-size:.9rem}
+input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg);font:inherit;margin:4px 0 10px}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../index.html">Research Radar</a><span class="crumb">› <a href="index.html">Mon, Dec 7 2026</a> › #1</span></header>
+<main><h1>Transformation-aware residual correction for mental health signal detection in low-resource language</h1><div class="meta">Deivanai Gurusamy, Midhunchakkaravarthy Janarthanan · Frontiers in Artificial Intelligence · 2026-12-04</div><div class="btns"><a class="btn primary" href="https://doi.org/10.3389/frai.2026.1983252" target="_blank" rel="noopener">Source page</a><a class="btn" href="https://scholar.google.com/scholar?q=Transformation-aware+residual+correction+for+mental+health+signal+detection+in+low-resource+language" target="_blank" rel="noopener">Google Scholar</a></div><section><h2>Summary (from the abstract)</h2><p>Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 ± 0.0089 and 0.7975 ± 0.0108, respectively; neither exactly reproduced the original method.</p></section><section><h2>Why it matters for your benchmarking</h2><p class="why">Touches on multilingual, benchmark/dataset, health.</p></section><section><h2>Abstract</h2><p>Introduction Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. However, many methods treat each text independently and provide limited evidence that predictions remain stable when the same content is expressed in different linguistic forms. This challenge matters especially in multilingual and code-mixed settings involving Tamil, English, Tanglish, and orthographic variation. This study introduces Transformation-Aware Residual Correction for Mental Health (TARC-MH), a framework investigating whether linguistic-form variation can inform prediction correction in four-class classification (Anxiety, Depression, Stress, and Neutral). Methods TARC-MH uses a multi-objective design combining classification with auxiliary objectives for form identification, representation correction, prediction preservation, and residual separation. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Results Across the evaluated configurations, XLM-R with contrastive/alignment achieved the highest mean Macro-F1 overall (0.8145 ± 0.0123), while variation-aware residual correction achieved the highest mean Macro-F1 among residual-correction configurations (0.8111 ± 0.0079). TARC-MH achieved 0.8083 ± 0.0033; adjusted comparisons did not establish a statistically significant advantage over variation-aware residual correction. A five-seed intervention audit recorded 59 incorrect-to-correct and 46 correct-to-incorrect transitions, plus five additional changes that remained incorrect. The net gain was 13 correct decisions, but the aggregate improvement was not statistically significant. Across 45 sensitivity-analysis runs, reducing the preservation-loss weight from 0.10 to 0.05 yielded the highest numerical Macro-F1 (0.8160 ± 0.0035), although the improvement was not significant after Holm correction. Comparisons did not establish a significant incremental benefit from task conditioning or adaptive gating. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 ± 0.0089 and 0.7975 ± 0.0108, respectively; neither exactly reproduced the original method. External evaluation on 849 naturally occurring Tamil records achieved a mean Macro-F1 of 79.97% ± 1.51%. The source-provided labels were not independently re-annotated, and complete record-level overlap was not established. Discussion Overall, the findings do not establish TARC-MH’s superiority but provide a controlled assessment of linguistic-form robustness and identify decision-level correction as requiring further investigation.</p></section><section><h2>Why it was picked</h2><p>Score 49.0 · found via OpenAlex</p><span class="tag">benchmark</span><span class="tag">correction</span><span class="tag">evaluation</span><span class="tag">low-resource</span><span class="tag">mental health</span><span class="tag">multilingual</span><span class="tag">test set</span></section><nav class="pn"><span></span><a href="index.html">all 40 papers</a><a href="2.html">next →</a></nav></main></div><script>const q=document.getElementById('q');q&&q.addEventListener('input',()=>{const v=q.value.toLowerCase();
+document.querySelectorAll('[data-f]').forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(v)?'':'none'})})</script></body></html>

@@ -6,7 +6,7 @@
 Deivanai Gurusamy, Midhunchakkaravarthy Janarthanan · Frontiers in Artificial Intelligence · 2026-12-04  
 Score 49.0 · matched: benchmark, correction, evaluation, low-resource, mental health, multilingual, test set · via OpenAlex
 
-**Summary:** Introduction Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 ± 0.0089 and 0.7975 ± 0.0108, respectively; neither exactly reproduced the original method.
+**Summary:** Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 ± 0.0089 and 0.7975 ± 0.0108, respectively; neither exactly reproduced the original method.
 
 **Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, health.
 
@@ -22,7 +22,7 @@ Score 48.0 · matched: annotation, bengali, evaluation, healthcare, multilingual
 Dong Whi Yoo, Avani Lalka, Jyothsna Peddi, Hea‐Won Kim et al. · JMIR Mental Health · 2026-12-04  
 Score 45.0 · matched: benchmark, clinical, evaluation, harm, interpretability, patient, safety, speech · via OpenAlex, PubMed
 
-**Summary:** Background: In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability.
+**Summary:** In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability.
 
 **Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, health.
 
@@ -46,7 +46,7 @@ Score 42.0 · matched: benchmark, chatbot, clinical, harm, patient, safety · vi
 Julianna C. Comstock Smeltzer, Grace M. Pope, Adrianna C. Shembel, Laura E. Toles · Journal of speech, language, and hearing research : JSLHR · 2026-12-04  
 Score 40.0 · matched: evaluation, patient, speech, trustworthy, voice · via OpenAlex, PubMed
 
-**Summary:** PURPOSE: Interoception refers to how individuals perceive and interpret signals arising from within the body, and interoceptive sensibility represents the individual's self-reported tendency to attend to these signals.
+**Summary:** Interoception refers to how individuals perceive and interpret signals arising from within the body, and interoceptive sensibility represents the individual's self-reported tendency to attend to these signals.
 
 **Why it matters for your benchmarking:** Touches on voice/speech, health.
 
@@ -54,7 +54,7 @@ Score 40.0 · matched: evaluation, patient, speech, trustworthy, voice · via Op
 Julie Vignato, Andrew Dallas Boyd, Karen Dunn Lopez, Sukhwindar S Ajimal et al. · JMIR research protocols · 2026-12-04  
 Score 40.0 · matched: annotation, clinical, evaluation, human-in-the-loop, patient, speech · via OpenAlex, PubMed
 
-**Summary:** BACKGROUND: The volume and richness of electronic health record (EHR) data makes it time-consuming for clinicians to develop a comprehensive understanding of patients' relevant history and overall clinical situation. METHODS: A multiple-methods research design was used, comprising three iterative phases: (1) project infrastructure (establishment of a secure multisite research data environment and a multidisciplinary team with more than 100 members, organized into discipline-specific clinical teams and cross-cutting patient population teams [NICU and adult falls]); (2) clinical data curation …
+**Summary:** The volume and richness of electronic health record (EHR) data makes it time-consuming for clinicians to develop a comprehensive understanding of patients' relevant history and overall clinical situation. METHODS: A multiple-methods research design was used, comprising three iterative phases: (1) project infrastructure (establishment of a secure multisite research data environment and a multidisciplinary team with more than 100 members, organized into discipline-specific clinical teams and cross-cutting patient population teams [NICU and adult falls]); (2) clinical data curation (involving …
 
 **Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, human/stakeholder eval, health.
 
@@ -86,7 +86,7 @@ Score 39.0 · matched: human-in-the-loop, multilingual, patient, speech, voice �
 Hanumanth Sastry Sistla · Open Science Framework · 2026-12-05  
 Score 39.0 · matched: clinical, evaluation, fairness, healthcare, mental health, patient, privacy, safety · via OpenAlex
 
-**Summary:** Background and Rationale Generative Artificial Intelligence (GenAI), particularly Large Language Models (LLMs), transformer-based architectures and multimodal generative models, is creating new opportunities for applications in psychiatry and mental healthcare.
+**Summary:** and Rationale Generative Artificial Intelligence (GenAI), particularly Large Language Models (LLMs), transformer-based architectures and multimodal generative models, is creating new opportunities for applications in psychiatry and mental healthcare.
 
 **Why it matters for your benchmarking:** Touches on voice/speech, health.
 
@@ -118,7 +118,7 @@ Score 35.0 · matched: clinical, speech, spoken, voice · via OpenAlex
 Abdulbasit Seid, Kalkidan Hassen Abate, Tesfaye Regassa Feyissa, Tadesse Tolossa et al. · Journal of Family Violence · 2026-12-04  
 Score 34.0 · matched: cultural, culturally, intimate partner violence, safety, sensitive · via OpenAlex
 
-**Summary:** Purpose Migrant women face multiple challenges in disclosing intimate partner violence and accessing related services.
+**Summary:** Migrant women face multiple challenges in disclosing intimate partner violence and accessing related services.
 
 **Why it matters for your benchmarking:** Touches on SRH/IPV.
 
@@ -166,7 +166,7 @@ Score 33.0 · matched: community-based, culturally, healthcare, lived experience
 Xinyi Bian, Yu Zhu, Jinao Zhang · Frontiers in Public Health · 2026-12-04  
 Score 32.0 · matched: evaluating, evaluation, health information, speech · via OpenAlex
 
-**Summary:** Background Older adults now ask health-related questions to conversational artificial intelligence (AI).
+**Summary:** Older adults now ask health-related questions to conversational artificial intelligence (AI).
 
 **Why it matters for your benchmarking:** Touches on voice/speech, human/stakeholder eval, health.
 
@@ -182,7 +182,7 @@ Score 32.0 · matched: hiv, privacy, public health · via OpenAlex
 Leanna Marderian Wise, Alexa Montes De Oca, M T Delgado, Andrew Ramirez et al. · Arthritis Care & Research · 2026-12-04  
 Score 32.0 · matched: clinical, contraception, patient, reproductive health, safety · via OpenAlex
 
-**Summary:** OBJECTIVE: Systemic lupus erythematosus (SLE) disproportionately affects women of reproductive age, making pregnancy timing and contraception use central to care.
+**Summary:** Systemic lupus erythematosus (SLE) disproportionately affects women of reproductive age, making pregnancy timing and contraception use central to care.
 
 **Why it matters for your benchmarking:** Touches on human/stakeholder eval, health, SRH/IPV.
 
@@ -212,7 +212,7 @@ Score 31.0 · matched: cultural, culturally, mental health, sensitive · via Ope
 
 ### 27. [Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech](https://arxiv.org/abs/2612.07578)
 Haoyu Zhang, Jiajun Deng, Zongxian Yang, Yulong Chen et al. · arXiv · 2026-12-04  
-Score 30.0 · matched: benchmark, speech, spoken · via arXiv
+Score 30.0 · matched: benchmark, speech, spoken · via arXiv · [PDF](https://arxiv.org/pdf/2612.07578)
 
 **Summary:** Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing …
 

@@ -70,7 +70,7 @@ def _get(url, params, headers, tries):
 
 def _paper(**kw) -> dict:
     base = dict(title="", abstract="", authors=[], date="", venue="", url="",
-                doi="", arxiv_id="", source="")
+                doi="", arxiv_id="", pdf="", source="")
     base.update(kw)
     base["title"] = re.sub(r"\s+", " ", base["title"] or "").strip()
     base["abstract"] = re.sub(r"\s+", " ", base["abstract"] or "").strip()
@@ -102,6 +102,7 @@ def fetch_arxiv(queries, since: dt.date, cats) -> list[dict]:
                 authors=[a.findtext("a:name", "", ns) for a in e.findall("a:author", ns)],
                 date=(e.findtext("a:published", "", ns) or "")[:10],
                 venue="arXiv", url=f"https://arxiv.org/abs/{aid}", arxiv_id=aid,
+                pdf=f"https://arxiv.org/pdf/{aid}",
                 source="arXiv"))
     return out
 
@@ -119,7 +120,7 @@ def fetch_semantic_scholar(queries, since: dt.date) -> list[dict]:
         r = get("https://api.semanticscholar.org/graph/v1/paper/search",
                 {"query": q, "limit": 100,
                  "publicationDateOrYear": f"{since.isoformat()}:",
-                 "fields": "title,abstract,authors,publicationDate,venue,url,externalIds"},
+                 "fields": "title,abstract,authors,publicationDate,venue,url,externalIds,openAccessPdf"},
                 headers=headers)
         time.sleep(1.2 if key else 3.5)
         if not r:
@@ -131,7 +132,8 @@ def fetch_semantic_scholar(queries, since: dt.date) -> list[dict]:
                 authors=[a.get("name", "") for a in p.get("authors") or []],
                 date=p.get("publicationDate") or "", venue=p.get("venue") or "",
                 url=p.get("url") or "", doi=(ext.get("DOI") or "").lower(),
-                arxiv_id=ext.get("ArXiv") or "", source="Semantic Scholar"))
+                arxiv_id=ext.get("ArXiv") or "",
+                pdf=((p.get("openAccessPdf") or {}).get("url") or ""), source="Semantic Scholar"))
     return out
 
 
@@ -162,6 +164,7 @@ def fetch_openalex(queries, since: dt.date) -> list[dict]:
             doi = (w.get("doi") or "").replace("https://doi.org/", "").lower()
             loc = (w.get("primary_location") or {})
             src = (loc.get("source") or {})
+            pdf = ((w.get("best_oa_location") or {}).get("pdf_url") or loc.get("pdf_url") or "")
             out.append(_paper(
                 title=w.get("title") or w.get("display_name"),
                 abstract=_openalex_abstract(w.get("abstract_inverted_index")),
@@ -169,7 +172,7 @@ def fetch_openalex(queries, since: dt.date) -> list[dict]:
                          for a in w.get("authorships") or []],
                 date=w.get("publication_date") or "", venue=src.get("display_name") or "",
                 url=(f"https://doi.org/{doi}" if doi else loc.get("landing_page_url") or w.get("id")),
-                doi=doi, source="OpenAlex"))
+                doi=doi, pdf=pdf, source="OpenAlex"))
     return out
 
 
@@ -204,13 +207,17 @@ def fetch_pubmed(queries, days: int) -> list[dict]:
             authors = [f"{au.findtext('ForeName', '')} {au.findtext('LastName', '')}".strip()
                        for au in a.findall(".//Author")]
             doi = ""
+            pmc = ""
             for aid in art.findall(".//ArticleId"):
                 if aid.get("IdType") == "doi":
                     doi = (aid.text or "").lower()
+                if aid.get("IdType") == "pmc":
+                    pmc = aid.text or ""
             y = a.findtext(".//PubDate/Year") or ""
             out.append(_paper(title=title, abstract=abstract, authors=authors, date=y,
                               venue=a.findtext(".//Journal/Title", "") or "PubMed",
                               url=f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", doi=doi,
+                              pdf=(f"https://pmc.ncbi.nlm.nih.gov/articles/{pmc}/pdf/" if pmc else ""),
                               source="PubMed"))
     return out
 
@@ -278,7 +285,7 @@ def merge(papers: list[dict]) -> list[dict]:
         else:
             if p["source"] not in found["sources"]:
                 found["sources"].append(p["source"])
-            for f in ("abstract", "doi", "arxiv_id", "venue", "date"):
+            for f in ("abstract", "doi", "arxiv_id", "venue", "date", "pdf"):
                 if len(p[f] or "") > len(found[f] or ""):
                     found[f] = p[f]
             if not found["authors"]:
