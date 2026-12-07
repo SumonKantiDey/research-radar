@@ -1,0 +1,93 @@
+# Research Radar configuration
+# Edit this file on GitHub (pencil icon) to change what the daily crawler looks for.
+# Changes take effect at the next daily run.
+
+# How many days back to look each run (a little overlap is fine; duplicates are removed).
+lookback_days: 3
+
+# Papers scoring below this are dropped. Raise it if the digest is noisy, lower it if it's too thin.
+min_score: 6
+
+# Maximum papers shown in one daily digest.
+max_papers: 40
+
+# Search queries sent to the paper APIs. Keep each one short (2 to 6 words).
+queries:
+  - health chatbot evaluation
+  - conversational agent health
+  - large language model health question answering
+  - sexual and reproductive health chatbot
+  - reproductive health large language model
+  - intimate partner violence artificial intelligence
+  - domestic violence chatbot
+  - LLM-as-a-judge evaluation
+  - multilingual LLM evaluation
+  - low-resource language large language model
+  - speech language model evaluation
+  - voice assistant health
+  - participatory AI community
+  - annotator disagreement
+  - human feedback expert correction LLM
+  - medical LLM safety evaluation
+
+# Scoring. Each group has a weight and a list of terms.
+# A term found in the title counts double. A paper that matches BOTH a "context"
+# group and a "method" group gets the combo_bonus.
+groups:
+  srh_ipv:
+    kind: context
+    weight: 4
+    terms: [sexual health, reproductive health, sexual and reproductive, contraception,
+            abortion, family planning, maternal health, menstrual, hiv, sti, sexually transmitted,
+            intimate partner violence, domestic violence, gender-based violence, sexual violence,
+            sexual assault, srh, ipv]
+  health_conversational:
+    kind: context
+    weight: 3
+    terms: [health chatbot, medical chatbot, health conversational, conversational agent,
+            chatbot, health question, medical question, patient, clinical, healthcare,
+            health information, mental health, public health, health advice]
+  llm_judge_eval:
+    kind: method
+    weight: 3
+    terms: [llm-as-a-judge, llm as a judge, llm-as-judge, llm judge, automatic evaluation,
+            evaluation framework, benchmark, rubric, human evaluation, model-based evaluation,
+            evaluator, judge model]
+  multilingual_voice:
+    kind: method
+    weight: 3
+    terms: [multilingual, low-resource, low resource language, cross-lingual, code-switching,
+            african languages, indic, bangla, bengali, hindi, swahili, speech, voice, spoken,
+            speech language model, audio language model, asr, text-to-speech]
+  representation:
+    kind: method
+    weight: 3
+    terms: [participatory, community-centered, community-based, stakeholder, annotator disagreement,
+            disagreement, pluralistic, perspectivism, lived experience, cultural, culturally,
+            community values, annotation]
+  understanding_correction:
+    kind: method
+    weight: 2
+    terms: [expert feedback, expert correction, human-in-the-loop, human in the loop,
+            interpretability, model editing, steering, context understanding, correction,
+            clinician feedback]
+  trust_safety:
+    kind: method
+    weight: 2
+    terms: [trustworthy, safety, harm, misinformation, hallucination, bias, fairness,
+            sensitive, stigma, privacy]
+
+combo_bonus: 5
+
+# Terms that push a paper down (for example, off-topic uses of "voice").
+negative_terms: [protein, molecule, robot locomotion, autonomous driving, stock price]
+negative_weight: 4
+
+sources:
+  arxiv: true
+  semantic_scholar: true
+  openalex: true
+  pubmed: true
+
+# arXiv categories to include in the arXiv search.
+arxiv_categories: [cs.CL, cs.AI, cs.HC, cs.CY, cs.LG, cs.SD, eess.AS]

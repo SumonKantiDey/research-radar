@@ -1,0 +1,52 @@
+name: Daily research digest
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # every day at 11:00 UTC
+  workflow_dispatch:        # lets you run it any time from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Crawl and build digest
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}           # optional
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}       # optional
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }} # optional
+        run: python -m radar.crawl
+
+      - name: Save results to the repo
+        run: |
+          git config user.name "research-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data digests docs LATEST.md
+          git diff --cached --quiet || git commit -m "Digest $(date -u +%F)"
+          git push
+
+      - name: Email digest (only if email secrets are set)
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m radar.email_digest
