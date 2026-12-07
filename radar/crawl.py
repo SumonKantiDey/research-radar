@@ -18,7 +18,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from radar import render
+from radar import render, summarize
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "research-radar/1.0 (daily paper digest; GitHub Actions)"
@@ -234,6 +234,11 @@ def score(p: dict, cfg: dict) -> tuple[float, list[str]]:
             kinds.add(g.get("kind", "method"))
     if {"context", "method"} <= kinds:
         total += cfg.get("combo_bonus", 0)
+    focus = cfg.get("focus") or {}
+    f_hits = [t for t in focus.get("terms", []) if _count(t, title + " " + abstract)]
+    if f_hits:
+        total += focus.get("weight", 5) * min(len(f_hits), 3)
+        hits += f_hits
     for t in cfg.get("negative_terms", []):
         if _count(t, title + " " + abstract):
             total -= cfg.get("negative_weight", 4)
@@ -323,6 +328,8 @@ def main() -> int:
         for p in fresh:
             print(f"{p['score']:5.1f}  {p['title'][:110]}  [{', '.join(p['sources'])}]")
         return 0
+
+    summarize.add_summaries(fresh, cfg)
 
     for p in fresh:
         for k in keys_for(p):

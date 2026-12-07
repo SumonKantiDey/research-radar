@@ -28,6 +28,8 @@ Open [`config.yaml`](config.yaml) on GitHub, click the pencil icon, edit, and co
 - `queries`: what is searched in each API.
 - `groups`: terms used for scoring. Words in the title count double. A paper matching both
   a health/violence *context* and a *method* topic gets a bonus.
+- `focus`: your current priority (now: text and voice benchmarking). Matching papers rank higher.
+- `summaries.research_focus`: tells the summarizer what to emphasize.
 - `min_score`: raise it if the digest is noisy, lower it if it's thin.
 
 ## Optional extras (Settings → Secrets and variables → Actions → New repository secret)
@@ -35,6 +37,7 @@ Open [`config.yaml`](config.yaml) on GitHub, click the pencil icon, edit, and co
 | Secret | What it does |
 |---|---|
 | `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_TO` | Emails each digest. For Gmail, use a 16-character [app password](https://myaccount.google.com/apppasswords). |
+| `ANTHROPIC_API_KEY` | **AI summaries.** Each paper gets a 2-3 sentence summary plus a line on why it matters for your text/voice benchmarking. Get a key at [platform.claude.com](https://platform.claude.com/settings/keys) (needs a few dollars of credit; roughly $5-10/month at 40 papers/day). Without it, summaries are pulled from the abstract. |
 | `S2_API_KEY` | Free Semantic Scholar key, fewer rate-limit misses. |
 | `NCBI_API_KEY` | Free PubMed key, faster. |
 | `OPENALEX_MAILTO` | Any email address, puts you in OpenAlex's faster "polite pool". |

@@ -29,8 +29,12 @@ def markdown(day: dict) -> str:
             meta = " · ".join(x for x in [_authors(p), p.get("venue"), p.get("date")] if x)
             lines.append(f"{meta}  ")
             lines.append(f"Score {p['score']} · matched: {', '.join(p['matched'][:8])} · via {', '.join(p['sources'])}")
-            if p.get("abstract"):
+            if p.get("summary"):
+                lines += ["", f"**Summary:** {p['summary']}"]
+            elif p.get("abstract"):
                 lines += ["", f"> {_snippet(p['abstract'])}"]
+            if p.get("why"):
+                lines += ["", f"**Why it matters for your benchmarking:** {p['why']}"]
             lines.append("")
     return "\n".join(lines) + "\n"
 
@@ -46,6 +50,8 @@ article{border-top:1px solid var(--line);padding:18px 0}
 article h2{font-size:1.06rem;margin:0 0 4px;line-height:1.35}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .meta{color:var(--muted);font-size:.88rem}.abs{margin:8px 0 6px;font-size:.95rem}
 .tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 4px 0 0;color:var(--muted)}
+.why{margin:4px 0 6px;font-size:.92rem;border-left:3px solid var(--accent);padding-left:10px}
+details{font-size:.88rem;color:var(--muted);margin-bottom:4px}
 .score{float:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem}
 nav.archive{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;font-size:.92rem}
 nav.archive a{margin-right:12px;white-space:nowrap}
@@ -67,7 +73,11 @@ def page(day: dict, archive: list[str], is_index: bool) -> str:
             f'<article><span class="score">{p["score"]}</span>'
             f'<h2><a href="{e(p["url"])}" target="_blank" rel="noopener">{e(p["title"])}</a></h2>'
             f'<div class="meta">{meta} · via {e(", ".join(p["sources"]))}</div>'
-            f'<p class="abs">{e(_snippet(p.get("abstract", "")))}</p>{tags}</article>')
+            f'<p class="abs">{e(p.get("summary") or _snippet(p.get("abstract", "")))}</p>'
+            + (f'<p class="why"><strong>Why it matters:</strong> {e(p["why"])}</p>' if p.get("why") else "")
+            + (f'<details><summary>Abstract</summary><p class="abs">{e(p["abstract"])}</p></details>'
+               if p.get("summary") and p.get("abstract") else "")
+            + f'{tags}</article>')
     body = "\n".join(arts) or "<p>No new relevant papers today.</p>"
     prefix = "days/" if is_index else ""
     links = " ".join(f'<a href="{prefix}{d}.html">{d}</a>' for d in archive[:60])

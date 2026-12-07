@@ -29,6 +29,11 @@ queries:
   - annotator disagreement
   - human feedback expert correction LLM
   - medical LLM safety evaluation
+  - speech benchmark large language model
+  - spoken language model benchmark
+  - voice assistant evaluation benchmark
+  - multilingual benchmark large language models
+  - text and speech evaluation LLM
 
 # Scoring. Each group has a weight and a list of terms.
 # A term found in the title counts double. A paper that matches BOTH a "context"
@@ -78,6 +83,25 @@ groups:
             sensitive, stigma, privacy]
 
 combo_bonus: 5
+
+# Current focus: benchmarking text and voice systems. Papers matching these terms get
+# extra points so they rise to the top. Change or empty this list when your focus moves.
+focus:
+  weight: 5
+  terms: [benchmark, benchmarking, evaluation, evaluating, leaderboard, test set,
+          speech, voice, spoken, audio, asr, multilingual, low-resource,
+          llm-as-a-judge, llm as a judge, llm judge, human evaluation, rubric]
+
+# Summaries. With an ANTHROPIC_API_KEY repo secret, each paper gets a short AI summary
+# slanted toward your benchmarking work. Without it, a summary is pulled from the abstract.
+summaries:
+  model: claude-opus-5-5
+  research_focus: >
+    I am a PhD researcher building trustworthy conversational AI for sensitive health
+    contexts (sexual and reproductive health now, intimate partner violence next).
+    I am currently benchmarking multilingual TEXT and VOICE systems, including
+    LLM-as-a-judge evaluation, and care about community/stakeholder judgments in
+    evaluation data and expert correction of model outputs.
 
 # Terms that push a paper down (for example, off-topic uses of "voice").
 negative_terms: [protein, molecule, robot locomotion, autonomous driving, stock price]
