@@ -415,7 +415,14 @@ def main() -> int:
             p["score"], p["matched"] = round(s, 1), hits
             fresh.append(p)
     fresh.sort(key=lambda p: -p["score"])
-    fresh = fresh[: int(cfg.get("max_papers", 40))]
+    caps, used, capped = cfg.get("source_caps") or {}, {}, []
+    for p in fresh:  # keep one bulk source (e.g. a whole conference landing at once) from crowding out the rest
+        src = p["sources"][0] if len(p["sources"]) == 1 else None
+        if src in caps and used.get(src, 0) >= caps[src]:
+            continue
+        used[src] = used.get(src, 0) + 1
+        capped.append(p)
+    fresh = capped[: int(cfg.get("max_papers", 40))]
 
     log(f"{len(raw)} raw, {len(papers)} unique, {len(fresh)} new and relevant")
 
