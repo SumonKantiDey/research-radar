@@ -298,7 +298,7 @@ Score 28.0 · matched: annotation, clinical, hallucination, medical question, pa
 
 **Why it matters for your benchmarking:** Touches on benchmark/dataset, human/stakeholder eval, health.
 
-### 38. [Low] [A Systematic Review of Artificial Intelligence and Machine Learning Approaches for Anomaly Detection in Marathi Text: Methods, Datasets, Challenges, And Future Directions](https://doi.org/10.64643/ijirt211668)
+### 38. [Medium] [A Systematic Review of Artificial Intelligence and Machine Learning Approaches for Anomaly Detection in Marathi Text: Methods, Datasets, Challenges, And Future Directions](https://doi.org/10.64643/ijirt211668)
 Asst. Prof. Shraddha Dnyaneshwar Gawali, Asst. Prof. Vaishali Balasaheb Gaikwad · International Journal of Innovative Research in Technology · 2026-12-05  
 Score 28.0 · matched: benchmark, evaluation, fairness, hindi, misinformation, speech · via OpenAlex
 

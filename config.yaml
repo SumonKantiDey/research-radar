@@ -9,11 +9,11 @@ lookback_days: 3
 min_score: 6
 
 # Maximum papers saved per day.
-max_papers: 40
+max_papers: 60
 
 # How many papers the website shows by default (HIGH first, then MEDIUM). LOW papers and
 # the rest are behind the "show all" tick box, to keep each day short.
-show_top: 15
+show_top: 20
 
 # Search queries sent to the paper APIs. Keep each one short (2 to 6 words).
 queries:
@@ -37,7 +37,79 @@ queries:
   - spoken language model benchmark
   - voice assistant evaluation benchmark
   - multilingual benchmark large language models
+  # ---- Research line 1: trustworthy health conversational AI / benchmarking ----
   - text and speech evaluation LLM
+
+  # ---- Research line 2: multilingual interpretability (your phrases) ----
+  # 1. Do LLMs think in English / latent language
+  - latent language multilingual LLM
+  - do multilingual LLMs think in English
+  - English pivot language LLM
+  - logit lens multilingual
+  - tuned lens multilingual
+  - semantic hub hypothesis
+  - language-agnostic representation LLM
+  - shared multilingual representation space middle layers
+  - cross-lingual representation alignment LLM
+  - concept space multilingual transformer
+  # 2. Layer-wise multilingual processing
+  - layer-wise cross-lingual similarity LLM
+  - multilingual representation trajectory layers
+  - language-specific layers multilingual LLM
+  - output language control layers
+  - cross-layer transcoder multilingual
+  - mechanistic interpretability multilingual
+  - activation patching cross-lingual
+  - centered kernel alignment multilingual
+  # 3. Language-specific neurons and features
+  - language-specific neurons LLM
+  - language activation probability entropy
+  - language neurons steering
+  - language-specific features sparse autoencoder multilingual
+  - language subspace ablation
+  # 4. Indic, romanized, code-mixed
+  - Indic LLM interpretability
+  - Hindi LLM internal representation
+  - Marathi language model
+  - latent romanization
+  - romanized Hindi LLM
+  - transliteration LLM representation
+  - code-mixed representation LLM
+  - Hinglish language model
+  - Devanagari script tokenization LLM
+  - Indic tokenizer fertility
+  # 5. Fine-tuning and continued pretraining for Indic
+  - Indic LLM fine-tuning
+  - continued pretraining low-resource language LLM
+  - language adaptation LLM representation change
+  - what does fine-tuning change internally
+  - instruction tuning multilingual representation
+  - Sarvam-1
+  - Airavata Hindi LLM
+  - Nemotron Hindi
+  # 6. Representation transfer and alignment
+  - platonic representation hypothesis
+  - Procrustes alignment hidden states
+  - cross-model representation transfer
+  - dark knowledge LLM recall failure
+  - model stitching language models
+  - representation similarity across languages
+  # 7. Multilingual safety and refusal
+  - refusal direction multilingual
+  - multilingual jailbreak low-resource languages
+  - cross-lingual safety transfer
+  - safety alignment low-resource languages
+  - multilingual refusal steering
+  - harmfulness representation across languages
+  # 8. Multilingual health and SRH
+  - multilingual medical LLM evaluation
+  - cross-lingual consistency health questions LLM
+  - low-resource language medical question answering
+  - sexual reproductive health LLM
+  - LLM health misinformation multilingual
+  - Hindi health chatbot
+  - culturally specific medical terminology LLM
+  - health equity language models
 
 # Scoring. Each group has a weight and a list of terms.
 # A term found in the title counts double. A paper that matches BOTH a "context"
@@ -80,6 +152,22 @@ groups:
     terms: [expert feedback, expert correction, human-in-the-loop, human in the loop,
             interpretability, model editing, steering, context understanding, correction,
             clinician feedback]
+  multilingual_llm:
+    kind: context
+    weight: 3
+    terms: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages,
+            indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization,
+            transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language]
+  interpretability:
+    kind: method
+    weight: 4
+    terms: [interpretability, mechanistic, logit lens, tuned lens, latent language, semantic hub,
+            sparse autoencoder, transcoder, activation patching, causal tracing, probing, steering vector,
+            steering, neurons, neuron, internal representation, internal representations, hidden states,
+            representation space, representation similarity, centered kernel alignment, cka,
+            refusal direction, subspace, ablation, middle layers, intermediate layers, layer-wise,
+            model stitching, procrustes, platonic representation, tokenizer fertility, tokenization,
+            continued pretraining, language adaptation]
   trust_safety:
     kind: method
     weight: 2
@@ -94,7 +182,10 @@ focus:
   weight: 5
   terms: [benchmark, benchmarking, evaluation, evaluating, leaderboard, test set,
           speech, voice, spoken, audio, asr, multilingual, low-resource,
-          llm-as-a-judge, llm as a judge, llm judge, human evaluation, rubric]
+          llm-as-a-judge, llm as a judge, llm judge, human evaluation, rubric,
+          logit lens, tuned lens, latent language, mechanistic interpretability, interpretability,
+          sparse autoencoder, activation patching, language-specific neurons, refusal direction,
+          code-mixed, romanized, indic, hindi, cross-lingual representation]
 
 # Summaries. With an ANTHROPIC_API_KEY repo secret, each paper gets a short AI summary
 # slanted toward your benchmarking work. Without it, a summary is pulled from the abstract.
@@ -105,7 +196,10 @@ summaries:
     contexts (sexual and reproductive health now, intimate partner violence next).
     I am currently benchmarking multilingual TEXT and VOICE systems, including
     LLM-as-a-judge evaluation, and care about community/stakeholder judgments in
-    evaluation data and expert correction of model outputs.
+    evaluation data and expert correction of model outputs. My second research line is
+    multilingual interpretability: whether LLMs "think in English", layer-wise multilingual
+    processing, language-specific neurons and SAE features, Indic / romanized / code-mixed
+    text, Indic fine-tuning, representation transfer, and multilingual safety and refusal.
 
 # Terms that push a paper down (for example, off-topic uses of "voice").
 negative_terms: [protein, molecule, robot locomotion, autonomous driving, stock price]
@@ -142,12 +236,49 @@ topics:
   - {name: Expert correction & interpretability, slug: correction,
      terms: [expert feedback, expert correction, human-in-the-loop, human in the loop, interpretability, model editing, steering, clinician feedback]}
 
+  # ---- Research line 2: multilingual interpretability ----
+  # `requires`: the paper must ALSO mention one of these, so folders stay precise.
+  - {name: "1 · Latent language: do LLMs think in English?", slug: latent-language, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [latent language, think in english, english pivot, pivot language, logit lens, tuned lens, semantic hub,
+             language-agnostic representation, shared representation space, shared multilingual representation,
+             cross-lingual representation alignment, cross-lingual alignment, concept space]}
+  - {name: "2 · Layer-wise multilingual processing", slug: layerwise, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [layer-wise, layerwise, middle layers, intermediate layers, representation trajectory, language-specific layers,
+             output language control, cross-layer transcoder, transcoder, mechanistic interpretability, activation patching,
+             causal tracing, centered kernel alignment, cka]}
+  - {name: "3 · Language-specific neurons & features", slug: language-neurons, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [language-specific neurons, language neurons, language-specific neuron, language activation probability entropy, lape,
+             sparse autoencoder, sae features, language-specific features, language subspace, subspace ablation, steering vector]}
+  - {name: "4 · Indic, romanized & code-mixed", slug: indic-codemixed,
+     terms: [indic, hindi, marathi, devanagari, romanized, romanization, latent romanization, transliteration, transliterated,
+             code-mixed, code-mixing, code-switching, hinglish, tokenizer fertility]}
+  - {name: "5 · Fine-tuning & continued pretraining for Indic / low-resource", slug: indic-finetuning, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [continued pretraining, continual pretraining, language adaptation, vocabulary expansion, instruction tuning,
+             fine-tuning changes, sarvam, airavata, nemotron hindi]}
+  - {name: "6 · Representation transfer & alignment", slug: representation-transfer,
+     terms: [platonic representation, procrustes, representation transfer, cross-model, model stitching,
+             representation similarity, dark knowledge, recall failure, representational similarity]}
+  - {name: "7 · Multilingual safety & refusal", slug: multilingual-safety, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [refusal direction, refusal, jailbreak, safety alignment, safety transfer, harmfulness, harmful, safeguard,
+             red teaming, red-teaming]}
+  - {name: "8 · Multilingual health & SRH", slug: multilingual-health, requires: [multilingual, cross-lingual, crosslingual, non-english, low-resource language, low-resource languages, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, code-mixing, romanized, romanization, transliteration, devanagari, language-specific, language-agnostic, english pivot, pivot language, across languages],
+     terms: [medical, health, clinical, patient, sexual and reproductive, reproductive health, health misinformation,
+             medical terminology, health equity]}
+
 # Relevance label (High / Medium / Low) shown on every paper.
-# A paper is checked on three questions; High = all three, Medium = two, Low = one or none.
+# Each research line asks three questions; High = all three, Medium = two, Low = fewer.
+# A paper gets the best label from any line, so a strong interpretability paper can be
+# HIGH without a health angle.
 # With ANTHROPIC_API_KEY set, Claude's own High/Medium/Low judgment is used instead.
 relevance:
-  health_context: [health, medical, clinical, patient, sexual, reproductive, intimate partner, domestic violence, chatbot, conversational]
-  benchmarking: [benchmark, benchmarking, evaluation, evaluate, evaluating, leaderboard, test set, rubric, judge, human evaluation]
-  your_modalities: [speech recognition, speech model, speech language model, speech llm, spoken dialogue, spoken language, spoken conversation, voice assistant, voice agent, voice-based, voice interface, voice chatbot, speech-to-text, text-to-speech, asr, audio language model, speech synthesis, multilingual, low-resource, cross-lingual, llm-as-a-judge, llm judge, bangla, bengali]
+  tracks:
+    benchmarking:
+      health_context: [health, medical, clinical, patient, sexual, reproductive, intimate partner, domestic violence, chatbot, conversational]
+      benchmarking: [benchmark, benchmarking, evaluation, evaluate, evaluating, leaderboard, test set, rubric, judge, human evaluation]
+      your_modalities: [speech recognition, speech model, speech language model, speech llm, spoken dialogue, spoken language, spoken conversation, voice assistant, voice agent, voice-based, voice interface, voice chatbot, speech-to-text, text-to-speech, asr, audio language model, speech synthesis, multilingual, low-resource, cross-lingual, llm-as-a-judge, llm judge, bangla, bengali]
+    interpretability:
+      multilingual: [multilingual, cross-lingual, crosslingual, non-english, low-resource, indic, hindi, marathi, bengali, bangla, hinglish, code-mixed, romanized, transliteration, devanagari, language-specific, across languages]
+      internals: [interpretability, mechanistic, logit lens, tuned lens, latent language, semantic hub, sparse autoencoder, transcoder, activation patching, probing, steering, neurons, neuron, internal representation, internal representations, hidden states, representation space, representation similarity, cka, refusal direction, subspace, middle layers, intermediate layers, layer-wise, procrustes, model stitching, platonic representation, tokenizer, continued pretraining]
+      llm: [language model, language models, llm, llms, transformer, transformers]
   # Papers with none of these AI terms are always Low.
-  ai_terms: [language model, llm, llms, chatbot, conversational agent, artificial intelligence, ai, gpt, neural, machine learning, transformer, nlp]
+  ai_terms: [language model, language models, large language, llm, llms, llama, transformers, multilingual model, chatbot, conversational agent, artificial intelligence, ai, gpt, neural, machine learning, transformer, nlp]

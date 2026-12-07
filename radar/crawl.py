@@ -83,11 +83,15 @@ def fetch_arxiv(queries, since: dt.date, cats) -> list[dict]:
     cat_q = " OR ".join(f"cat:{c}" for c in cats)
     start = since.strftime("%Y%m%d") + "0000"
     end = (dt.date.today() + dt.timedelta(days=1)).strftime("%Y%m%d") + "0000"
-    for q in queries:
-        words = " AND ".join(f'all:"{w}"' if " " in w else f"all:{w}" for w in _split(q))
-        search = f"({words}) AND ({cat_q}) AND submittedDate:[{start} TO {end}]"
+    # arXiv is slow, so several queries are OR-ed into one request.
+    for b in range(0, len(queries), 6):
+        clauses = []
+        for q in queries[b:b + 6]:
+            words = " AND ".join(f'all:"{w}"' if " " in w else f"all:{w}" for w in _split(q))
+            clauses.append(f"({words})")
+        search = f"({' OR '.join(clauses)}) AND ({cat_q}) AND submittedDate:[{start} TO {end}]"
         r = get("https://export.arxiv.org/api/query",
-                {"search_query": search, "max_results": 100,
+                {"search_query": search, "max_results": 200,
                  "sortBy": "submittedDate", "sortOrder": "descending"})
         time.sleep(3)  # arXiv asks for 3s between calls
         if not r:

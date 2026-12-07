@@ -17,6 +17,10 @@ FOCUS_HINTS = {
     "benchmark/dataset": ["benchmark", "leaderboard", "dataset", "test set"],
     "human/stakeholder eval": ["human evaluation", "annotator", "stakeholder", "participatory", "community"],
     "health": ["health", "medical", "clinical", "patient"],
+    "interpretability": ["interpretability", "logit lens", "tuned lens", "sparse autoencoder", "activation patching",
+                         "neurons", "latent language", "hidden states", "internal representation", "steering"],
+    "Indic/code-mixed": ["indic", "hindi", "marathi", "romanized", "code-mixed", "hinglish", "transliteration"],
+    "multilingual safety": ["refusal", "jailbreak", "safety alignment"],
     "SRH/IPV": ["sexual", "reproductive", "contraception", "intimate partner", "domestic violence"],
 }
 
@@ -57,9 +61,9 @@ Researcher's focus: {focus}
 
 For the paper given, reply in exactly this format and nothing else:
 SUMMARY: <2-3 plain sentences: what they did, how, and the main finding. No hype.>
-WHY: <1 sentence on what this offers the researcher's text/voice benchmarking work
+WHY: <1 sentence on what this offers the researcher's text/voice benchmarking work or multilingual interpretability work
 (a dataset, metric, judge setup, finding, or caution). If it offers little, say so plainly.>
-RELEVANCE: <High, Medium or Low for this researcher's current benchmarking work>"""
+RELEVANCE: <High, Medium or Low for this researcher's two research lines>"""
 
 
 def _client():
