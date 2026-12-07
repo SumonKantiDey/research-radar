@@ -40,7 +40,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data digests docs LATEST.md
           git diff --cached --quiet || git commit -m "Digest $(date -u +%F)"
-          git push
+          git pull --rebase origin main && git push
 
       - name: Email digest (only if email secrets are set)
         env:
