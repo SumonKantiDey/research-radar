@@ -30,15 +30,33 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def get(url: str, params: dict | None = None, headers: dict | None = None, tries: int = 4):
-    """GET with polite retry on rate limits and transient errors. Returns Response or None."""
+_FAILS: dict[str, int] = {}
+
+
+def get(url: str, params: dict | None = None, headers: dict | None = None, tries: int = 3):
+    """GET with polite retry on rate limits and transient errors. Returns Response or None.
+
+    After 3 failed calls in a row to the same host, that host is skipped for the rest
+    of the run, so one rate-limited source can't stall the whole digest.
+    """
+    host = url.split("/")[2]
+    if _FAILS.get(host, 0) >= 3:
+        return None
+    r = _get(url, params, headers, tries)
+    _FAILS[host] = 0 if r is not None else _FAILS.get(host, 0) + 1
+    if _FAILS[host] == 3:
+        log(f"  ! {host} keeps failing; skipping it for the rest of this run")
+    return r
+
+
+def _get(url, params, headers, tries):
     for attempt in range(tries):
         try:
             r = SESSION.get(url, params=params, headers=headers, timeout=40)
             if r.status_code == 200:
                 return r
             if r.status_code in (429, 500, 502, 503, 504):
-                time.sleep(3 * (attempt + 1) ** 2)
+                time.sleep(5 * (attempt + 1))
                 continue
             log(f"  ! {url} -> HTTP {r.status_code}")
             return None
