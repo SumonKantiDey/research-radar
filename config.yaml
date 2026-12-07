@@ -8,8 +8,12 @@ lookback_days: 3
 # Papers scoring below this are dropped. Raise it if the digest is noisy, lower it if it's too thin.
 min_score: 6
 
-# Maximum papers shown in one daily digest.
+# Maximum papers saved per day.
 max_papers: 40
+
+# How many papers the website shows by default (HIGH first, then MEDIUM). LOW papers and
+# the rest are behind the "show all" tick box, to keep each day short.
+show_top: 15
 
 # Search queries sent to the paper APIs. Keep each one short (2 to 6 words).
 queries:

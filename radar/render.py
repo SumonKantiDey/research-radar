@@ -1,25 +1,19 @@
-"""Turn data/days/*.json into markdown digests and a static GitHub Pages site (docs/).
+"""Turn data/days/*.json into markdown digests and a one-page GitHub Pages site (docs/).
 
-Site layout:
-  docs/index.html            archive: one row per day
-  docs/<date>/index.html     that day's topic folders
-  docs/<date>/<slug>.html    one folder: compact ranked list of papers
-  docs/<date>/<n>.html       one paper: relevance, summary, why it matters, abstract, links
+Site layout (everything happens on one page, no navigation):
+  docs/index.html          the app: day picker, topic folders, papers that expand in place
+  docs/data/index.json     list of days and topic folders
+  docs/data/<date>.json    one day's papers (with topic folders and relevance label)
 """
 from __future__ import annotations
 
-import datetime as dt
-import html
 import json
 import shutil
 from pathlib import Path
-from urllib.parse import quote_plus, urlparse
 
 import yaml
 
 from radar import topics as T
-
-e = html.escape
 
 
 def _authors(p: dict, n: int = 4) -> str:
@@ -30,19 +24,6 @@ def _authors(p: dict, n: int = 4) -> str:
 def _snippet(text: str, n: int = 420) -> str:
     text = text or ""
     return text if len(text) <= n else text[:n].rsplit(" ", 1)[0] + " …"
-
-
-def _domain(url: str) -> str:
-    d = urlparse(url or "").netloc
-    return d[4:] if d.startswith("www.") else d
-
-
-def _pretty_date(iso: str) -> str:
-    try:
-        d = dt.date.fromisoformat(iso)
-        return f"{d:%a}, {d:%b} {d.day} {d.year}"
-    except ValueError:
-        return iso
 
 
 # ----------------------------------------------------------------- markdown
@@ -71,198 +52,152 @@ def markdown(day: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-# ----------------------------------------------------------------- html
+# ----------------------------------------------------------------- one-page site
 
-CSS = """
-:root{--fg:#1b1f2a;--muted:#6b7280;--line:#e5e7eb;--accent:#2b59c3;--bar:#1f3b7a;--bg:#f2f2ee;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa2b1;--line:#2a2f3a;--accent:#8fb0ff;--bar:#1a2a50;--bg:#0d0f13;--card:#171a21}}
-*{box-sizing:border-box}
-body{margin:0;font:15px/1.45 Verdana,Geneva,system-ui,sans-serif;color:var(--fg);background:var(--bg)}
-.wrap{max-width:900px;margin:0 auto;background:var(--card);min-height:100vh}
-header{background:var(--bar);color:#fff;padding:8px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-header a{color:#fff;text-decoration:none}header .brand{font-weight:700}
-header .crumb{opacity:.85;font-size:.9rem}
-main{padding:10px 14px 40px}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-ol.list{margin:0;padding:0 0 0 2.4em}
-ol.list li{padding:6px 0 7px}
-ol.list li::marker{color:var(--muted)}
-.t{color:var(--fg);font-size:1rem}.t:visited{color:var(--muted)}
-.dom{color:var(--muted);font-size:.8rem}
-.sub{color:var(--muted);font-size:.78rem;margin-top:2px}
-.sub a{color:var(--muted)}
-table.days{border-collapse:collapse;width:100%}
-table.days td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
-table.days .d{white-space:nowrap;font-weight:600}
-table.days .n{white-space:nowrap;color:var(--muted);text-align:right}
-table.days .top{color:var(--muted);font-size:.85rem}
-h1{font-size:1.25rem;line-height:1.35;margin:10px 0 6px}
-.meta{color:var(--muted);font-size:.85rem;margin-bottom:12px}
-.btns{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
-.btn{border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:.9rem}
-.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
-section{margin:0 0 18px}section h2{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
-.why{border-left:3px solid var(--accent);padding-left:10px}
-.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 4px 0 0;color:var(--muted)}
-nav.pn{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:24px;font-size:.9rem}
-.rel{display:inline-block;font-size:.72rem;font-weight:700;border-radius:4px;padding:1px 7px;letter-spacing:.03em;vertical-align:1px}
-.rel.High{background:#1f8a4c;color:#fff}.rel.Medium{background:#d89b1d;color:#1b1f2a}.rel.Low{background:var(--line);color:var(--muted)}
-.folders{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:8px}
-.folder{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--fg)}
-.folder:hover{border-color:var(--accent);text-decoration:none}
-.folder .fn{font-weight:700;font-size:1rem}.folder .fn:before{content:"\1F4C1  "}
-.folder .fc{color:var(--muted);font-size:.82rem;margin:2px 0 6px}
-.folder .ft{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.folder.empty{opacity:.5}
-.decide{background:color-mix(in srgb,var(--accent) 7%,var(--card));border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
-.decide p{margin:4px 0 10px;font-size:1rem}.decide .why{font-size:1rem}
-details summary{cursor:pointer;color:var(--accent);margin-bottom:6px}
-input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg);font:inherit;margin:4px 0 10px}
-"""
-
-FILTER_JS = """<script>const q=document.getElementById('q');q&&q.addEventListener('input',()=>{const v=q.value.toLowerCase();
-document.querySelectorAll('[data-f]').forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(v)?'':'none'})})</script>"""
-
-
-def _shell(title: str, crumb: str, body: str, root: str) -> str:
-    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+APP = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><style>{CSS}</style></head><body><div class="wrap">
-<header><a class="brand" href="{root}index.html">Research Radar</a><span class="crumb">{crumb}</span></header>
-<main>{body}</main></div>{FILTER_JS}</body></html>"""
+<title>Research Radar</title><link rel="icon" href="data:,">
+<style>
+:root{--fg:#1b1f2a;--muted:#6b7280;--line:#e5e7eb;--accent:#2b59c3;--bar:#1f3b7a;--bg:#f2f2ee;--card:#fff;--soft:#f5f7fc}
+@media (prefers-color-scheme:dark){:root{--fg:#e7e9ee;--muted:#9aa2b1;--line:#2a2f3a;--accent:#8fb0ff;--bar:#1a2a50;--bg:#0d0f13;--card:#171a21;--soft:#1c2130}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto;background:var(--card);min-height:100vh}
+header{background:var(--bar);color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header b{font-size:1.05rem;margin-right:auto}
+select,button{font:inherit;border-radius:6px;border:1px solid var(--line);padding:5px 8px;background:var(--card);color:var(--fg);cursor:pointer}
+header select{border:0}
+main{padding:12px 16px 48px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.stats{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.9rem;margin:2px 0 12px}
+.stats label{display:flex;gap:6px;align-items:center;cursor:pointer;color:var(--fg)}
+.rel{display:inline-block;font-size:.68rem;font-weight:700;border-radius:4px;padding:1px 6px;letter-spacing:.03em;min-width:58px;text-align:center}
+.rel.High{background:#1f8a4c;color:#fff}.rel.Medium{background:#e0a526;color:#1b1f2a}.rel.Low{background:var(--line);color:var(--muted)}
+details.folder{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;overflow:hidden}
+details.folder>summary{list-style:none;cursor:pointer;padding:10px 14px;display:flex;gap:10px;align-items:center;background:var(--soft)}
+details.folder>summary::-webkit-details-marker{display:none}
+details.folder>summary:before{content:"▸";color:var(--muted);transition:transform .15s}
+details.folder[open]>summary:before{transform:rotate(90deg)}
+.fname{font-weight:700}.fcount{color:var(--muted);font-size:.85rem;margin-left:auto;white-space:nowrap}
+.plist{padding:4px 8px 8px}
+details.paper{border-bottom:1px solid var(--line)}
+details.paper:last-child{border-bottom:0}
+details.paper>summary{list-style:none;cursor:pointer;padding:8px 6px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:baseline}
+details.paper>summary::-webkit-details-marker{display:none}
+details.paper>summary:hover{background:var(--soft)}
+.ptitle{font-weight:500}.pmeta{grid-column:2;color:var(--muted);font-size:.78rem}
+.pbody{padding:4px 8px 14px 82px}
+.pbody h4{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 2px}
+.pbody p{margin:0}
+.why{border-left:3px solid var(--accent);padding-left:10px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:.85rem}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.abs summary{cursor:pointer;color:var(--accent);font-size:.85rem;margin-top:10px}
+.abs p{font-size:.9rem;color:var(--muted);margin-top:4px}
+.empty{color:var(--muted);padding:20px 0}
+@media (max-width:600px){.pbody{padding-left:8px}}
+</style></head><body><div class="wrap">
+<header><b>Research Radar</b><select id="day" aria-label="Day"></select></header>
+<main>
+<div class="stats"><span id="summary"></span>
+<label><input type="checkbox" id="all"> show all papers, including LOW</label>
+<button id="expand">Open all folders</button></div>
+<div id="folders"></div>
+</main></div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let IDX, DAY;
+const ORDER={High:0,Medium:1,Low:2};
+function pretty(d){const x=new Date(d+"T12:00:00");return x.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",year:"numeric"})}
+function paper(p){
+  const meta=[p.authors,p.venue,p.date].filter(Boolean).map(esc).join(" · ");
+  const btn=[];
+  if(p.pdf)btn.push(`<a class="btn primary" target="_blank" rel="noopener" href="${esc(p.pdf)}">PDF</a>`);
+  btn.push(`<a class="btn${p.pdf?"":" primary"}" target="_blank" rel="noopener" href="${esc(p.url)}">Source</a>`);
+  btn.push(`<a class="btn" target="_blank" rel="noopener" href="https://scholar.google.com/scholar?q=${encodeURIComponent(p.title)}">Scholar</a>`);
+  return `<details class="paper"><summary><span class="rel ${p.rel}">${p.rel.toUpperCase()}</span><span class="ptitle">${esc(p.title)}</span><span class="pmeta">${meta}</span></summary>
+  <div class="pbody">${p.summary?`<h4>${p.by==="claude"?"Summary":"Summary (from the abstract)"}</h4><p>${esc(p.summary)}</p>`:""}
+  ${p.why?`<h4>Why it matters for your benchmarking</h4><p class="why">${esc(p.why)}</p>`:""}
+  <div class="btns">${btn.join("")}</div>
+  ${p.abstract?`<details class="abs"><summary>Full abstract</summary><p>${esc(p.abstract)}</p></details>`:""}</div></details>`;
+}
+function draw(){
+  const all=$("#all").checked, cap=IDX.show_top;
+  const ps=DAY.papers.slice().sort((a,b)=>ORDER[a.rel]-ORDER[b.rel]||b.score-a.score);
+  const top=new Set(ps.filter(p=>p.rel!=="Low").slice(0,cap).map(p=>p.i));
+  const shown=all?ps:ps.filter(p=>top.has(p.i));
+  const hi=ps.filter(p=>p.rel==="High").length, md=ps.filter(p=>p.rel==="Medium").length;
+  $("#summary").textContent=all?`Showing all ${ps.length} papers (${hi} high, ${md} medium).`
+    :`Showing the top ${shown.length} of ${ps.length} papers (${hi} high, ${md} medium).`;
+  const open=new Set([...document.querySelectorAll("details.folder[open]")].map(d=>d.dataset.slug));
+  let html="";
+  for(const t of IDX.topics){
+    const fp=shown.filter(p=>p.topics.includes(t.slug));
+    if(!fp.length)continue;
+    const fh=fp.filter(p=>p.rel==="High").length;
+    html+=`<details class="folder" data-slug="${t.slug}"${open.has(t.slug)?" open":""}><summary><span class="fname">📁 ${esc(t.name)}</span>
+      <span class="fcount">${fp.length} paper${fp.length>1?"s":""}${fh?` · <span class="rel High">${fh} HIGH</span>`:""}</span></summary>
+      <div class="plist">${fp.map(paper).join("")}</div></details>`;
+  }
+  $("#folders").innerHTML=html||`<p class="empty">No papers to show for this day${all?"":". Tick “show all” to see LOW ones"}.</p>`;
+}
+async function load(date){
+  DAY=await (await fetch(`data/${date}.json`)).json();
+  DAY.papers.forEach((p,i)=>p.i=i);
+  history.replaceState(null,"",`#${date}`);
+  draw();
+}
+(async()=>{
+  IDX=await (await fetch("data/index.json")).json();
+  const sel=$("#day");
+  sel.innerHTML=IDX.days.map(d=>`<option value="${d.date}">${pretty(d.date)} · ${d.high} high / ${d.n}</option>`).join("");
+  const want=location.hash.slice(1); if(IDX.days.some(d=>d.date===want))sel.value=want;
+  sel.onchange=()=>load(sel.value);
+  $("#all").onchange=draw;
+  $("#expand").onclick=()=>{const f=[...document.querySelectorAll("details.folder")];const o=!f.every(d=>d.open);f.forEach(d=>d.open=o);$("#expand").textContent=o?"Close all folders":"Open all folders"};
+  if(IDX.days.length)load(sel.value);else $("#folders").innerHTML='<p class="empty">No digests yet.</p>';
+})();
+</script></body></html>"""
 
 
-def archive_page(days: list[dict]) -> str:
-    rows = []
-    for d in days:
-        n = len(d["papers"])
-        top = e(d["papers"][0]["title"]) if n else "No new papers"
-        rows.append(f'<tr data-f><td class="d"><a href="{d["date"]}/index.html">{_pretty_date(d["date"])}</a></td>'
-                    f'<td class="top">Top: {top}</td><td class="n">{n} papers'
-                    + (f' · <span class="rel High">{sum(p["_rel"] == "High" for p in d["papers"])} HIGH</span>' if n else "")
-                    + '</td></tr>')
-    body = ('<input id="q" placeholder="Filter days…">'
-            f'<table class="days">{"".join(rows) or "<tr><td>No digests yet.</td></tr>"}</table>')
-    return _shell("Research Radar", "daily papers · trustworthy health conversational AI", body, "")
-
-
-def _pnav(older: str | None, newer: str | None, mid: str) -> str:
-    return ('<nav class="pn">'
-            + (f'<a href="../{older}/index.html">← {older}</a>' if older else "<span></span>")
-            + mid
-            + (f'<a href="../{newer}/index.html">{newer} →</a>' if newer else "<span></span>")
-            + "</nav>")
-
-
-def _order(p: dict) -> tuple:
-    return ({"High": 0, "Medium": 1}.get(p["_rel"], 2), -p["score"])
-
-
-def day_page(d: dict, tlist: list[dict], older: str | None, newer: str | None) -> str:
-    cards = []
-    for tp in tlist:
-        ps = sorted((p for p in d["papers"] if tp["slug"] in p["_topics"]), key=_order)
-        if not ps and tp["slug"] == "other":
-            continue
-        hi = sum(p["_rel"] == "High" for p in ps)
-        tops = "".join(f'<div class="ft">· {e(p["title"])}</div>' for p in ps[:2])
-        cls = "folder" + ("" if ps else " empty")
-        cards.append(f'<a class="{cls}" data-f href="{tp["slug"]}.html"><div class="fn">{e(tp["name"])}</div>'
-                     f'<div class="fc">{len(ps)} papers' + (f' · <span class="rel High">{hi} HIGH</span>' if hi else "")
-                     + f'</div>{tops}</a>')
-    hi_all = sum(p["_rel"] == "High" for p in d["papers"])
-    intro = (f'<p class="meta">{len(d["papers"])} new papers · {hi_all} marked '
-             f'<span class="rel High">HIGH</span> relevance. A paper can sit in more than one folder.</p>')
-    body = intro + f'<div class="folders">{"".join(cards)}</div>' + _pnav(older, newer, '<a href="../index.html">all days</a>')
-    return _shell(f"Research Radar · {d['date']}", f'› {_pretty_date(d["date"])}', body, "../")
-
-
-def topic_page(d: dict, tp: dict) -> str:
-    ps = sorted(((i, p) for i, p in enumerate(d["papers"], 1) if tp["slug"] in p["_topics"]),
-                key=lambda ip: _order(ip[1]))
-    items = []
-    for i, p in ps:
-        sub = " · ".join(x for x in [f'{p["score"]} pts', e(_authors(p, 2)), e(p.get("venue") or "")] if x)
-        pdf = f' · <a href="{e(p["pdf"])}" target="_blank" rel="noopener">pdf</a>' if p.get("pdf") else ""
-        items.append(
-            f'<li data-f><span class="rel {p["_rel"]}">{p["_rel"].upper()}</span> '
-            f'<a class="t" href="{i}.html">{e(p["title"])}</a> '
-            f'<span class="dom">({e(_domain(p["url"]))})</span>'
-            f'<div class="sub">{sub} · <a href="{i}.html">summary</a>{pdf}</div></li>')
-    body = ('<input id="q" placeholder="Filter these papers…">'
-            + (f'<ol class="list">{"".join(items)}</ol>' if items else "<p>No papers in this folder today.</p>")
-            + '<nav class="pn"><a href="index.html">← all folders</a><span></span></nav>')
-    crumb = f'› <a href="index.html">{_pretty_date(d["date"])}</a> › {e(tp["name"])}'
-    return _shell(f"{tp['name']} · {d['date']}", crumb, body, "../")
-
-
-def paper_page(d: dict, i: int, tnames: dict) -> str:
-    p = d["papers"][i - 1]
-    n = len(d["papers"])
-    meta = " · ".join(e(x) for x in [_authors(p, 8), p.get("venue") or "", p.get("date") or ""] if x)
-    btns = []
-    if p.get("pdf"):
-        btns.append(f'<a class="btn primary" href="{e(p["pdf"])}" target="_blank" rel="noopener">Open PDF</a>')
-    btns.append(f'<a class="btn{"" if p.get("pdf") else " primary"}" href="{e(p["url"])}" target="_blank" rel="noopener">Source page</a>')
-    if p.get("doi") and "doi.org" not in (p.get("url") or ""):
-        btns.append(f'<a class="btn" href="https://doi.org/{e(p["doi"])}" target="_blank" rel="noopener">DOI</a>')
-    btns.append(f'<a class="btn" href="https://scholar.google.com/scholar?q={quote_plus(p["title"])}" '
-                f'target="_blank" rel="noopener">Google Scholar</a>')
-    rel = p["_rel"]
-    label = "Summary" if p.get("summary_by") == "claude" else "Summary (from the abstract)"
-    decide = (f'<div class="decide"><span class="rel {rel}">{rel.upper()} RELEVANCE</span>'
-              + (f'<h2 style="margin-top:10px">{label}</h2><p>{e(p["summary"])}</p>' if p.get("summary") else "")
-              + (f'<h2>Why it matters for your benchmarking</h2><p class="why">{e(p["why"])}</p>' if p.get("why") else "")
-              + "</div>")
-    secs = []
-    if p.get("abstract"):
-        secs.append(f"<section><details><summary>Full abstract</summary><p>{e(p['abstract'])}</p></details></section>")
-    chips = "".join(f'<a class="tag" href="{sl}.html">{e(tnames.get(sl, sl))}</a>' for sl in p["_topics"])
-    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in p.get("matched", []))
-    secs.append(f"<section><h2>Folders</h2>{chips}</section>")
-    secs.append(f"<section><h2>Why it was picked</h2><p>Score {p['score']} · found via {e(', '.join(p['sources']))}</p>{tags}</section>")
-    nav = ('<nav class="pn">'
-           + (f'<a href="{i-1}.html">← previous</a>' if i > 1 else "<span></span>")
-           + '<a href="index.html">all folders</a>'
-           + (f'<a href="{i+1}.html">next →</a>' if i < n else "<span></span>")
-           + "</nav>")
-    body = (f'<h1>{e(p["title"])}</h1><div class="meta">{meta}</div>'
-            f'{decide}<div class="btns">{"".join(btns)}</div>{"".join(secs)}{nav}')
-    first = p["_topics"][0]
-    crumb = (f'› <a href="index.html">{_pretty_date(d["date"])}</a> › '
-             f'<a href="{first}.html">{e(tnames.get(first, first))}</a>')
-    return _shell(p["title"], crumb, body, "../")
+def _web_paper(p: dict) -> dict:
+    return {"title": p["title"], "url": p["url"], "pdf": p.get("pdf", ""), "authors": _authors(p),
+            "venue": p.get("venue", ""), "date": p.get("date", ""), "score": p["score"],
+            "summary": p.get("summary", ""), "why": p.get("why", ""), "by": p.get("summary_by", ""),
+            "abstract": p.get("abstract", ""), "rel": p["_rel"], "topics": p["_topics"]}
 
 
 def write_all(root: Path) -> None:
     cfg = yaml.safe_load((root / "config.yaml").read_text())
     tlist = T.topic_list(cfg)
-    tnames = {tp["slug"]: tp["name"] for tp in tlist}
     day_files = sorted((root / "data" / "days").glob("*.json"), reverse=True)
     days = [json.loads(f.read_text()) for f in day_files]
     for d in days:
         for p in d["papers"]:
             p["_topics"] = T.assign(p, cfg)
             p["_rel"] = T.relevance(p, cfg)
+
     docs = root / "docs"
-    if (docs / "days").exists():  # old layout
-        shutil.rmtree(docs / "days")
     docs.mkdir(exist_ok=True)
+    for old in docs.iterdir():  # remove older multi-page layouts
+        if old.is_dir() and old.name != "data":
+            shutil.rmtree(old)
     (docs / ".nojekyll").write_text("")
-    (docs / "index.html").write_text(archive_page(days))
+    (docs / "index.html").write_text(APP)
+    data = docs / "data"
+    data.mkdir(exist_ok=True)
+    index = {"show_top": int(cfg.get("show_top", 15)),
+             "topics": [{"name": t["name"], "slug": t["slug"]} for t in tlist],
+             "days": [{"date": d["date"], "n": len(d["papers"]),
+                       "high": sum(p["_rel"] == "High" for p in d["papers"])} for d in days]}
+    (data / "index.json").write_text(json.dumps(index))
+    for d in days:
+        (data / f"{d['date']}.json").write_text(
+            json.dumps({"date": d["date"], "papers": [_web_paper(p) for p in d["papers"]]}))
+
     (root / "digests").mkdir(exist_ok=True)
     if days:
         (root / "LATEST.md").write_text(markdown(days[0]))
-    for k, d in enumerate(days):
-        newer = days[k - 1]["date"] if k > 0 else None
-        older = days[k + 1]["date"] if k + 1 < len(days) else None
-        ddir = docs / d["date"]
-        if ddir.exists():
-            shutil.rmtree(ddir)
-        ddir.mkdir()
-        (ddir / "index.html").write_text(day_page(d, tlist, older, newer))
-        for tp in tlist:
-            (ddir / f"{tp['slug']}.html").write_text(topic_page(d, tp))
-        for i in range(1, len(d["papers"]) + 1):
-            (ddir / f"{i}.html").write_text(paper_page(d, i, tnames))
+    for d in days:
         (root / "digests" / f"{d['date']}.md").write_text(markdown(d))
