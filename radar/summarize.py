@@ -25,7 +25,11 @@ KEY_SENT = re.compile(r"\b(we (propose|introduce|present|release|build|find|show
                       r"dataset|accuracy|agreement)\b", re.I)
 
 
+_LABEL = re.compile(r"^\s*(abstract|introduction|background|objectives?|purpose|aims?|context)\s*[:.\-]?\s+", re.I)
+
+
 def _sentences(text: str) -> list[str]:
+    text = _LABEL.sub("", text or "")
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z(])", text or "") if len(s.strip()) > 30]
 
 
