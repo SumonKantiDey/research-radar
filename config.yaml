@@ -115,3 +115,34 @@ sources:
 
 # arXiv categories to include in the arXiv search.
 arxiv_categories: [cs.CL, cs.AI, cs.HC, cs.CY, cs.LG, cs.SD, eess.AS]
+
+# Topic folders on the website. Each day page shows these folders; a paper goes into every
+# folder whose terms it mentions (so it can appear in more than one). Papers matching none
+# go into "Other". Add, rename or reorder folders freely; `slug` is the web address part.
+topics:
+  - {name: Text benchmarking & evaluation, slug: text-eval,
+     terms: [benchmark, benchmarking, evaluation framework, leaderboard, test set, human evaluation, rubric, evaluation metric, evaluating]}
+  - {name: Voice & speech, slug: voice,
+     terms: [speech recognition, speech model, speech language model, speech llm, spoken dialogue, spoken language, spoken conversation, voice assistant, voice agent, voice-based, voice interface, voice chatbot, speech-to-text, text-to-speech, asr, audio language model, speech synthesis]}
+  - {name: Multilingual & low-resource, slug: multilingual,
+     terms: [multilingual, low-resource, low resource language, cross-lingual, code-switching, bangla, bengali, hindi, swahili, african languages, indic]}
+  - {name: LLM-as-a-judge, slug: llm-judge,
+     terms: [llm-as-a-judge, llm as a judge, llm-as-judge, llm judge, judge model, model-based evaluation, automatic evaluation]}
+  - {name: SRH & IPV, slug: srh-ipv,
+     terms: [sexual health, reproductive health, sexual and reproductive, contraception, abortion, family planning, maternal health, menstrual, hiv, sexually transmitted, intimate partner violence, domestic violence, gender-based violence, sexual violence, sexual assault]}
+  - {name: Health chatbots & medical LLMs, slug: health-ai,
+     terms: [health chatbot, medical chatbot, conversational agent, chatbot, patient, clinical, healthcare, medical, mental health, health information]}
+  - {name: Participatory & representation, slug: representation,
+     terms: [participatory, community-centered, community-based, stakeholder, annotator disagreement, pluralistic, perspectivism, lived experience, culturally]}
+  - {name: Expert correction & interpretability, slug: correction,
+     terms: [expert feedback, expert correction, human-in-the-loop, human in the loop, interpretability, model editing, steering, clinician feedback]}
+
+# Relevance label (High / Medium / Low) shown on every paper.
+# A paper is checked on three questions; High = all three, Medium = two, Low = one or none.
+# With ANTHROPIC_API_KEY set, Claude's own High/Medium/Low judgment is used instead.
+relevance:
+  health_context: [health, medical, clinical, patient, sexual, reproductive, intimate partner, domestic violence, chatbot, conversational]
+  benchmarking: [benchmark, benchmarking, evaluation, evaluate, evaluating, leaderboard, test set, rubric, judge, human evaluation]
+  your_modalities: [speech recognition, speech model, speech language model, speech llm, spoken dialogue, spoken language, spoken conversation, voice assistant, voice agent, voice-based, voice interface, voice chatbot, speech-to-text, text-to-speech, asr, audio language model, speech synthesis, multilingual, low-resource, cross-lingual, llm-as-a-judge, llm judge, bangla, bengali]
+  # Papers with none of these AI terms are always Low.
+  ai_terms: [language model, llm, llms, chatbot, conversational agent, artificial intelligence, ai, gpt, neural, machine learning, transformer, nlp]

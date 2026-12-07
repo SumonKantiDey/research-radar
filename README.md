@@ -28,6 +28,8 @@ Open [`config.yaml`](config.yaml) on GitHub, click the pencil icon, edit, and co
 - `queries`: what is searched in each API.
 - `groups`: terms used for scoring. Words in the title count double. A paper matching both
   a health/violence *context* and a *method* topic gets a bonus.
+- `topics`: the folders on the website (name, web slug, and terms). Add or rename freely.
+- `relevance`: how the High / Medium / Low label is decided.
 - `focus`: your current priority (now: text and voice benchmarking). Matching papers rank higher.
 - `summaries.research_focus`: tells the summarizer what to emphasize.
 - `min_score`: raise it if the digest is noisy, lower it if it's thin.

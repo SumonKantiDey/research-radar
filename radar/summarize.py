@@ -58,7 +58,8 @@ Researcher's focus: {focus}
 For the paper given, reply in exactly this format and nothing else:
 SUMMARY: <2-3 plain sentences: what they did, how, and the main finding. No hype.>
 WHY: <1 sentence on what this offers the researcher's text/voice benchmarking work
-(a dataset, metric, judge setup, finding, or caution). If it offers little, say so plainly.>"""
+(a dataset, metric, judge setup, finding, or caution). If it offers little, say so plainly.>
+RELEVANCE: <High, Medium or Low for this researcher's current benchmarking work>"""
 
 
 def _client():
@@ -93,11 +94,13 @@ def llm(client, p: dict, cfg: dict) -> dict | None:
         return None
     text = "".join(b.text for b in resp.content if b.type == "text")
     m_sum = re.search(r"SUMMARY:\s*(.+?)(?:\n\s*WHY:|$)", text, re.S)
-    m_why = re.search(r"WHY:\s*(.+)", text, re.S)
+    m_why = re.search(r"WHY:\s*(.+?)(?:\n\s*RELEVANCE:|$)", text, re.S)
+    m_rel = re.search(r"RELEVANCE:\s*(High|Medium|Low)", text, re.I)
     if not m_sum:
         return None
     return {"summary": " ".join(m_sum.group(1).split()),
             "why": " ".join(m_why.group(1).split()) if m_why else "",
+            "relevance": m_rel.group(1).capitalize() if m_rel else "",
             "summary_by": "claude"}
 
 
