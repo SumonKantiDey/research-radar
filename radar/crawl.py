@@ -248,8 +248,8 @@ def fetch_acl(state: Path, preview: bool) -> list[dict]:
 
     The Anthology has no search API, so we download its full bibliography (with abstracts)
     and keep a list of paper IDs we've already seen. The very first run only records the
-    IDs (so you aren't flooded with the whole back catalogue). With preview=True (dry run)
-    and no saved state, this year's papers are scored instead so you can see it working.
+    IDs plus papers from the last ~2 months (so you aren't flooded with the whole back
+    catalogue). With preview=True (dry run) and no saved state, all of this year is scored.
     """
     import gzip
     r = get(ACL_URL, tries=2)
@@ -257,7 +257,9 @@ def fetch_acl(state: Path, preview: bool) -> list[dict]:
         return []
     text = gzip.decompress(r.content).decode("utf-8", "replace")
     known = set(state.read_text().split()) if state.exists() else None
-    year = str(dt.date.today().year)
+    today = dt.date.today()
+    year = str(today.year)
+    recent_month = 1 if preview and known is None else max(1, today.month - 1)
     out, ids = [], []
     for f in parse_bib(text):
         url = (f.get("url") or "").strip()
@@ -265,11 +267,11 @@ def fetch_acl(state: Path, preview: bool) -> list[dict]:
         if not pid or not f.get("title"):
             continue
         ids.append(pid)
-        if known is None and not (preview and f.get("year") == year):
-            continue
+        mon = _MONTHS.get((f.get("month") or "")[:3].lower())
+        if known is None and not (f.get("year") == year and mon and mon >= recent_month):
+            continue  # first run: only the last ~2 months, not the whole back catalogue
         if known is not None and pid in known:
             continue
-        mon = _MONTHS.get((f.get("month") or "")[:3].lower())
         out.append(_paper(
             title=_bib_clean(f["title"]), abstract=_bib_clean(f.get("abstract", "")),
             authors=[_bib_clean(a) for a in re.split(r"\s+and\s+", f.get("author", "")) if a.strip()],
