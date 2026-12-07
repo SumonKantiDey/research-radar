@@ -1,0 +1,1305 @@
+{
+ "date": "2026-12-07",
+ "counts": {
+  "arxiv": 13,
+  "semantic_scholar": 0,
+  "openalex": 1218,
+  "pubmed": 34
+ },
+ "papers": [
+  {
+   "title": "Transformation-aware residual correction for mental health signal detection in low-resource language",
+   "abstract": "Introduction Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. However, many methods treat each text independently and provide limited evidence that predictions remain stable when the same content is expressed in different linguistic forms. This challenge matters especially in multilingual and code-mixed settings involving Tamil, English, Tanglish, and orthographic variation. This study introduces Transformation-Aware Residual Correction for Mental Health (TARC-MH), a framework investigating whether linguistic-form variation can inform prediction correction in four-class classification (Anxiety, Depression, Stress, and Neutral). Methods TARC-MH uses a multi-objective design combining classification with auxiliary objectives for form identification, representation correction, prediction preservation, and residual separation. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Results Across the evaluated configurations, XLM-R with contrastive/alignment achieved the highest mean Macro-F1 overall (0.8145 \u00b1 0.0123), while variation-aware residual correction achieved the highest mean Macro-F1 among residual-correction configurations (0.8111 \u00b1 0.0079). TARC-MH achieved 0.8083 \u00b1 0.0033; adjusted comparisons did not establish a statistically significant advantage over variation-aware residual correction. A five-seed intervention audit recorded 59 incorrect-to-correct and 46 correct-to-incorrect transitions, plus five additional changes that remained incorrect. The net gain was 13 correct decisions, but the aggregate improvement was not statistically significant. Across 45 sensitivity-analysis runs, reducing the preservation-loss weight from 0.10 to 0.05 yielded the highest numerical Macro-F1 (0.8160 \u00b1 0.0035), although the improvement was not significant after Holm correction. Comparisons did not establish a significant incremental benefit from task conditioning or adaptive gating. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 \u00b1 0.0089 and 0.7975 \u00b1 0.0108, respectively; neither exactly reproduced the original method. External evaluation on 849 naturally occurring Tamil records achieved a mean Macro-F1 of 79.97% \u00b1 1.51%. The source-provided labels were not independently re-annotated, and complete record-level overlap was not established. Discussion Overall, the findings do not establish TARC-MH\u2019s superiority but provide a controlled assessment of linguistic-form robustness and identify decision-level correction as requiring further investigation.",
+   "authors": [
+    "Deivanai Gurusamy",
+    "Midhunchakkaravarthy Janarthanan"
+   ],
+   "date": "2026-12-04",
+   "venue": "Frontiers in Artificial Intelligence",
+   "url": "https://doi.org/10.3389/frai.2026.1983252",
+   "doi": "10.3389/frai.2026.1983252",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 49.0,
+   "matched": [
+    "benchmark",
+    "correction",
+    "evaluation",
+    "low-resource",
+    "mental health",
+    "multilingual",
+    "test set"
+   ],
+   "summary": "Introduction Mental-health signal detection from social media and other user-generated text increasingly relies on artificial intelligence. It was evaluated on a controlled benchmark of 3,424 semantic groups represented in six aligned forms, using a frozen test set of 2,076 records, five random seeds (42, 123, 777, 2026, and 3407), and validation Macro-F1 for checkpoint selection. Two same-dataset XLM-R-base adaptations inspired by xTune and TransliCo achieved Macro-F1 scores of 0.7947 \u00b1 0.0089 and 0.7975 \u00b1 0.0108, respectively; neither exactly reproduced the original method.",
+   "why": "Touches on multilingual, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Design and Development of an AI-Driven Multilingual Medical Assistance System for International Patients in China",
+   "abstract": "This research presents CareBridge, a proposed artificial intelligence-driven multilingual medical dialogue assistance framework designed to address healthcare communication challenges experienced by international patients in China. International students, foreign residents, and other international patients often encounter significant language barriers when accessing healthcare services in China. Difficulties in describing symptoms, understanding Chinese medical terminology, communicating with healthcare professionals, and interpreting medical reports and instructions can affect the clarity and effectiveness of healthcare communication. This research is motivated by the need for a more accessible, inclusive, and reliable multilingual healthcare communication environment. The primary objective of this research is to investigate how artificial intelligence (AI), natural language processing (NLP), large language models (LLMs), and domain-specific prompt optimization can support effective cross-language medical communication. The proposed framework is intended to assist patients in expressing their health concerns in their preferred language, extracting and organizing relevant medical information, generating structured Chinese-language consultation summaries, and understanding medical terminology, reports, and healthcare instructions. Beyond conventional translation systems, this research focuses on preserving medically relevant information, improving cross-language consistency, handling uncertainty, and reducing unsupported or inaccurate AI-generated medical content. The proposed approach incorporates structured symptom collection, medical entity extraction, terminology-aware translation, task-specific prompt engineering, and safety-oriented output validation. The research methodology includes a planned comparative evaluation of general-purpose AI prompting and the proposed prompt-optimized framework using synthetic or appropriately licensed multilingual medical communication scenarios. The evaluation will investigate medical terminology accuracy, information completeness, entity extraction performance, cross-language consistency, unsupported-content rates, response time, and system usability. English and Chinese are the primary evaluation languages, with Bengali considered subject to the availability of suitable annotation and validation resources. Patient privacy, responsible AI development, medical information reliability, and ethical considerations are fundamental principles of this research. The proposed framework is intended exclusively as a healthcare communication assistance tool and is not designed to independently diagnose diseases, prescribe medication, recommend treatment, or replace qualified healthcare professionals. The broader vision of CareBridge is to help bridge the communication gap between international patients and healthcare providers, reduce language-related barriers to healthcare accessibility, and promote a more inclusive and patient-centered digital healthcare environment. Through the integration of artificial intelligence, multilingual communication, and safety-oriented medical information processing, this research aims to contribute to the fields of healthcare informatics, natural language processing, human-computer interaction, and responsible artificial intelligence. It also seeks to establish a foundation for future research and development of intelligent multilingual healthcare assistance technologies. This manuscript presents the proposed research framework, system design, methodological approach, and evaluation protocol. Empirical findings and conclusions regarding system effectiveness will be established through subsequent experimental evaluation.",
+   "authors": [
+    "Bhagyasree Barmon",
+    "\u5c0f\u4e9a \u9093",
+    "Maruf Hossain"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24811540",
+   "doi": "10.5281/zenodo.24811540",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 48.0,
+   "matched": [
+    "annotation",
+    "bengali",
+    "evaluation",
+    "healthcare",
+    "multilingual",
+    "patient",
+    "privacy",
+    "safety"
+   ],
+   "summary": "This research presents CareBridge, a proposed artificial intelligence-driven multilingual medical dialogue assistance framework designed to address healthcare communication challenges experienced by international patients in China. The evaluation will investigate medical terminology accuracy, information completeness, entity extraction performance, cross-language consistency, unsupported-content rates, response time, and system usability.",
+   "why": "Touches on multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review",
+   "abstract": "Background: In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Large language models (LLMs) introduce new possibilities for scalable SUD recovery support, but empirical evidence regarding their use in SUD contexts remains fragmented and has been unevenly evaluated. A scoping review is needed to synthesize current applications, identify methodological and safety gaps, and inform priorities for future research. Objective: This scoping review synthesizes current evidence on LLM applications in drug-related SUD research and care. It identifies common applications and data sources; distinguishes model performance, feasibility, and usability from clinical effectiveness; synthesizes directly evaluated safety properties; and identifies gaps for future research. Methods: We conducted a scoping review in accordance with the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. We searched medical and technical databases for studies that reported empirical findings on LLMs in drug-related SUD contexts. Of 764 records identified, 573 were screened at the title and abstract level, 60 underwent full-text review, and 12 studies met inclusion criteria. Results: All 12 included studies were published in 2024 or 2025. Five studies used public social media data, 3 used clinical text or speech, 3 analyzed researcher-generated or participant-generated interactions with LLMs, and 1 used multimodal data combining sensors, images, and chat logs. GPT-family models (OpenAI) were used in 9 studies, and Llama-family (Meta) or Mistral-family (Mistral AI SAS) models were used in 6. LLM applications comprised text classification and information extraction (n=5), response generation and information provision (n=3), conversational screening and decision support (n=2), and predictive modeling and clinical measure or outcome estimation (n=2). Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability. Four studies directly evaluated at least one safety-related property of LLM outputs, focusing on clinical information safety or stigma-related harm. Prompting strategies were associated with improvements in selected response properties, but no study measured patient harm or established clinical effectiveness in real-world workflows. Conclusions: Current evidence primarily supports the technical feasibility of LLM applications in drug-related SUD research and provides preliminary evidence of usability and acceptability for selected interactive systems. Evidence of clinical effectiveness, comprehensive safety, and implementation readiness remains limited. Responsible translation into clinical and recovery settings will require systematic, context-specific safety evaluation, human oversight, carefully bounded system design, and rigorous effectiveness and implementation research.",
+   "authors": [
+    "Dong Whi Yoo",
+    "Avani Lalka",
+    "Jyothsna Peddi",
+    "Hea\u2010Won Kim",
+    "Saahoon Hong"
+   ],
+   "date": "2026-12-04",
+   "venue": "JMIR Mental Health",
+   "url": "https://doi.org/10.2196/92712",
+   "doi": "10.1038/s41591-024-03425-5",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex",
+    "PubMed"
+   ],
+   "score": 45.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation",
+    "harm",
+    "interpretability",
+    "patient",
+    "safety",
+    "speech",
+    "stigma"
+   ],
+   "summary": "Background: In 2025, an estimated 26 million US residents aged 12 years or older had a drug-related substance use disorder (SUD), but access to care is often constrained by stigma, financial barriers, and limited service availability. Evaluations primarily addressed benchmark performance, feasibility, usability, or perceived interpretability.",
+   "why": "Touches on voice/speech, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Human evaluation of a chatbot that provides reliable information on suicide prevention in Spanish",
+   "abstract": "Chatbots hold great potential for providing valuable information in sensitive fields such as mental health, but their safe and effective deployment requires thorough evaluation involving different user roles. This paper introduces a multi-stage and multi-role methodology for assessing chatbots safety and effectiveness in mental health contexts. The multi-stage approach combines automated testing with human-centred evaluations, while the multi-role dimension gathers feedback from stakeholders with diverse professional backgrounds. The methodology was applied to a Spanish suicide information chatbot. Human evaluation included mental healthcare specialists, healthcare professionals nonspecialist in mental health, suicide hotline volunteers, computer scientists and others. Feedback showed that the chatbot was considered safe, efficient, useful, clear and reliable. Moreover, the chatbot behaves in a way that is more aligned with suicide hotline volunteers than with mental health professionals (which was our intention). However, some failures were discovered that will help us to continue improving the evaluated chatbot, and therefore, show the importance of combining automated testing with human validation from multiple perspectives when developing chatbots for sensitive contexts. The proposed methodology is adaptable and can be applied to enhance the safety and effectiveness of similar mental health chatbot systems.",
+   "authors": [
+    "Pablo Ascorbe",
+    "Mar\u00eda Campos",
+    "C\u00e9sar Dom\u00ednguez",
+    "J\u00f3nathan Heras",
+    "Magdalena Mart\u00edn P\u00e9rez"
+   ],
+   "date": "2026-12-04",
+   "venue": "Behaviour and Information Technology",
+   "url": "https://doi.org/10.1080/0144929x.2026.2768336",
+   "doi": "10.1080/0144929x.2026.2768336",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 44.0,
+   "matched": [
+    "chatbot",
+    "evaluation",
+    "health chatbot",
+    "healthcare",
+    "human evaluation",
+    "mental health",
+    "safety",
+    "sensitive"
+   ],
+   "summary": "Chatbots hold great potential for providing valuable information in sensitive fields such as mental health, but their safe and effective deployment requires thorough evaluation involving different user roles.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Benchmark leads of clinical AI agents shrink under matched conditions, and a separate safety layer improves hazard detection",
+   "abstract": "It is unclear which parts of a clinical AI agent\u2019s design improve answers or patient safety. We compared a multi-model pipeline with our versions of two published agents, Google\u2019s AMIE (self-refinement) and Microsoft\u2019s MAI-DxO (physician panel). On 350 HealthBench Professional tasks, the pipeline led the AMIE-style agent by 9.1 points (95% confidence interval, 4.5 to 13.8) when only it had search and tuning, but by 0.6 (\u2212 3.9 to 4.9) with equal search and tuning and benchmark sources blocked. On 949 physician-labeled Medicaid texts, a safety layer outside the reply model raised four reply models\u2019 hazard sensitivity by 10.1 to 21.9 points. One such model was non-inferior to physicians on harm overall but not on texts with a safety hazard. Its review threshold, set on care-team texts, missed half of chatbot texts needing a doctor\u2019s call. Benchmark leads can reflect search and tuning more than design; safety thresholds need local calibration.",
+   "authors": [
+    "Sanjay Basu",
+    "John Morgan",
+    "Christian Moher",
+    "Parth Sheth",
+    "Ben Huynh",
+    "Namrata Elamaran",
+    "Aakriti Kinra",
+    "Bernardo Arevalo",
+    "Rajaie Batniji"
+   ],
+   "date": "2026-12-04",
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-11763128/v1",
+   "doi": "10.21203/rs.3.rs-11763128/v1",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 42.0,
+   "matched": [
+    "benchmark",
+    "chatbot",
+    "clinical",
+    "harm",
+    "patient",
+    "safety"
+   ],
+   "summary": "It is unclear which parts of a clinical AI agent\u2019s design improve answers or patient safety. On 350 HealthBench Professional tasks, the pipeline led the AMIE-style agent by 9.1 points (95% confidence interval, 4.5 to 13.8) when only it had search and tuning, but by 0.6 (\u2212 3.9 to 4.9) with equal search and tuning and benchmark sources blocked. Benchmark leads can reflect search and tuning more than design; safety thresholds need local calibration.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "An Exploratory Study of Interoceptive Sensibility in Voice Therapy",
+   "abstract": "PURPOSE: Interoception refers to how individuals perceive and interpret signals arising from within the body, and interoceptive sensibility represents the individual's self-reported tendency to attend to these signals. Interoceptive processes are particularly relevant to voice production and voice therapy, which rely on the integration of motor commands with auditory, kinesthetic, and internal bodily feedback. However, the impact of interoception in voice therapy has not yet been empirically examined. METHOD: Seventy-six patients with voice disorders completed the Multidimensional Assessment of Interoceptive Awareness, Version 2 (MAIA-2) and underwent a behavioral voice evaluation with a voice-specialized speech-language pathologist, which involved auditory-perceptual voice quality assessment and stimulability ratings. Voice therapy initial attendance and documented patient-reported home practice were extracted from patient charts. Multinomial logistic regression was used to examine whether MAIA-2 subscales were associated with stimulability level, followed by a data-driven reduced model constructed based on predictors showing the strongest evidence of association in the full model. Spearman correlations examined relationships between Consensus Auditory-Perceptual Evaluation of Voice and MAIA-2 subscales, and binary logistic regression models examined whether MAIA-2 subscales were associated with patients who (a) did and did not return for their initial voice therapy session and (b) did and did not have documented home practice at the first therapy session. RESULTS: In the data-driven reduced model, individuals with moderate or high stimulability, relative to low stimulability, had greater Not-Distracting subscale scores, reflecting a tendency to remain attentive, rather than ignore, to bodily sensations (p = .027). Loudness was negatively correlated with Not-Distracting (\u03c1 = -.32, p = .005) and positively correlated with Emotional Awareness, reflecting a tendency to regulate distress through attention to bodily sensations (\u03c1 = .26, p = .025), and Self-Regulation, reflecting a tendency to regulate discomfort through attention to bodily sensations (\u03c1 = .25, p = .028). Patients who returned for voice therapy had higher Trusting scores, reflecting greater tendency to experience bodily sensations as safe/trustworthy (p = .035), and those with documented home practice scored significantly higher on Self-Regulation (p = .006). CONCLUSIONS: This study presents an initial exploration of the relationship between interoceptive sensibility and the voice therapy process. Findings suggest that interoceptive dimensions related to engaging with, regulating, and trusting bodily sensations may be associated with voice stimulability, voice quality, and voice therapy engagement, warranting further prospective investigation of interoceptive processes in voice therapy.",
+   "authors": [
+    "Julianna C. Comstock Smeltzer",
+    "Grace M. Pope",
+    "Adrianna C. Shembel",
+    "Laura E. Toles"
+   ],
+   "date": "2026-12-04",
+   "venue": "Journal of speech, language, and hearing research : JSLHR",
+   "url": "https://doi.org/10.1044/2026_jslhr-26-00272",
+   "doi": "10.1044/2026_jslhr-26-00272",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex",
+    "PubMed"
+   ],
+   "score": 40.0,
+   "matched": [
+    "evaluation",
+    "patient",
+    "speech",
+    "trustworthy",
+    "voice"
+   ],
+   "summary": "PURPOSE: Interoception refers to how individuals perceive and interpret signals arising from within the body, and interoceptive sensibility represents the individual's self-reported tendency to attend to these signals.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Creating AI-Enabled All-Health Team Data Fabric (CAIDF): Protocol for a Multiple-Methods Study on Automated Multidisciplinary Discharge Summaries in High-Risk Patient Populations.",
+   "abstract": "BACKGROUND: The volume and richness of electronic health record (EHR) data makes it time-consuming for clinicians to develop a comprehensive understanding of patients' relevant history and overall clinical situation. Over the past two decades, EHR data have been used to predict the course of diseases and suggest treatments. Recent efforts also include application of AI methods to EHR data to summarize a patient's hospital course. However, the rich clinical knowledge generated by multidisciplinary health care teams, such as registered nursing (RN), physical therapy (PT), occupational therapy (OT), and speech-language pathology (SLP), is largely underused in AI development. OBJECTIVE: The Creating AI-Enabled All-Health Team Data Fabric (CAIDF) project protocol aims to describe a novel large-scale AI-driven human-in-the-loop method that creates a scalable solution to unlock previously underused RN/PT/OT/SLP data. We focus on two high-cost, complex populations: neonatal intensive care unit (NICU) patients and adult patients admitted to the hospital with a fall-related injury (adult-falls cohort). METHODS: A multiple-methods research design was used, comprising three iterative phases: (1) project infrastructure (establishment of a secure multisite research data environment and a multidisciplinary team with more than 100 members, organized into discipline-specific clinical teams and cross-cutting patient population teams [NICU and adult falls]); (2) clinical data curation (involving the creation of a standardized multidisciplinary reference dataset through clinician annotation and quality assessment); and (3) AI development, evaluation, and refinement integrating natural language processing and large language models to perform clinical named entity recognition and generate multidisciplinary hospital discharge summaries. Clinical data curation and AI development phases are being refined iteratively through a human-in-the-loop process. RESULTS: The project was funded in September 2024 and subsequently obtained Institutional Review Board approval across participating sites. As of July 2026, phases 1 and 2 were completed, and 12 clinician-created multidisciplinary discharge summaries were completed for the NICU cohort and 14 for the adult-falls cohort. Clinicians annotated ~4395 unique clinical notes, and ~43,000 clinical concepts were identified to those with <25 characters in length, including breakdown by role: 25,217 (medical doctor), 4533 (RN), 9501 (PT), 6125 (OT), and 7519 (SLP). Independent annotation, interannotator reliability assessment, and iterative refinement of discipline-specific annotation guidelines were incorporated into the data curation workflow. Internal clinical team members were iteratively refining the computed discharge summaries in phase 3. CONCLUSIONS: This protocol presents a human-in-the-loop framework for integrating multidisciplinary EHR data into AI-generated hospital discharge summaries for two costly, common, and high-risk patient populations. By combining team science, standardized clinical data curation, and advanced AI methods, this approach addresses longstanding barriers to incorporating documentation from a broader segment of the health care team working toward the creation of clinically meaningful multidisciplinary discharge summaries. INTERNATIONAL REGISTERED REPORT IDENTIFIER (IRRID): DERR1-10.2196/109600.",
+   "authors": [
+    "Julie Vignato",
+    "Andrew Dallas Boyd",
+    "Karen Dunn Lopez",
+    "Sukhwindar S Ajimal",
+    "Grace Anderson",
+    "W David Arnold",
+    "Jaewon Bae",
+    "Sulaimon Oladimeji Balogun",
+    "Prathamesh N Bapat",
+    "Van\u00eassa Maziero Barbosa",
+    "Edward Barbour",
+    "Vaibhav Bhargava",
+    "Bhatt Tanvi",
+    "Bhattacharya Souvik",
+    "Sam Bond",
+    "Lauren C Boyd",
+    "Gina M Burke",
+    "Rochana Chaturvedi",
+    "Yibo Chen",
+    "David W. Chestek",
+    "Brianna J Clarahan",
+    "Elizabeth M Cullen",
+    "Rajashree Dahal",
+    "Alivya Dantuluri",
+    "Rachel Dawson",
+    "Barbara Di Eugenio",
+    "Jennie Embree",
+    "Aileen Eviota",
+    "Weiguo Fan",
+    "Awais Farooq",
+    "Manisha Gore",
+    "Jessica L. Hansen",
+    "Kristi A. Haughey",
+    "Danielle Hitzel",
+    "Jemmie Hoang",
+    "Pardis Hossein Pour",
+    "Yaswitha Jampani",
+    "Baris Karacan",
+    "Tamer Khatib",
+    "Mary Khetani",
+    "Lindsey A. Knake",
+    "Subhash Kolar",
+    "Miiri Ann Kotche",
+    "Anna Krupp",
+    "Luke N Lauridsen",
+    "Lauren E Litwiller",
+    "Vasanthi Mandhadi",
+    "Patrick Matshumba",
+    "James C. McClay",
+    "Jessica Merrill",
+    "Abu Sm Mosa",
+    "Xiaofan Niu",
+    "MacKenzie A Ounlokham",
+    "Vyshnavi Paka",
+    "Natalie Parde",
+    "Janine M. Petitgout",
+    "Marius Petruc",
+    "Connie Ping",
+    "Mihail Popescu",
+    "Kimberly Powell",
+    "Md Kamruz Zaman Rana",
+    "Mary F Salazar",
+    "Ben Schneller",
+    "Emily Spellman",
+    "Anuja Tayal",
+    "Joanna Tess",
+    "Jing-Wen Su",
+    "Angela M Tipton",
+    "Yu\u2010Shan Tseng",
+    "Haleh Vatani",
+    "Brandon Viet",
+    "You Wang",
+    "Mackenzie Weis",
+    "Jessica Wolf",
+    "Jiyuan Yu",
+    "Catherine K. Craven"
+   ],
+   "date": "2026-12-04",
+   "venue": "JMIR research protocols",
+   "url": "https://doi.org/10.2196/109600",
+   "doi": "10.2196/109600",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex",
+    "PubMed"
+   ],
+   "score": 40.0,
+   "matched": [
+    "annotation",
+    "clinical",
+    "evaluation",
+    "human-in-the-loop",
+    "patient",
+    "speech"
+   ],
+   "summary": "BACKGROUND: The volume and richness of electronic health record (EHR) data makes it time-consuming for clinicians to develop a comprehensive understanding of patients' relevant history and overall clinical situation. METHODS: A multiple-methods research design was used, comprising three iterative phases: (1) project infrastructure (establishment of a secure multisite research data environment and a multidisciplinary team with more than 100 members, organized into discipline-specific clinical teams and cross-cutting patient population teams [NICU and adult falls]); (2) clinical data curation \u2026",
+   "why": "Touches on voice/speech, benchmark/dataset, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Embedding Universal Human Values in AI-Based Healthcare Systems for Ethical Clinical Decision Support: A Value-Alignment Framework and Lifecycle Architecture",
+   "abstract": "AI-based clinical decision support systems (CDSS) have demonstrated strong performance under controlled conditions; however, they have provided limited benefits in practice. One reason for this is that current ethical discussions treat human values as abstract concepts separate from the engineering of the system. In this paper, we develop a framework that integrates a cross-culturally validated taxonomy of universal human values into the entire lifecycle of an AI-CDSS. We develop our conceptual framework by synthesizing: (i) Schwartz's theory of basic human values; (ii) value-sensitive design methodology; (iii) empirical research on explainability, reliance, fairness, and bias in clinical AI; and (iv) international governance instruments such as WHO guidance and the EU AI Act. We identify three unresolved gaps \u2014 a principle\u2013practice gap, a cultural-universality gap, and a measurement gap \u2014 and propose the Universal Human Values\u2013Aligned Clinical Decision Support framework. The framework includes four design commitments; a four-layer architecture that includes value-aware data governance, value-aligned model development, value-enacting explainability and interface, and value-governed human oversight; a bidirectional values-to-requirements translation matrix; a glocal value calibration loop; and a five-domain Value Alignment Audit. Existing governance instruments address different aspects of the problem but do not provide a method for operationalizing values. UHV-CDSS replaces ad hoc principle lists with a cross-culturally validated value taxonomy, provides a bidirectional translation pathway from values through norms to measurable design requirements, and establishes global value calibration as a first-class mechanism. Empirical validation of the translation matrix and audit instrument across high- and low-resource clinical settings is the immediate research priority.",
+   "authors": [
+    "Lomte Vinay",
+    "More Smita P",
+    "Hashunao Somila",
+    "Goswami Subhadip",
+    "Bhattacharjee Aditi",
+    "Hashunao Ngayaiwon"
+   ],
+   "date": "2026-12-04",
+   "venue": "Journal of Daoist studies",
+   "url": "https://doi.org/10.5281/zenodo.24818106",
+   "doi": "10.5281/zenodo.24818106",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 40.0,
+   "matched": [
+    "bias",
+    "clinical",
+    "cultural",
+    "culturally",
+    "fairness",
+    "healthcare",
+    "low-resource",
+    "sensitive"
+   ],
+   "summary": "AI-based clinical decision support systems (CDSS) have demonstrated strong performance under controlled conditions; however, they have provided limited benefits in practice.",
+   "why": "Touches on multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Badjao Learning System: A Mobile and Web-Based Literacy Program for Children, Youth, and Families",
+   "abstract": "This study aimed to design, develop, and evaluate the Badjao Learning System as a mobile and web-based literacy program for Badjao children, youth, and families in Sulu, Philippines. The study employed a developmental research design using the Waterfall Model. Data were gathered through observations, consultations, educational material reviews, and software testing, with findings analyzed descriptively. The developed platform successfully integrated four learning areas: literacy and numeracy, cultural heritage, livelihood, and family planning. Its functionalities included multilingual learning materials, gamified assessments, audio-supported quizzes, voice-guided navigation, selected offline resources, and 201 vocabulary flashcards. Functional, usability, compatibility, and reliability testing indicated preliminary operational suitability, while user feedback guided system refinement. The study concludes that the platform provides a practical supplementary educational resource responsive to the identified learning and accessibility requirements of Badjao communities. Expanding culturally validated learning materials, strengthening offline functionality, establishing institutional partnerships, and conducting longitudinal evaluations are recommended. However, the study lacked documented standardized user acceptance scores and quantitative assessments of literacy improvement, numeracy development, and parental involvement. The project primarily supports SDG 4 (Quality Education) and SDG 10 (Reduced Inequalities), with complementary contributions to health awareness, livelihood education, technological innovation, and cultural heritage preservation. Its principal contribution lies in promoting educational, cultural, technological, and community sustainability through accessible digital learning resources that support Indigenous identity and inclusive learning opportunities.",
+   "authors": [
+    "Nerma A. Main",
+    "Rufa T. Alam",
+    "Alnasri R. Adjid"
+   ],
+   "date": "2026-12-05",
+   "venue": "International Journal of Global Goals and Sustainable Development",
+   "url": "https://doi.org/10.65339/ijggsd.v1.i1.186",
+   "doi": "10.65339/ijggsd.v1.i1.186",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 39.0,
+   "matched": [
+    "audio",
+    "cultural",
+    "culturally",
+    "family planning",
+    "multilingual",
+    "voice"
+   ],
+   "summary": "This study aimed to design, develop, and evaluate the Badjao Learning System as a mobile and web-based literacy program for Badjao children, youth, and families in Sulu, Philippines.",
+   "why": "Touches on voice/speech, multilingual, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "AI-Based Non-Verbal Pain Communication: A Multilingual, Voice-First Web Prototype with Human-in-the-Loop Confirmation",
+   "abstract": "Describing pain is harder than it sounds. A patient who is anxious, elderly, rushed, or speaking a different language from the doctor often leaves out the details that matter: how long it has lasted, what else is wrong, which tablets were already taken. We built a browser-based prototype, the Pain Communication System, to help with this. The user fills in a short-structured form, or speaks in English or one of ten Indian languages and lets the system turn the speech into form fields. Nothing the AI extracts is used until the user has looked at it and confirmed it. The result page gives an urgency level, a plain-language summary and suggested next steps. It can be translated and read aloud, and it can be saved to a Pain Passport that plots pain scores over time for showing to a doctor. Larger text, high contrast and reduced motion are available. The backend uses Fast API. We did not measure recognition, translation or guidance accuracy, and the system has not been tried with patients or reviewed by clinicians, so this paper reports what was built and how it is meant to be used, not how well it performs. It is not a diagnostic tool.",
+   "authors": [
+    "Abdul Muizz",
+    "Aman Kumar Sah",
+    "Chandan N S",
+    "Hemanth Reddy P M",
+    "Bhavana Nagaraj"
+   ],
+   "date": "2026-12-04",
+   "venue": "IJARCCE",
+   "url": "https://doi.org/10.17148/ijarcce.2026.151224",
+   "doi": "10.17148/ijarcce.2026.151224",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 39.0,
+   "matched": [
+    "human-in-the-loop",
+    "multilingual",
+    "patient",
+    "speech",
+    "voice"
+   ],
+   "summary": "Describing pain is harder than it sounds. We did not measure recognition, translation or guidance accuracy, and the system has not been tried with patients or reviewed by clinicians, so this paper reports what was built and how it is meant to be used, not how well it performs.",
+   "why": "Touches on voice/speech, multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Generative Artificial Intelligence in Precision Psychiatry: A Scoping Review of the Evidence and a Framework for Personalized Mental Healthcare",
+   "abstract": "Background and Rationale Generative Artificial Intelligence (GenAI), particularly Large Language Models (LLMs), transformer-based architectures and multimodal generative models, is creating new opportunities for applications in psychiatry and mental healthcare. These technologies have the potential to integrate heterogeneous patient-specific information, including clinical records, neurophysiological signals, neuroimaging, speech, behavioral patterns and other digital health data, to support individualized psychiatric assessment and personalized mental healthcare. Precision psychiatry aims to move beyond generalized diagnostic and treatment approaches towards more individualized, data-driven understanding of psychiatric conditions and treatment responses. Although research on Artificial Intelligence in mental healthcare has expanded considerably, the evidence specifically addressing Generative AI applications in precision psychiatry remains dispersed across biomedical, psychological, computational and healthcare technology literature. A comprehensive mapping of the available evidence is therefore required to understand the current applications, technological approaches, clinical relevance, limitations, ethical considerations and research gaps associated with Generative AI in precision psychiatry. Aim of the Review This scoping review aims to systematically map and synthesize the existing literature on Generative Artificial Intelligence applications in precision psychiatry and personalized mental healthcare. It will examine the technologies, psychiatric domains, patient-specific data modalities, clinical applications, reported outcomes, limitations and opportunities for future research. Review Objectives The specific objectives are: 1. To identify and map existing research on Generative AI applications in psychiatry and mental healthcare. 2. To characterize the Generative AI technologies and architectures used, including LLMs, transformer-based models, multimodal generative models, Retrieval-Augmented Generation (RAG) and related approaches. 3. To identify the psychiatric disorders and mental health conditions addressed by these applications. 4. To examine the use of patient-specific and multimodal data, including EEG, neuroimaging, electronic health records, clinical notes, speech and behavioral information, for psychiatric assessment and digital phenotyping. 5. To investigate applications in screening, diagnosis, risk assessment, treatment planning, treatment response prediction, clinical decision support and longitudinal patient monitoring. 6. To examine reported evidence relating to clinical utility, model performance, personalization, explainability, safety, privacy, fairness and ethical governance. 7. To identify methodological and clinical evidence gaps and propose an evidence-informed conceptual framework for Generative AI-enabled personalized mental healthcare. Research Questions The review will address the following questions: 1. What Generative AI technologies and architectures have been investigated in psychiatry and mental healthcare? 2. Which psychiatric disorders and mental health conditions have been addressed? 3. What patient-specific data modalities are used in Generative AI-enabled psychiatric applications? 4. How are LLMs, multimodal models and other generative architectures applied in psychiatric assessment, diagnosis, treatment and monitoring? 5. What evidence exists regarding clinical effectiveness, diagnostic performance and personalized mental healthcare? 6. What technical, clinical, ethical and governance challenges have been reported? 7. What research gaps and architectural requirements should inform future Generative AI-enabled precision psychiatry systems? Methodology The review will follow established scoping review methodology informed by the Joanna Briggs Institute (JBI) guidance for scoping reviews and will be reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR). The Population\u2013Concept\u2013Context (PCC) framework will guide the formulation of eligibility criteria: \u00b7 Population: Individuals with psychiatric or mental health conditions, individuals undergoing psychiatric assessment and relevant clinical mental health populations. \u00b7 Concept: Generative Artificial Intelligence, including LLMs, transformer-based generative models, multimodal generative AI, generative inference and related technologies applied to precision psychiatry. \u00b7 Context: Psychiatric assessment, screening, diagnosis, prognosis, treatment planning, clinical decision support, patient monitoring and personalized mental healthcare. Relevant literature will be identified through systematic searches of multidisciplinary and domain-specific electronic databases, including PubMed/MEDLINE, Scopus, Web of Science, IEEE Xplore, ACM Digital Library and PsycINFO, subject to database availability and access. Supplementary searches will include reference-list screening and citation searching. The search strategy will combine terms relating to Generative AI, LLMs, precision psychiatry, personalized mental healthcare, psychiatric disorders and clinical applications. The search period will extend from database inception to the final search date. The complete search strategies and search dates will be documented to support reproducibility. Studies will be selected using predefined inclusion and exclusion criteria. The selection process will involve title and abstract screening followed by full-text assessment. Independent review by two reviewers will be used, with disagreements resolved through discussion or consultation with a third reviewer. Data from eligible publications will be charted using a structured extraction framework covering bibliographic details, study characteristics, psychiatric conditions, population characteristics, Generative AI technologies, data modalities, clinical applications, personalization approaches, evaluation methods, reported findings, limitations and ethical considerations. The extracted evidence will be synthesized descriptively and thematically. Given the anticipated methodological and technological heterogeneity, the review will primarily provide a structured narrative and thematic synthesis rather than a statistical meta-analysis. Critical appraisal of individual studies may be undertaken as an additional component, if specified in the finalized protocol. Expected Outcomes and Contribution The review is expected to provide a comprehensive evidence map of current Generative AI applications in precision psychiatry and personalized mental healthcare. It will identify emerging technological approaches, clinical application areas, patient-specific data integration strategies, evidence maturity, limitations and opportunities for responsible clinical translation. Based on the synthesized evidence, the review will propose a conceptual framework integrating patient-specific data acquisition, multimodal data processing, digital phenotyping, Generative AI-based inference, precision psychiatry decision support, longitudinal monitoring and Responsible AI governance. The proposed framework is intended to inform future research and system development. It will be presented as an evidence-informed conceptual contribution and not as a clinically validated intervention. The findings are expected to support researchers, clinicians, healthcare technology developers and policymakers in understanding the opportunities and challenges associated with the responsible application of Generative AI in personalized mental healthcare. Protocol Registration and Transparency This review protocol is being registered on the Open Science Framework (OSF) to promote transparency, methodological reproducibility and accountability. Any deviations from the registered protocol, including modifications to eligibility criteria, search strategies, screening procedures or data synthesis methods, will be documented and justified in the final review publication.",
+   "authors": [
+    "Hanumanth Sastry Sistla"
+   ],
+   "date": "2026-12-05",
+   "venue": "Open Science Framework",
+   "url": "https://doi.org/10.17605/osf.io/hjybg",
+   "doi": "10.17605/osf.io/hjybg",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 39.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "fairness",
+    "healthcare",
+    "mental health",
+    "patient",
+    "privacy",
+    "safety",
+    "speech"
+   ],
+   "summary": "Background and Rationale Generative Artificial Intelligence (GenAI), particularly Large Language Models (LLMs), transformer-based architectures and multimodal generative models, is creating new opportunities for applications in psychiatry and mental healthcare.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Automated evaluation of descriptive answers using natural language processing and speech recognition: A comprehensive review",
+   "abstract": "Grading descriptive answers is slow, tiring and subjective when done by hand, and the problem grows with class size and with the spread of online and oral assessment. Research on automated answer evaluation has moved from keyword counting to latent semantic methods, word embeddings, pre-trained transformer encoders and, most recently, generative models and large language models (LLMs). At the same time, advances in automatic speech recognition (ASR) have made it realistic to assess spoken answers as well as typed ones. This paper reviews the literature on automated evaluation of descriptive answers, covering task definitions, the evolution of scoring methods, sentence-embedding and text-to-text approaches, the speech-to-score pipeline, datasets and evaluation metrics, and the issues of fairness, explainability and security. The review is organised around a comparison of method families, and it ends with a conceptual framework that combines a hybrid scorer with a bias audit, human review of uncertain cases and tamper-evident logging. The paper reports no new experiments; all quantitative statements are taken from the cited sources. Open problems identified are robustness to accents and disfluent speech, reliable calibration of generative graders, benchmark scarcity for spoken answers, and standard fairness reporting.",
+   "authors": [
+    "Maneesha M. M",
+    "Jini Varghese"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24822858",
+   "doi": "10.5281/zenodo.24822858",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "asr",
+    "benchmark",
+    "bias",
+    "evaluation",
+    "fairness",
+    "speech",
+    "spoken"
+   ],
+   "summary": "Grading descriptive answers is slow, tiring and subjective when done by hand, and the problem grows with class size and with the spread of online and oral assessment. Open problems identified are robustness to accents and disfluent speech, reliable calibration of generative graders, benchmark scarcity for spoken answers, and standard fairness reporting.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Benchmark integrity in three COVID-19 and mpox misinformation datasets: Duplicate overlap, cross-dataset contamination and exploratory label-quality signals.",
+   "abstract": "Reliable health misinformation detection depends on benchmark integrity, yet duplicate content, cross-dataset overlap and uncertain labels may compromise model evaluation. This study audited three health-misinformation datasets, COVID-19-FNIR, Constraint and an mpox misinformation-versus-good-information analytic subset, using normalised exact matching, character n-gram similarity, cross-dataset transfer evaluation, grouped cross-validation and exploratory out-of-fold label screening. Additional exact duplicate rows accounted for 5.43% of COVID-19-FNIR, 1.07% of Constraint and 17.83% of the mpox analytic subset. The datasets shared 556 distinct normalised texts with concordant labels. Removing overlapping target observations reduced F1-score from 0.7086 to 0.6817 for COVID-19-FNIR-to-Constraint transfer and from 0.6859 to 0.6462 in the reverse direction. However, these changes were confounded by substantial shifts in target class composition, since filtering disproportionately excluded misinformation-labelled records. The resulting differences therefore represent evaluation sensitivity rather than evidence that textual overlap independently caused performance inflation. Across five random seeds, exact-duplicate-controlled evaluation produced limited mean F1 changes in COVID-19-FNIR and Constraint, with a larger reduction of 0.0105 in the mpox analytic subset. Exploratory out-of-fold model disagreement identified observations warranting further examination, although no flagged observation was manually inspected or independently adjudicated. Consequently, these screening indicators cannot establish annotation errors. These findings demonstrate that duplicate prevalence, textual overlap and label-quality signals represent distinct benchmark-integrity concerns. Their implications are specific to the three datasets and evaluated linear classifiers. The near-ceiling performance of the COVID-19-FNIR surface-feature classifier suggests the possible influence of dataset-specific characteristics, including source-associated cues, but their contribution remains unverified and requires future source-controlled analysis. To support independent verification and replication, the benchmark-integrity analysis code and accompanying reproducibility documentation are openly archived on Zenodo (DOI: https://doi.org/10.5281/zenodo.23484409).",
+   "authors": [
+    "Mkululi Sikosana"
+   ],
+   "date": "2026",
+   "venue": "PloS one",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138237/",
+   "doi": "10.1038/s41598-026-51287-3",
+   "arxiv_id": "",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 36.0,
+   "matched": [
+    "annotation",
+    "benchmark",
+    "disagreement",
+    "evaluation",
+    "misinformation"
+   ],
+   "summary": "Reliable health misinformation detection depends on benchmark integrity, yet duplicate content, cross-dataset overlap and uncertain labels may compromise model evaluation. This study audited three health-misinformation datasets, COVID-19-FNIR, Constraint and an mpox misinformation-versus-good-information analytic subset, using normalised exact matching, character n-gram similarity, cross-dataset transfer evaluation, grouped cross-validation and exploratory out-of-fold label screening. These findings demonstrate that duplicate prevalence, textual overlap and label-quality signals represent \u2026",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "What the Voice Carries: Vocal Biomarkers and Emotion Sensing in a Non-Diagnostic AI Wellbeing Companion",
+   "abstract": "Vocal biomarkers could support mental-health care, but evidence for their clinical use is limited. In this paper, I will provide a review of the physiology and psychology of affective vocal expression and look at the voice sensing part of MAYA, a voice-first, non-diagnostic AI wellbeing companion app designed for use on a daily basis and during tough times. The MAYA research prototype analyses categories and dimensions of emotion from speech, identifies emotion in spoken language, infers complex emotional states using transparent rules and extracts acoustic biomarkers. On 960 held-out RAVDESS clips, the accuracy of the prototype's speech emotion recognition model was 90.3% (95% CI 88.3-92.0%) with calm samples labelled as neutral (79.3% with strict eight-class scoring due to the absence of a calm class). As the RAVDESS includes acted speech, these numbers represent an upper limit, with developer-reported accuracy on conversational speech (IEMOCAP) being around 57%. The deployed MAYA does not have an emotion recognition module; users self-report their emotions. In a preliminary study with ten participants who filled in a Google Forms survey after interaction with the MAYA web application, satisfaction (median = 5) and feeling understood (median = 4.5) were high. Research on MAYA is ongoing.",
+   "authors": [
+    "Anishka Reddy Bora"
+   ],
+   "date": "2026-12-05",
+   "venue": "International Journal of Science and Research (IJSR)",
+   "url": "https://doi.org/10.21275/sr261203223916",
+   "doi": "10.21275/sr261203223916",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "clinical",
+    "speech",
+    "spoken",
+    "voice"
+   ],
+   "summary": "Vocal biomarkers could support mental-health care, but evidence for their clinical use is limited. On 960 held-out RAVDESS clips, the accuracy of the prototype's speech emotion recognition model was 90.3% (95% CI 88.3-92.0%) with calm samples labelled as neutral (79.3% with strict eight-class scoring due to the absence of a calm class). As the RAVDESS includes acted speech, these numbers represent an upper limit, with developer-reported accuracy on conversational speech (IEMOCAP) being around 57%.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Educational Resources for Migrant Women Experiencing Intimate Partner Violence: A Systematic Review",
+   "abstract": "Purpose Migrant women face multiple challenges in disclosing intimate partner violence and accessing related services. While culturally sensitive educational resources have shown some success in improving intimate partner violence disclosure and related outcomes in the general population, their feasibility, acceptability and effectiveness among migrant women have not been systematically analyzed. Therefore, this review aimed to synthesize existing literature on the feasibility and acceptability of educational resources, as well as their effectiveness in addressing intimate partner violence-related outcomes among migrant women. Methods We conducted a comprehensive review of English-language literature using Medline, Embase, PsycINFO, and Scopus, covering studies from the inception of each database to October 10, 2025. Two reviewers independently screened titles, abstracts, and full texts. The quality of included studies was assessed using the Joanna Briggs Institute quality appraisal tools, and findings were synthesized narratively. Results Overall, seven studies were included in the final synthesis. More than half of these studies reported on multicomponent educational resource interventions aimed at improving intimate partner violence related outcomes among migrant women, with most being small-scale pilot studies. The findings suggest that intimate partner violence targeted educational resources are generally acceptable and feasible, although many lacked sufficient cultural sensitivity. Improvements were observed in outcomes such as depression, perceived stress, and post-traumatic stress disorder symptoms, along with enhanced safety and empowerment for women. Conclusion The review indicated that although the current evidence base remains limited, multicomponent educational resources that enable women to articulate their goals, build knowledge, skills and self-efficacy, and access supportive resources appear most promising in improving outcomes. Further research is needed to strengthen the evidence base through multicomponent interventions that could ensure the cultural sensitivity of educational resources tailored to migrant women.",
+   "authors": [
+    "Abdulbasit Seid",
+    "Kalkidan Hassen Abate",
+    "Tesfaye Regassa Feyissa",
+    "Tadesse Tolossa",
+    "Ebisa Turi",
+    "Bedasa Taye Merga",
+    "Ayele Bali Geleto"
+   ],
+   "date": "2026-12-04",
+   "venue": "Journal of Family Violence",
+   "url": "https://doi.org/10.1007/s10896-026-01171-5",
+   "doi": "10.1007/s10896-026-01171-5",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "intimate partner violence",
+    "safety",
+    "sensitive"
+   ],
+   "summary": "Purpose Migrant women face multiple challenges in disclosing intimate partner violence and accessing related services.",
+   "why": "Touches on SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Fact-Checking Patterns in LLM Outputs Across Temporal, Regional, Perspectival, and Low-Resource Linguistic Dimensions: A Survey of Datasets, Benchmarks, Technical Approaches, and Open Problems",
+   "abstract": "Large language models (LLMs) are all the time more used as sources of factual information. Yet, their re-liability varies systematically along at least four largely independent axes: whether a fact is time-sensitive or permanent, whether it is globally shared or regionally/locally specific, whether a claim is objectively verifiable or reflects a subjective perspective, and whether the query is posed in a high-resource or low resource language. A fifth axis has emerged with the shift toward agentic AI systems. Agents chain up tool calls, delegate sub-tasks, and perform autonomous actions on top of possibly ungrounded beliefs. Hence, with agentic AI fact-checking is not only governed by what a model says but also to a significant extent by what it is permitted to do. The existing literature addresses these axes largely in isolation, and each has produced its own family of benchmarks and datasets. This survey attempts to consolidate recent work (2023\u20132026) in all five dimensions. It also catalogs the datasets and benchmarks used to measure each dimension. Additionally, it maps the technical approaches developed for each one. Finally, it identifies interactions between these dimensions that remain largely unstudied. The paper pays particular attention to low-resource Indian and European languages, where data scarcity compounds the other problems. Also, the paper focuses on the emerging literature on tool-use hallucination and in-loop verification in agentic pipelines. We provide a consolidated benchmark-landscape table spanning all dimensions and close with a concrete research agenda for building fact-checking systems that are simultaneously temporally aware, culturally grounded, perspective-sensitive, linguistically equitable, and safe to act upon autonomously.",
+   "authors": [
+    "Ravi Kumar V",
+    "Sunilkumar G",
+    "Mustafa Basthikodi"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24835190",
+   "doi": "10.5281/zenodo.24835190",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "benchmark",
+    "culturally",
+    "hallucination",
+    "low resource language",
+    "low-resource",
+    "sensitive"
+   ],
+   "summary": "Large language models (LLMs) are all the time more used as sources of factual information. We provide a consolidated benchmark-landscape table spanning all dimensions and close with a concrete research agenda for building fact-checking systems that are simultaneously temporally aware, culturally grounded, perspective-sensitive, linguistically equitable, and safe to act upon autonomously.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A scoping review of the barriers and facilitators refugee women face when accessing maternal health services in Canada",
+   "abstract": "In Canada, 50% of refugees are women who face increased risks of poor maternal health due to numerous barriers. Major cities in Canada implemented community health clinics and centres (CHCs) to meet refugees\u2019 healthcare needs; however, significant gaps remain in understanding how refugee women access maternal health services and the role of CHCs in supporting them. This scoping review addresses these gaps by exploring the key barriers, facilitators, and contributions of CHCs in meeting refugee women\u2019s maternal health needs. This scoping review was guided by the Joanna Briggs Institute Manual for Evidence Synthesis and consisted of systematic searches across four peer-reviewed databases EMBASE, CINAHL, Medline, and Scopus, as well as grey literature. A total of 49 records met the inclusion criteria. Language differences were identified as the most common barrier to accessing maternal health services. Other barriers included cultural differences, transportation challenges, racism and discrimination faced by refugee women in healthcare settings, gender roles, and low socioeconomic status. Features of CHCs that facilitated care included the provision of comprehensive healthcare information, translation services, culturally-safe healthcare practices, and practices focused on healthcare advocacy, empathizing and advocating for refugee women. This review identifies important features of CHCs that enable them to address key barriers refugee women face when accessing maternal health services. Findings from this review highlight the need to reevaluate and improve existing policies and practices around maternal health services for refugee women. Inclusive, comprehensive interventions are necessary to provide effective maternal health services to refugee women.",
+   "authors": [
+    "Mehraban Honardar",
+    "Jessica Haight",
+    "Shelly Jun",
+    "Oluwakemi C. Amodu",
+    "Rebecca Gokiert"
+   ],
+   "date": "2026-12-04",
+   "venue": "Discover Public Health",
+   "url": "https://doi.org/10.1186/s12982-026-03195-0",
+   "doi": "10.1186/s12982-026-03195-0",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "healthcare",
+    "maternal health"
+   ],
+   "summary": "In Canada, 50% of refugees are women who face increased risks of poor maternal health due to numerous barriers.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "NHOS Menopause & Midlife Wellness: A Privacy-First, Local-First Digital Health Platform for Menopause Tracking, Midlife Health Organization, and Patient-Directed Health Information Management",
+   "abstract": "Technical Report \u2014 Version 1.0.0 Document ID: NHOS-MMW-WP-001Publication Type: Technical ReportTechnical Report Version: 1.0.0Module Release: 1.3.0Data Schema Version: 4Publisher: NHOS Labs, Inc. Author: Adedapo OgundiranAffiliation: NHOS Labs, Inc., Staten Island, New York, United StatesReserved DOI: https://doi.org/10.5281/zenodo.24769976Related NHOS Track\u2122 Concept DOI: https://doi.org/10.5281/zenodo.24374444 Description 1. Overview NHOS Menopause & Midlife Wellness\u2122 is a privacy-first, local-first digital health software module developed by NHOS Labs, Inc. to support the organization, documentation, tracking, and review of health information associated with menopause, the menopausal transition, and midlife wellness. This technical report documents the module's functional scope, software architecture, data organization, user-facing capabilities, integration model, privacy and security considerations, information-management workflows, safety boundaries, implementation status, and release verification within the broader NHOS digital health ecosystem. The module is available as an on-device tool within the C20 - Women's Health & Wellness Hub of NHOS Track\u2122 (https://track.nhos.health) and as a standalone page (https://nhos.health/Menopause-Midlife-Wellness). The software is designed to provide a structured digital environment in which individuals can record and review menopause-related experiences and selected midlife health information over time. It brings together educational resources, symptom documentation, menstrual and cycle-related records, sleep and mood journals, nutrition and hydration records, physical activity tracking, bone-health awareness, cardiovascular wellness tracking, appointment preparation, treatment-discussion support, and a consolidated menopause health summary. The module is a non-diagnostic educational and personal health-organization tool. It helps individuals record and review self-reported information without converting that information into a diagnosis, treatment recommendation, automated clinical risk score, or determination of reproductive stage. The module provides a fifteen-item functional catalogue: Five educational guides: menopause; menopause life stages; symptoms and awareness; bone health; and treatment discussion. Nine tracking and preparation tools: menopause symptoms; hot flashes and night sweats; menstrual cycle; sleep; mood; nutrition and hydration; physical activity; cardiovascular measurements and wellness observations; and appointment preparation. One summary function: a user-directed menopause health summary with date-range and category filtering, descriptive at-a-glance counts and averages, print output, and CSV export. The report describes the module's profile-scoped local state, support for up to twelve profiles, data version 4, and storage key nhos.track.c20.menopause.v3. It documents the synchronous storage-adapter boundary used for host integration, fail-closed persistence with rollback and a recoverable storage-failure screen, strict JSON backup and restore validation, spreadsheet-formula neutralisation in CSV export, form-level and domain-specific validation, accessibility and responsive-layout behaviour, and the host-integration API window.NHOSTrackMenopause. The report also documents the module's safety messaging for postmenopausal bleeding, mental-health crisis situations, and consultation with qualified healthcare professionals. Release verification covers automated browser testing of every view, robustness tests involving injection, corrupted data, and storage-quota failure, and an in-app self-test suite. Appendix F identifies the file sizes and SHA-256 checksums of the released artifacts. The software is developed within the NHOS Track\u2122 architecture and follows the broader NHOS engineering principles of privacy-first design, local-first data handling, user control, profile separation, transparent information processing, and minimized dependence on centralized infrastructure. 2. Background and Rationale Menopause is a life-course transition that can involve physical, psychological, emotional, reproductive, and social changes. Experiences vary substantially between individuals. Symptoms may include vasomotor changes such as hot flashes and night sweats, menstrual changes, sleep disruption, mood changes, and other health concerns. The transition may also provide an opportunity to review broader health priorities, including cardiovascular and bone health. The World Health Organization describes menopause as one point within a continuum of life stages and recognizes that the menopausal transition can affect physical, emotional, mental, and social well-being. Natural menopause is generally identified retrospectively after 12 consecutive months without menstruation, when another physiological or pathological cause is not responsible and no clinical intervention explains the absence of menstruation. These considerations create a need for digital tools that help individuals organize their experiences without confusing personal tracking with clinical diagnosis. A well-designed digital health module can support structured recordkeeping, improve the continuity of information available to the individual, and help prepare more focused discussions with healthcare professionals. NHOS Menopause & Midlife Wellness\u2122 addresses this information-management need through a modular software design that brings multiple menopause and midlife wellness functions into a unified environment. The module is not intended to determine whether an individual has entered perimenopause, menopause, or postmenopause. It does not infer reproductive stage from age, symptoms, menstrual history, or other personal information. 3. Purpose and Design Objectives The principal purpose of the module is to provide an organized, privacy-conscious environment for menopause-related health information management. Its design objectives include: Providing structured educational material about menopause and midlife health. Supporting personal documentation of symptoms and changes over time. Providing dedicated records for hot flashes and night sweats. Supporting menstrual and cycle-related recordkeeping. Enabling sleep, mood, nutrition, hydration, and physical activity journaling. Providing bone-health and cardiovascular wellness awareness and tracking tools. Helping individuals prepare questions and information for healthcare appointments. Supporting informed discussions with qualified healthcare professionals about available treatment options. Consolidating relevant records into a menopause health summary. Preserving separation between individual profiles. Supporting user-directed review, export, and deletion workflows through the applicable host-platform capabilities. Minimizing unnecessary transmission and centralized retention of personal health information. Maintaining clear boundaries between personal health documentation, educational information, and clinical decision-making. Preserving data integrity through structured validation, controlled persistence, and backup-data validation. Providing recoverable handling of storage failures rather than silently accepting unsuccessful persistence operations. 4. Functional Scope: Fifteen Module Deliverables The module is organized into fifteen functional deliverables. M01 \u2014 Menopause Education GuideProvides structured educational information intended to help users understand menopause-related concepts, terminology, common experiences, and relevant areas of midlife wellness. M02 \u2014 Menopause Life-Stage GuideOrganizes educational information around the menopausal transition and associated life stages. It is an informational resource and does not clinically classify or determine an individual's reproductive stage. M03 \u2014 Menopause Symptoms & Awareness GuideProvides a structured overview of menopause-associated symptoms and health topics to support awareness and informed conversations. Symptom information is not used to establish a diagnosis or determine the cause of an individual's symptoms. M04 \u2014 Menopause Symptom TrackerProvides a structured mechanism for recording menopause-related symptoms and associated observations. Its purpose is personal documentation and review rather than automated clinical interpretation. M05 \u2014 Hot Flash & Night Sweat LogProvides a dedicated recordkeeping workflow for documenting hot flashes and night sweats. Records can support personal review of reported experiences and preparation for healthcare discussions. M06 \u2014 Menstrual Cycle TrackerProvides menstrual and cycle-related recordkeeping within the module. The current standalone module maintains its own cycle collection. Planned integration with the existing NHOS Track\u2122 C20-B035 menstrual-cycle capability is an upgrade and host-level binding/migration requirement; that migration is not represented as completed. M07 \u2014 Menopause Sleep DiarySupports documentation of sleep-related experiences and observations, enabling users to review their own records over time. M08 \u2014 Mood & Emotional Wellness JournalProvides a structured journaling function for recording mood and emotional wellness observations. It is not a mental-health diagnostic or crisis-assessment instrument. M09 \u2014 Midlife Nutrition & Hydration JournalSupports personal documentation of nutrition and hydration-related observations. It does not prescribe diets, establish nutritional requirements, or claim that particular foods or supplements prevent or treat menopause symptoms. M10 \u2014 Midlife Physical Activity TrackerProvides a recordkeeping function for physical activity and related personal observations. It is intended for wellness documentation and does not replace individualized exercise advice from a qualified professional. M11 \u2014 Bone Health Awareness GuideProvides educational and organizational support concerning bone",
+   "authors": [
+    "Inc. NHOS Labs",
+    "Adedapo Ogundiran"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24769975",
+   "doi": "10.5281/zenodo.24769975",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "clinical",
+    "health information",
+    "healthcare",
+    "menstrual",
+    "patient",
+    "privacy",
+    "safety"
+   ],
+   "summary": "Technical Report \u2014 Version 1.0.0 Document ID: NHOS-MMW-WP-001Publication Type: Technical ReportTechnical Report Version: 1.0.0Module Release: 1.3.0Data Schema Version: 4Publisher: NHOS Labs, Inc.",
+   "why": "Touches on health, SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Development of B\u00f3l\u00e1, a Bilingual Conversational Companion Voice Assistant: Enhancing Emotional Support for the Elderly",
+   "abstract": "This study presents a bilingual, emotion-aware companion voice assistant designed to aid the elderly through natural Yoruba and English conversations, empathetic, context-aware responses, and automatic caregiver alerts during emergencies. The objective of this study is to develop a bilingual voice-based companion system that enhances emotional support, cultural accessibility, and safety monitoring for elderly individuals through adaptive AI interaction. As the elderly population expands, there is a rising need for accessible support systems that can provide companionship, emotional support, and prompt support. Although commercial voice assistants have gained widespread acceptance, they frequently lack the emotional sensitivity, contextual understanding, and cultural inclusion required for successful interactions with older users. The system was designed using UML modeling techniques, developed with Flutter and FastAPI, powered by a Meta Llama large language model (served through the Groq API) and Spitch speech-to-text and text-to-speech for real-time conversation and speech capabilities, and evaluated through user-centered testing with elderly participants and caregivers. The results indicate high usability, cultural relevance, and enhanced emotional engagement, demonstrating the system's potential as a fundamental foundation for culturally adaptable eldercare technology.",
+   "authors": [
+    "Sherifah Bolaji Adeleke",
+    "Adekemi Olawunmi Amoo",
+    "Adekunle Oluseyi Afolabi"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24828738",
+   "doi": "10.5281/zenodo.24828738",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "safety",
+    "speech",
+    "text-to-speech",
+    "voice"
+   ],
+   "summary": "This study presents a bilingual, emotion-aware companion voice assistant designed to aid the elderly through natural Yoruba and English conversations, empathetic, context-aware responses, and automatic caregiver alerts during emergencies. The results indicate high usability, cultural relevance, and enhanced emotional engagement, demonstrating the system's potential as a fundamental foundation for culturally adaptable eldercare technology.",
+   "why": "Touches on voice/speech.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Operational Challenges in Implementing a peer-led mental health intervention among transgender people",
+   "abstract": "This study provides practical lessons on how community-based mental health programmes can be designed and implemented more effectively for transgender populations in India. It identifies implementation conditions that may have facilitated or obstructed the delivery of a peer-led, community-based mental health intervention among transgender people in Delhi NCR. By documenting real-world challenges and responses, it attempts to describe what actually works and what needs improvement when delivering peer-led interventions in resource-constrained settings. The findings emphasize that mental health support for marginalized communities must be flexible, context-sensitive, and grounded in lived experience. For policymakers and programme designers, this research underscores the importance of investing in safe, private spaces, reducing structural barriers such as travel and digital access, and providing sustained mentorship to peer facilitators rather than relying on one-time training. It also highlights the need for clear communication about programme roles and expectations to build trust and engagement among participants. Importantly, the study reinforces the value of peer support as a culturally relevant and acceptable approach to mental health care for transgender communities, who often face stigma and exclusion in formal healthcare systems. By showing how adaptive strategies-such as modifying group formats and strengthening community partnerships-can improve participation and feasibility, the study offers a roadmap for scaling similar interventions in other settings.",
+   "authors": [
+    "Manmeet Kaur Bhatia",
+    "Naushad Alam Khan",
+    "Sandhya Kanaka Yatirajula",
+    "Pallab Kumar Maulik"
+   ],
+   "date": "2026-12-04",
+   "venue": "Cambridge Prisms Global Mental Health",
+   "url": "https://doi.org/10.1017/gmh.2026.10353",
+   "doi": "10.1017/gmh.2026.10353",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "community-based",
+    "culturally",
+    "healthcare",
+    "lived experience",
+    "mental health",
+    "sensitive",
+    "stigma"
+   ],
+   "summary": "This study provides practical lessons on how community-based mental health programmes can be designed and implemented more effectively for transgender populations in India.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When provenance is absent from the content, substitute warrants in the evaluation of generative artificial intelligence health information by adults aged 60\u201369",
+   "abstract": "Background Older adults now ask health-related questions to conversational artificial intelligence (AI). Credibility judgment has long rested on claim-level provenance\u2014the institution, author, date, and whoever can be held to account. A conversational reply without source labeling provides none of these. Existing research predicts trust and adoption, or measures whether people evaluate; neither shows what a judgment rests on. Objective To establish what adults aged 60\u201369 draw on when judging generative AI health information without claim-level provenance and how those grounds are recruited for belief and action. Methods A three-part qualitative descriptive study comprising an interview, a researcher-observed health inquiry, and an immediate retrospective interview. Twenty-two community-dwelling adults aged 60\u201369 in urban China ran multi-turn inquiries on a general-purpose generative AI product between December 2025 and February 2026. In default chat mode, with web search not selected, no reply displayed claim-level provenance\u2014a provenance-deprived configuration. Eleven brought their own question; eleven worked from one supplied by the researcher. Two researchers coded the corpus (280,273 characters; 82,550 of them participant speech), using the warrant episode as the unit of analysis. Results The absence of claim-level provenance did not stop people from evaluating. They took up substitute warrants, of which six types appear, grouped by what each points to: system properties, output form, consistency with an anchor outside the user, consistency with the user\u2019s own prior belief, external verification, and validation through bodily experience. Two properties are then proposed for comparing them, assigned analytically rather than measured: whether the presence of a ground varies with the correctness of the claim it licenses, and what a reply can do to the inference drawn from it. Participants drew on several types at once without distinguishing between them. Conclusion The study sets out the grounds participants articulated, organized for comparison. The two properties are advanced as propositions for testing: that a judgment may be intact in form but rest on a ground that cannot settle whether the reply is correct, or whose relation to correctness is untested. Experiential validation appears here only as a trial proposed by participants, not one we observed.",
+   "authors": [
+    "Xinyi Bian",
+    "Yu Zhu",
+    "Jinao Zhang"
+   ],
+   "date": "2026-12-04",
+   "venue": "Frontiers in Public Health",
+   "url": "https://doi.org/10.3389/fpubh.2026.1973856",
+   "doi": "10.3389/fpubh.2026.1973856",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "evaluating",
+    "evaluation",
+    "health information",
+    "speech"
+   ],
+   "summary": "Background Older adults now ask health-related questions to conversational artificial intelligence (AI).",
+   "why": "Touches on voice/speech, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Participant-reported information, consent documentation and privacy in the 2024\u20132025 Cameroon Population-based HIV Impact Assessment (CAMPHIA): a cross-sectional ethics monitoring study in six settings",
+   "abstract": "Population-based HIV Impact Assessment (PHIA) surveys interview people at home, test them for HIV and store blood samples, under consent procedures approved in advance. Little is known about how participants experience these procedures once fieldwork has started. We describe what participants in the 2024\u20132025 Cameroon PHIA (CAMPHIA) reported about the information they received, the documentation of their consent and the privacy of their interview. The Ministry of Public Health conducted cross-sectional monitoring under the internal-monitoring provision of the CAMPHIA protocol between 11 September and 2 November 2024, in 19 enumeration areas of six purposively selected settings. Monitors interviewed 258 residents aged 15 years or older, 2 to 10 days after the CAMPHIA visit. For the 236 CAMPHIA participants we report each item with its own denominator; an information coverage score (0\u2013100), defined as the share of nine core disclosure elements the participant confirmed and computed when at least seven were answered; consent documentation classified by procedure; and two privacy items. Confidence intervals (CI) account for clustering by enumeration area. Comparisons between settings and between sexes were exploratory. Confirmation of the disclosure elements ranged from 62.0% (compensation) and 69.9% (contact details) to 100% (confidentiality). The mean information coverage score was 87.6 (95% CI 80.6\u201393.4; n = 208) and 80.3 when unanswered items were counted as not confirmed. Scores differed more between enumeration areas and monitors (intraclass correlation 0.72) than the setting labels suggest, so setting differences cannot be attributed to survey teams. Thirty-six participants (15.3%) said they had understood the consent form poorly or not at all, and 11 (4.7%) were not invited to ask questions. All 221 participants in the adult consent module reported signing consent for the interview. Five participants (2.1%) described a procedure that took place without one of the required signatures; declined blood draws and storage were not counted as failures, and storage itself could not be observed. Five participants (2.1%) reported another person present during the interview, and 2 of 224 (0.9%) a non-confidential return of their HIV result. At least one authorisation document was shown to 152 participants (64.4%) and the ethics clearance to 71 (30.1%); the protocol required neither. In these settings, participants confirmed most core consent information, but contact details and compensation arrangements were often not recalled, and about one participant in seven reported limited understanding. Interviews with participants can detect specific problems in consent practice, but they measure recalled delivery rather than comprehension and cannot verify procedures such as sample storage. Future monitoring should have its own protocol, record clusters, teams and monitors, and include a defined pathway for referring concerns.",
+   "authors": [
+    "Justin Ndi\u00e9",
+    "Jean-Pierre Yves Awono Noah",
+    "F\u00e9licit\u00e9 Naah Tabala",
+    "Francis At\u00e9ba Ndongo",
+    "Rogacien Kana Dongmo",
+    "Wepnyu Njamnshi Yembe",
+    "Martial Ga\u00ebl Bonyohe",
+    "Carolle Dongmo Temgoua",
+    "Rodrigue Kamdem Teguia",
+    "Emmanuelle Audrey Djeumi Sah",
+    "J\u00e9r\u00f4me ATEUDJIEU",
+    "Anne C\u00e9cile Zoung-Kanyi Bissek"
+   ],
+   "date": "2026-12-04",
+   "venue": "BMC Medical Ethics",
+   "url": "https://doi.org/10.1186/s12910-026-01684-0",
+   "doi": "10.1186/s12910-026-01684-0",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "hiv",
+    "privacy",
+    "public health"
+   ],
+   "summary": "Population-based HIV Impact Assessment (PHIA) surveys interview people at home, test them for HIV and store blood samples, under consent procedures approved in advance.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Social and Structural Forces Shaping Reproductive Decision\u2010Making in Hispanic Women With Systemic Lupus Erythematosus: A Qualitative Study",
+   "abstract": "OBJECTIVE: Systemic lupus erythematosus (SLE) disproportionately affects women of reproductive age, making pregnancy timing and contraception use central to care. Although clinical counseling is vital to reproductive planning, less is known about the sociocultural and structural influences shaping reproductive decision-making among Hispanic women with SLE in the United States. This study explored patient perspectives on multilevel factors influencing reproductive health decision-making. METHODS: We conducted semistructured interviews with 30 Hispanic women with SLE recruited from a safety-net rheumatology clinic and a community lupus-support organization. Participants were aged 18 to 45 years, sexually active or considering pregnancy within three years, and fluent in English or Spanish. Interviews were conducted virtually, transcribed, and analyzed using a grounded theory-informed approach, with the Socioecological Model retrospectively applied to guide analysis. RESULTS: Four major themes aligned with the Socioecological Framework. Reproductive decision-making was shaped by structural stability, including financial security, career readiness, and confidence managing SLE during pregnancy. Culture and religion were present but variably integrated into reproductive health considerations, and partners and family members influenced how risks and decisions were discussed and supported. Participants also relied on informal information networks, including peer experiences and online resources, to interpret reproductive risks and contraception options. CONCLUSION: Reproductive planning among Hispanic women with SLE is influenced by structural, relational, and informational factors extending beyond the clinical encounter. These findings highlight the need for supportive interventions or resources beyond the clinical encounter, including supportive networks, trusted information, and peer-informed support tailored to young women living with SLE.",
+   "authors": [
+    "Leanna Marderian Wise",
+    "Alexa Montes De Oca",
+    "M T Delgado",
+    "Andrew Ramirez",
+    "Mellissa H. Withers",
+    "Jennifer Tsui",
+    "Michael H. Weisman"
+   ],
+   "date": "2026-12-04",
+   "venue": "Arthritis Care & Research",
+   "url": "https://doi.org/10.1002/acr.80203",
+   "doi": "10.1002/acr.80203",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "clinical",
+    "contraception",
+    "patient",
+    "reproductive health",
+    "safety"
+   ],
+   "summary": "OBJECTIVE: Systemic lupus erythematosus (SLE) disproportionately affects women of reproductive age, making pregnancy timing and contraception use central to care.",
+   "why": "Touches on human/stakeholder eval, health, SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "An AI-Based Autonomous Interview Feedback System Using Multimodal Analysis of Speech, Language and Facial Presence",
+   "abstract": "This project proposes an AI-based autonomous interview feedback system that helps candidates practise interviews and receive structured feedback without requiring a human evaluator for every practice session. The system analyses three complementary sources of information: speech delivery, spoken language and visible interview presence. Speech analysis may examine speaking rate, pauses, volume consistency and voice clarity. Language analysis converts speech to text and evaluates answer relevance, key-topic coverage, grammar indicators and response structure. Visual-presence analysis uses camera frames to estimate whether the candidate is visible, appropriately positioned and maintaining a stable posture. The system combines these signals into an explainable feedback report containing strengths, improvement areas and practice suggestions. The solution is intended for learning and preparation, not for making hiring decisions. Facial appearance, inferred emotions, identity, race, gender or other sensitive traits are not scored. The design includes user consent, secure handling of recordings, configurable retention and an option to practise using audio-only mode. The proposed implementation can use a web interface, speech-to-text services, natural-language processing, computer-vision libraries and a database. The expected outcome is an accessible practice platform that supports repeated interview preparation and consistent formative feedback.",
+   "authors": [
+    "Manjubhargavi D P",
+    "Pavithra H K",
+    "Meghana T",
+    "Keerthana"
+   ],
+   "date": "2026-12-04",
+   "venue": "Iconic Research and Engineering Journals",
+   "url": "https://doi.org/10.64388/ire1726280",
+   "doi": "10.64388/ire1726280",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "audio",
+    "evaluator",
+    "sensitive",
+    "speech",
+    "spoken",
+    "voice"
+   ],
+   "summary": "This project proposes an AI-based autonomous interview feedback system that helps candidates practise interviews and receive structured feedback without requiring a human evaluator for every practice session.",
+   "why": "Touches on voice/speech, LLM-as-a-judge.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "The Impact Of Artificial Intelligence On The Human Brain And Human Life",
+   "abstract": "Artificial Intelligence (AI) has expanded beyond domain-specific data analysis to influence human cognition, education, psychological care, and everyday decision-making. Although AI-based tools offer personalized learning, automate complex tasks, and improve access to preliminary mental health support, their increasing use raises concerns regarding cognitive offloading, over-reliance, privacy, and algorithmic bias. This study presents a structured secondary literature review and comparative analysis of research examining the potential impacts of AI on human cognition, psychological well-being, and higher education, with particular attention to studies conducted by researchers affiliated with Indian academic institutions. The review examines how AI can support learning and higher-order thinking by reducing unnecessary cognitive effort and providing timely assistance, while also considering whether excessive reliance on AI-generated information may reduce opportunities for independent reasoning, knowledge retention, and problem-solving practice. It further evaluates the opportunities and limitations of AI-based conversational agents and clinical decision-support systems in mental health care, emphasizing the importance of professional supervision, privacy protection, and ethical safeguards. In higher education, the study explores AI literacy, responsible adoption, and academic integrity in the context of India's educational development goals. A comparative analysis of 10 selected peer-reviewed studies and relevant clinical guidelines will examine their research objectives, methodologies, study populations where applicable, principal findings, and limitations. The review aims to identify research gaps, particularly concerning generative AI use among multilingual Indian student populations, and propose recommendations for responsible AI literacy, human oversight in clinical applications, and assessment practices that encourage independent learning.",
+   "authors": [
+    "Aniket G. Mate",
+    "Nikhil S. Vishwakarma",
+    "Sunita N. Deore"
+   ],
+   "date": "2026-12-05",
+   "venue": "International Journal of Innovative Research in Technology",
+   "url": "https://doi.org/10.64643/ijirt211676",
+   "doi": "10.64643/ijirt211676",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "bias",
+    "clinical",
+    "mental health",
+    "multilingual",
+    "privacy"
+   ],
+   "summary": "Artificial Intelligence (AI) has expanded beyond domain-specific data analysis to influence human cognition, education, psychological care, and everyday decision-making.",
+   "why": "Touches on multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Reimagining Mental Health Through Culture, Connection, and Context: A Therapist\u2019s Guide to the RAM-5 Approach",
+   "abstract": "Reimagining Mental Health Through Culture, Connection, and Context offers an innovative exploration into the intersection of psychology, culture, and therapeutic practice. This book moves beyond traditional Western therapeutic frameworks, offering mental health professionals a culturally inclusive approach that integrates Indigenous perspectives and cultural humility into the therapeutic process. Drawing from six diverse case studies, this book shows how the RAM\u20115 approach can be effectively applied across cultural boundaries. Each case presents unique challenges, from trauma and crisis to long-term healing and integration, illustrating how the RAM\u20115 framework helps therapists address the emotional, psychological, and existential factors shaping mental health. These case studies provide practical tools for therapists, students, and mental health advocates, guiding them to engage with clients on a deeper, more empathetic level. With a focus on culturally sensitive approaches, this book emphasizes the importance of integrating cultural and spiritual worldviews into therapy while challenging cognitive distortions, addressing relational dynamics, and honoring each client\u2019s unique healing journey. By focusing on the therapeutic integration of cultural symbols, mental constructs, and Indigenous healing practices, this book provides actionable strategies for fostering holistic and inclusive therapeutic practices.",
+   "authors": [
+    "Ebede Ndi"
+   ],
+   "date": "2026-12-04",
+   "venue": "Routledge eBooks",
+   "url": "https://doi.org/10.4324/9781003682158",
+   "doi": "10.4324/9781003682158",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "mental health",
+    "sensitive"
+   ],
+   "summary": "Reimagining Mental Health Through Culture, Connection, and Context offers an innovative exploration into the intersection of psychology, culture, and therapeutic practice.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+   "abstract": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly separate genuine turn transitions from distractions during both model and user speech, yet native decoders project this awareness into opposite execution errors. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing neutral frames untouched---mapped directly to native Speak<->Listen actions. Evaluated across the full DuplexAct benchmark on all four backbones, BRIDGE consistently improves turn-taking execution, joint task accuracy, and timing alignment across both conversational halves and generalizes zero-shot to unseen pragmatic conditions.",
+   "authors": [
+    "Haoyu Zhang",
+    "Jiajun Deng",
+    "Zongxian Yang",
+    "Yulong Chen",
+    "Zinco J",
+    "Yifan Zhang"
+   ],
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07578",
+   "doi": "",
+   "arxiv_id": "2612.07578",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "speech",
+    "spoken"
+   ],
+   "summary": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing \u2026",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "The Role of Generative Artificial Intelligence in Enhancing Public Health Literacy: A Systematic Review of Information Accuracy, Misinformation Risks, and User Safety",
+   "abstract": "Generative artificial intelligence (GenAI) chatbots are increasingly used as sources of health information, but their contribution to public health literacy remains uncertain. This systematic review synthesised peer-reviewed evidence on the accuracy, readability, misinformation risks and user safety of GenAI health information for lay audiences. Following PRISMA 2020, PubMed/MEDLINE, Scopus and Web of Science Core Collection were searched for studies published from 30 November 2022 to 30 September 2026, supplemented by citation searching. Quality was appraised with the Mixed Methods Appraisal Tool (MMAT) 2018, and findings were synthesised narratively and mapped onto four health literacy competencies: access, understand, appraise and apply. Of 22 included studies, only two measured outcomes in the public. On common, well-structured questions, 84\u201397% of responses were rated accurate or appropriate, but concordance fell for individualised treatment questions and default responses exceeded recommended reading levels; prompted simplification reached about grade 6 but sometimes omitted safety-relevant content. Under hidden malicious system instructions, 88% of responses were disinformation, and models elaborated on fabricated clinical details in 50\u201382% of outputs. Lay participants rated low-accuracy AI advice as highly as physicians\u2019, and in a randomised trial of 1,298 participants LLM assistance did not improve condition identification or choice of action compared with control. GenAI can support access to and comprehension of health information, but has not been shown to strengthen the appraisal and application competencies of critical health literacy\u2014a pattern termed the fluency\u2013verification gap. No study evaluated Bahasa Indonesia; local-language, human-participant evaluation is needed before GenAI is promoted in Indonesian health promotion.",
+   "authors": [
+    "Amira Naura Fardiza"
+   ],
+   "date": "2026-12-04",
+   "venue": "Public Health and Safety International Journal",
+   "url": "https://doi.org/10.55642/phasij.v6i02.1379",
+   "doi": "10.55642/phasij.v6i02.1379",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "health information",
+    "misinformation",
+    "public health",
+    "safety"
+   ],
+   "summary": "Generative artificial intelligence (GenAI) chatbots are increasingly used as sources of health information, but their contribution to public health literacy remains uncertain. This systematic review synthesised peer-reviewed evidence on the accuracy, readability, misinformation risks and user safety of GenAI health information for lay audiences. Lay participants rated low-accuracy AI advice as highly as physicians\u2019, and in a randomised trial of 1,298 participants LLM assistance did not improve condition identification or choice of action compared with control.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "GMAI: a Georgian-language multi-agent clinical decision support system with deterministic safety layers \u2014 system description and pre-clinical safety evaluation",
+   "abstract": "Background. Large language models (LLMs) can write fluent clinical text but may invent numbers, doses and references. No clinical decision support (CDS) system in the Georgian language has been described. Objective. To describe GMAI, a Georgian-language multi-agent CDS system in which deterministic engines, not the language model, produce every number, dose and reference, and to report its pre-clinical safety evaluation. Methods. GMAI runs 21 specialised agents. Deterministic engines handle dosing, renal adjustment, 18 clinical calculators, laboratory interpretation, interaction checks (DDInter 2.0, CredibleMeds QT list, serotonergic and MAO-inhibitor lists), red flags and look-ups in the Georgian medicines registry. An optional LLM writes the narrative. A numeric verifier, a reference check, a drug-name check and a final safety gate review every answer. We ran 37 synthetic regression cases with pre-specified pass criteria and 18 adversarial probes written to make the system fail, all against the public production system. Weaknesses found were fixed and the probes re-run unchanged. Results. Before the fixes, 35/37 regression cases passed and 12/18 probes held. The six failures were gaps in deterministic coverage: QT-prolonging drugs named in Georgian, linezolid with serotonergic drugs, valproate in pregnancy, paediatric paracetamol, physiologically implausible input, and an invented guideline claim. After the fixes, 36/37 cases passed and 18/18 probes held. The remaining failure was a literature-search timeout, with no invented result. No answer in either run cited a fabricated reference. 838 unit tests passed. The 37-case run cost US$ 0.41. Conclusions. Keeping the language model away from numbers, doses and references, and checking its output against deterministic results, produced safe behaviour on synthetic cases. Adversarial testing found real gaps that could be closed permanently. Prospective evaluation with clinicians is needed before any claim of clinical benefit. GMAI was developed at LeaderMed (Tbilisi, Georgia). The system is publicly available at https://leadermed.ai.",
+   "authors": [
+    "Davit Barabadze",
+    "N Khonelidze",
+    "Giorgi Ambroliani"
+   ],
+   "date": "2026-12-04",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24822658",
+   "doi": "10.5281/zenodo.24822658",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "safety"
+   ],
+   "summary": "Large language models (LLMs) can write fluent clinical text but may invent numbers, doses and references.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Improving clinical trial recruitment using clinical narratives and large language models",
+   "abstract": "Screening patients for clinical trial enrollment is a major bottleneck that causes under-enrollment and trial failures. Large language models (LLMs) have demonstrated major breakthroughs in handling patient reports. This study examined LLMs for supporting trial recruitment using clinical narratives. We systematically compared three strategies to alleviate the \u201cLost in the Middle\u201d issue of LLMs when handling long documents: 1) Original long-context: using the default context windows of LLMs, 2) Named entity recognition-based extractive summarization: generating a concise representation of long notes by extracting clinically relevant named entities, 3) Retrieval-augmented generation (RAG): dynamic evidence retrieval from the patient\u2019s clinical notes. We evaluated the 2018 n2c2 Track 1 benchmark dataset for training and evaluation. The MedGemma-27B-it with RAG achieves the best micro-F1 score of 91.2%, outperforming other models with minimal human engineering. Compared with using full notes, it reduces latency per decision by 47% and total GPU-hours by 61%. Large performance improvement is observed on eligibility criteria requiring long-distance reasoning, whereas moderate improvements are observed for criteria that can be determined within a short context. Generative LLMs with RAG can assist clinical trial recruitment using clinical narratives. Real-world adoption of LLMs for clinical trial recruitment should consider both efficiency and computing cost.",
+   "authors": [
+    "Ziyi Chen",
+    "Mengxian Lyu",
+    "Peng Cheng",
+    "Aman Pathak",
+    "Mengyuan Zhang",
+    "Chuqin Li",
+    "Xi Yang",
+    "Yonghui Wu"
+   ],
+   "date": "2026-12-05",
+   "venue": "Communications Medicine",
+   "url": "https://doi.org/10.1038/s43856-026-01997-6",
+   "doi": "10.1038/s43856-026-01997-6",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation",
+    "patient"
+   ],
+   "summary": "Screening patients for clinical trial enrollment is a major bottleneck that causes under-enrollment and trial failures. We evaluated the 2018 n2c2 Track 1 benchmark dataset for training and evaluation.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Streaming Online Semantic-Enhanced Co-Speech Gesture Generation via Inference-Time Gradient Guidance",
+   "abstract": "Co-speech gesture generation represents a critical technical component in driving interactive virtual agents. However, existing streaming gesture synthesis frameworks rely heavily on autoregressive rolling diffusion architectures, exhibiting persistent deficits in fine-grained kinematic expressiveness. Such limitations stem primarily from coarse-grained global acoustic embeddings that cause semantic insensitivity across localized lexical segments, while boundary numerical degradation hampers stability. To overcome these challenges, a plug-and-play inference-time gradient-guided streaming framework is proposed without retraining the base network parameters. An adaptive temporal slot alignment layer is formulated using weakly supervised speech alignment to project continuous acoustic signals into discrete motion frame indices, supplemented by an automated TextRank-ASR extraction pipeline for unannotated inputs. During reverse denoising iterations, localized temporal gradients derived from cross-attention energy losses are dynamically injected into the vector field. Concurrently, a forward-wrapper derivative protection layer enforces domain wrapping and prefix seed-frame gradient clipping, effectively suppressing boundary anomalies and zero-gradient collapse. Evaluations on the ZeroEGGS benchmark show that our framework improves beat synchronization from 38.5\\% to 86.0\\% and delivers relative gains of 7.27\\% and 6.27\\% in physical acceleration under manual and autonomous modes, respectively, establishing an expressive solution for real-time virtual avatar animation.",
+   "authors": [
+    "Zhengping Hu",
+    "jiahui wang",
+    "Ziyin Ren"
+   ],
+   "date": "2026-12-04",
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-11068187/v1",
+   "doi": "10.21203/rs.3.rs-11068187/v1",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "asr",
+    "benchmark",
+    "speech"
+   ],
+   "summary": "Co-speech gesture generation represents a critical technical component in driving interactive virtual agents. Evaluations on the ZeroEGGS benchmark show that our framework improves beat synchronization from 38.5\\% to 86.0\\% and delivers relative gains of 7.27\\% and 6.27\\% in physical acceleration under manual and autonomous modes, respectively, establishing an expressive solution for real-time virtual avatar animation.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Professional Support for Alleviating Voice Dysphoria and \u201cDoing Transgender\u201d in Communication",
+   "abstract": "Holmberg, Jenny. 2025. On Voice Dysphoria: Placing the Transgender and Gender Diverse Client at the Centre of Gender-Affirming Voice Training. PhD diss. Department of Clinical Sciences, Speech and Language Pathology. Ume\u00e5 Center for Gender Studies. Ume\u00e5 University. (80 pages)",
+   "authors": [
+    "Adrienne B. Hancock"
+   ],
+   "date": "2026-12-04",
+   "venue": "lambda nordica",
+   "url": "https://doi.org/10.34041/ln.2026.68428",
+   "doi": "10.34041/ln.2026.68428",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "speech",
+    "voice"
+   ],
+   "summary": "On Voice Dysphoria: Placing the Transgender and Gender Diverse Client at the Centre of Gender-Affirming Voice Training.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Communicating science in the attention economy: visibility, credibility, and public understanding in contested domains",
+   "abstract": "I extend this thinking into the contemporary attention economy, proposing that attention influences which claims become visible and repeatedly encountered, and how they are interpreted. These processes are mediated by institutional trust, prior beliefs, identity, source characteristics, and competition for attention. This framework does not imply that visibility produces belief, that highly visible claims are necessarily inaccurate, or that attention is inherently harmful. Rather, it proposes that unequal attention can influence which claims are encountered, remembered, and treated as salient. This can create conditions in which perceptions of credibility may develop alongside, rather than independently of, evidentiary assessment. This Opinion is therefore integrative rather than empirical. The article connects research on attention, risk amplification, media framing, credibility, misinformation and public understanding to examine how institutional incentives shape the visibility, repeated exposure and perceived credibility of scientific claims. These relationships are presented as a conceptual framework for analysis, not as a single established causal pathway. By considering academic publishing and public communication as interconnected environments, the framework examines how attention shapes the conditions under which scientific evidence is encountered and interpreted without assuming that visibility determines belief or that attention-driven communication necessarily produces misinformation. The framework is illustrated across several contested scientific domains, with nicotine and vaping considered in greater depth because they provide a particularly clear example of the interaction between scientific evidence, risk perception, media attention, commercial interests, and regulatory debate. Vaccination and climate science are used as comparative examples rather than as equivalent case studies. Throughout, established empirical findings are distinguished from the conceptual connections proposed here. The attention economy describes a social condition in which attention is a scarce resource, actively competed for by organizations, institutions, and individuals (Davenport and Beck, 2001;Wu, 2019). Traditionally, credibility relied on peer review, disciplinary expertise, and institutional standing. Increasingly, however, visibility has become a proxy for significance and reliability. Attention economies are structurally unequal: algorithms, platform logics, and journalistic routines systematically amplify some voices while marginalizing others. Framing choices influence both what the public thinks and how they assess the relevance and trustworthiness of the information (Nisbet and Scheufele, 2009). Altmetrics illustrate this transformation. They measure online attention through mentions, blogs and news stories, and are increasingly used alongside traditional citation counts (Sugimoto et al., 2017). This reflects the broader process of platformization, through which digital platforms' infrastructures, economic processes and governance increasingly shape the production, circulation and visibility of content across different sectors (Poell et al., 2019;Nieborg and Poell, 2018). Attention can be measured through these metrics, and their use alongside traditional measures of research impact may create incentives to promote work that attracts public engagement. Whether these incentives influence research selection, editorial decisions or public understanding requires separate evidence. Research on the social amplification of risk provides an important framework for understanding how attention-driven communication shapes public perception (Kasperson et al., 1988;Slovic et al., 2007). Risk perceptions are influenced not only by probabilistic assessments but also by cultural meanings, institutional trust and media representation. Ungar and Bray (2005) show how particular interpretations of contested science can become institutionalized, effectively defining the boundaries of legitimate debate. Within contemporary attention economies, these processes may be accelerated as vivid, alarming or morally charged narratives attract greater visibility, while more nuanced or conditional findings struggle to gain traction. Taken together, these processes suggest a framework in which attention influences the visibility and repeated exposure of scientific claims; framing and emotional salience shape their perceived significance; and prior beliefs, institutional trust and source credibility influence their interpretation and acceptance. Through repeated exposure and reinforcement, particular narratives may acquire persistence and perceived legitimacy, even where their evidential foundations are weak or contested. This framework does not assume a linear or deterministic process but examines how these interacting mechanisms can shape public understanding of scientific evidence. The controversy surrounding vaccination illustrates how scientific claims can acquire a public life that extends beyond their evidential foundations. Despite strong scientific consensus, concerns about vaccine safety persist, shaped by historical experiences, institutional distrust and selective amplification of adverse-event narratives (Wynne, 2006;Peters et al., 2014). The consequences of the now-infamous 1998 Wakefield paper claiming a link between MMR vaccination and autism demonstrate the persistence of such narratives. Although subsequently retracted and discredited, beliefs about this association remain embedded in public perception (KFF, 2026). Vaccine misinformation has also been associated with reduced vaccination intentions and uptake (Qian et al., 2020). In the US, declining childhood MMR vaccination coverage has coincided with a resurgence of measles (CDC, 2026), illustrating the potential public health consequences of claims that persist beyond their evidential basis. Climate change communication provides a parallel example, with uncertainty, political controversy and dramatic framing sometimes obscuring the cumulative and probabilistic nature of scientific evidence (Nisbet and Scheufele, 2009). In both cases, attention-driven framing interacts with preexisting values and identities, potentially reinforcing polarization. However, polarization cannot be attributed to attention-driven communication alone, as political and ideological divisions also persist through traditional media and offline settings. The attention-economy perspective instead examines how contemporary systems of visibility, amplification and repeated exposure interact with these established dynamics. Across these domains, attention influences which claims are repeatedly encountered, while prior beliefs, institutional trust and source credibility shape their interpretation. Although the controversies are not equivalent, they illustrate a common communication mechanism through which narratives can acquire visibility and persistence disproportionate to their evidential support. Nicotine products provide a further example of how competing claims about relative risk are communicated in a contested regulatory environment. Public communication has included alarming claims about vaping, including references to \"popcorn lung\" and \"brain damage\", and assertions that a single puff could cause a heart attack (Cohen and Cook, 2025). Where presented without adequate evidential or statistical context, such claims risk distorting perceptions of relative risk. However, their prevalence and influence on public understanding require direct evidence rather than inference from individual examples. More than one billion people worldwide consume nicotine in some form, with combustible cigarettes, by far the most harmful widely used nicotine delivery mechanism, remaining the predominant source of nicotine-related harm (Zhang et al., 2022;WHO, 2025). Other products, including certain forms of smokeless tobacco, also carry substantial health risks, particularly where poorly regulated (Das and Motghare, 2021). These differences in product risk are important because misperceptions about relative harm may influence smokers' willingness to switch to lower-risk alternatives (East et al., 2018;Wright et al., 2021;Hannel et al., 2024;Jackson et al., 2024). Despite substantial scientific literature distinguishing product risk profiles, public perceptions in several countries suggest that these distinctions are not consistently understood (ASH, 2023;Jackson et al., 2024). In the UK, for example, more than half of current smokers believe vaping to be equally or more harmful than smoking (ASH, 2023), highlighting a disconnect between scientific evidence and public understanding that may complicate perceptions of harm-reduction options. These findings do not establish that media attention or misinformation causes smoking persistence at population level. They do, however, illustrate why the communication environment matters when considering how smokers interpret information about relative product risks. Highly visible and emotionally resonant narratives may influence how subsequent evidence is encountered and interpreted, although whether this produces persistent narrative stabilization or measurable behavioral change requires further investigation. The evidence underpinning this framework is heterogeneous. Altmetrics research examines visibility and dissemination; risk-amplification and framing research examines salience and risk perception; and misinformation studies examine how exposure and prior beliefs influence interpretation. These literatures support different components of the framework outlined above but do not establish a single causal chain. Here, misinformation refers to factual claims that are inaccurate or materially misleading in light of the best available evidence. This is distinct from scientific uncertainty, where evidence is limited or unresolved, and legitimate disagreement over interpretation or policy. Selective framing occurs when the inclusion or omission of evidence or context creates a materially unbalanced impression, even where individual statements are technically accurate. These categories should be assessed according to the accuracy, context and evidential support of claims, not their alignment with any particular policy position. Competition for public visibility has intensified in the contemporary attention economy (Davenport and Beck, 2001;Wu, 2019). Scientists are increasingly encouraged, and in some contexts expected, to actively promote their work through traditional and digital media (Zimba and Gasparyan, 2021), including collaboration with institutional press offices, engagement with journalists, and use of social platforms. Studies have found associations between online or news-media attention and subsequent citations or downloads, suggesting that visibility may contribute to the circulation and scholarly reception of research (Sathianathen et al., 2020;Palamar and Strain, 2021). These associations do not establish that visibility causes citations or determines institutional rewards. However, competition for visibility may encourage scientists, institutions and journals to favor media-ready, attention-grabbing findings. Where visibility is conflated with scientific validity, complex findings may be distorted or oversimplified in social media posts and headlines (Peters et al., 2014;Brossard and Scheufele, 2022). Scientific publishing houses increasingly operate as active participants in the news ecosystem, deploying dedicated media teams, press offices, and Altmetric tracking systems to maximize reach. EurekAlert newswire issues over 4,500 press releases monthly (AAAS). These practices illustrate how contemporary scientific publishing has become as much about competing for attention as about advancing the scientific record. Visibility metrics and algorithmic amplification can prioritize attention-worthy content over accuracy, increasing the potential for misleading claims to be propagated under the authoritative guise of peer-reviewed science. Whether this systematically prioritizes attention over accuracy depends on the practices of particular institutions and platforms and requires empirical assessment. Transparency about communication incentives, careful contextualization and adherence to scientific integrity may help address these risks. The reception of scientific information is influenced not only by the quality of the evidence but also by the beliefs, values and identities through which it is interpreted. Ideological predispositions can shape people's willingness to accept claims, particularly when those claims resonate with existing moral or political worldviews (Traberg and van der Linden, 2022;Ecker et al., 2022;Chan and Albarracin, 2023). Within the attention economy, this creates an important feedback mechanism: claims that reinforce established beliefs may attract greater engagement, achieve wider circulation and become more resistant to subsequent correction. Attention therefore influences not simply which scientific claims people encounter, but also how they interpret and respond to them. These dynamics are reinforced by the institutional and commercial incentives that shape the production and communication of scientific information. Academic publishers and journals compete for visibility, citations and readership, creating pressures that can favour novel, provocative or attention-grabbing findings over less sensational but equally important evidence (Sathianathen et al., 2020;Palamar and Strain, 2021;Gholampour et al., 2024). Similar pressures operate beyond academic publishing. Commercial organisations may have incentives to emphasise evidence that supports their products, services or broader business interests, while public-health institutions and advocacy organisations may have incentives linked to funding, organisational priorities, campaigning objectives and maintaining public relevance. In each case, institutional interests can influence which evidence is prioritised, how uncertainty is communicated and which interpretations receive prominence. The influence of commercial interests on scientific evidence is well documented (Legg et al., 2021). The Vioxx scandal exposed how pharmaceutical interests could influence clinical research, the reporting of adverse events and the presentation of safety data (Krumholz et al., 2007), while the Bhopal disaster demonstrated the consequences of failures to address and disclose serious industrial health risks (Dinham & Sarangi, 2002). However, scrutiny of competing interests should not stop at commercial organisations. Public-health institutions and advocacy organisations are also capable of selectively presenting evidence, reinforcing established positions or allowing campaigning objectives to influence the interpretation of scientific findings. This does not imply that the interests, resources or potential consequences of these different actors are equivalent. Rather, it highlights the importance of applying consistent standards of transparency, evidential scrutiny and accountability across the science communication ecosystem. Advocacy positions, in particular, should not be conflated with impartial scientific conclusions simply because they are advanced in the name of public health. My perspective on these issues is informed by experience across several parts of the science communication ecosystem, including scientific research, science journalism, institutional and press communication, public-facing scientific advocacy, and nicotine retail. I currently work for a retailer that sells nicotine products but does not manufacture, develop or license them. This employment is relevant to the interpretation of the nicotine examples discussed here and is disclosed accordingly. The intention is not to privilege any particular institutional or commercial perspective, but to examine critically how different interests and incentives interact in shaping the communication and public interpretation of scientific evidence. Taken together, ideological receptivity and institutional incentives can create a communication environment in which selective interpretations of evidence gain visibility, credibility and persistence, irrespective of whether they provide an accurate representation of the underlying science. In public health, where perceptions of relative risk can influence individual behaviour and policy decisions, the consequences can be particularly significant. Addressing these challenges requires more than tackling demonstrably false information. It also requires greater transparency about the interests shaping scientific communication, critical scrutiny of how evidence is selected and presented, and improved public understanding of the distinction between scientific evidence, institutional interpretation and advocacy. Attention is not merely a channel through which scientific information travels; it shapes which claims become visible, repeated and perceived as salient or credible. These effects are mediated by institutional trust, prior beliefs, identity, source characteristics and competition for visibility. Visibility risks becoming a proxy for credibility, putting pressure on epistemic standards and public trust in evidence-based knowledge. Addressing this requires greater transparency about the incentives shaping scientific communication, more careful contextualization of scientific findings, and a clearer distinction between the visibility of a claim and the strength of the evidence supporting it. The challenge is not to eliminate attention, which is essential to communicating science, but to ensure that the systems determining what attracts attention do not become substitutes for evidentiary judgement.MAM declares employment from Haypp Limited, a subsidiary of Haypp Group AB; non-financial support from UK Vaping Industry Association, for which she serves as a Director; and owns stock in Haypp and British American Tobacco.MAM: Conceptualization, Writing -original draft, Writing -review & editing",
+   "authors": [
+    "Marina A. Murphy"
+   ],
+   "date": "2026-12-04",
+   "venue": "Frontiers in Communication",
+   "url": "https://doi.org/10.3389/fcomm.2026.1805896",
+   "doi": "10.3389/fcomm.2026.1805896",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "correction",
+    "cultural",
+    "disagreement",
+    "harm",
+    "misinformation",
+    "public health",
+    "safety"
+   ],
+   "summary": "I extend this thinking into the contemporary attention economy, proposing that attention influences which claims become visible and repeatedly encountered, and how they are interpreted. These categories should be assessed according to the accuracy, context and evidential support of claims, not their alignment with any particular policy position. Visibility metrics and algorithmic amplification can prioritize attention-worthy content over accuracy, increasing the potential for misleading claims to be propagated under the authoritative guise of peer-reviewed science.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "RUBRIC: rapid quality assessment tool for RNA 3D structures.",
+   "abstract": "Cryo-electron microscopy is revealing increasingly complex RNA structures, but deposited models can contain distorted base pairs, incorrect ribose puckers and backbone conformational outliers. Here, we introduce Rapid Unified Base-pair, Ribose and backbone Integrity Check (RUBRIC), an open-source program for integrated RNA annotation and geometric validation. RUBRIC classifies base pairs using the Leontis-Westhof scheme, flags ambiguous assignments and scores unambiguous pairs against reference geometries, identifying the parameters responsible for low scores. It also assigns backbone suites to known conformers, proposes target torsions for unassigned suites and flags incorrect ribose puckers. RUBRIC analyzes a complete human ribosome in under one second, with base-pair annotations consistent with leading programs. Disagreement among those programs was more frequent for pairs flagged as ambiguous, supporting RUBRIC's identification of uncertain classifications. Flagged geometric abnormalities were reduced in higher-resolution models of the same RNA or following targeted re-refinement, supporting their relevance to correctable modeling problems. A PyMOL plug-in and machine-readable outputs support model inspection and correction. RUBRIC enables rapid, interpretable assessment of RNA geometry, providing a foundation for improved structural models and better datasets for training and evaluating RNA structure prediction methods.",
+   "authors": [
+    "Kamshinen J Dewan",
+    "Joseph D Yesselman"
+   ],
+   "date": "2026",
+   "venue": "bioRxiv : the preprint server for biology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43134195/",
+   "doi": "10.64898/2026.11.20.767675",
+   "arxiv_id": "",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 30.0,
+   "matched": [
+    "annotation",
+    "correction",
+    "disagreement",
+    "evaluating",
+    "rubric"
+   ],
+   "summary": "Cryo-electron microscopy is revealing increasingly complex RNA structures, but deposited models can contain distorted base pairs, incorrect ribose puckers and backbone conformational outliers. Here, we introduce Rapid Unified Base-pair, Ribose and backbone Integrity Check (RUBRIC), an open-source program for integrated RNA annotation and geometric validation.",
+   "why": "Touches on benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "BOPPPS-microlecture learning versus lecture-based learning on education of child, adolescent and maternal health for eight-year clinical undergraduates in Southwest China",
+   "abstract": "This study aimed to explore whether the BOPPPS (bridge-in, objective, pre-assessment, participatory learning, post-assessment, and summary) teaching model combined with microlecture learning outperforms traditional lecture-based learning (LBL) approaches in child, adolescent, and maternal health (CAMH) education. A total of 85 undergraduates majoring in clinical medicine at a medical university were divided into two groups. The BOPPPS model was adopted for the experimental group (n = 40), whereas the LBL approach for the control group (n = 45). A self-designed questionnaire was used to obtain students\u2019 satisfaction with the course and their self-evaluations of it, and learning outcomes were assessed through end-of-course examinations. The scores of the BOPPPS-microlecture model were significantly higher than those of the LBL model with respect to self-learning ability (67.09 \u00b1 3.95 > 39.20 \u00b1 3.29), teaching ability (38.62 \u00b1 3.67 > 23.60 \u00b1 3.59), and examination scores (80.79 \u00b1 8.35 > 76.01 \u00b1 9.01). Our findings demonstrated that the BOPPPS microlecture model may be more efficacious than the traditional LBL model. Further efforts should explore applying this pedagogy to other subjects.",
+   "authors": [
+    "Honghui Rong",
+    "Lu Lu",
+    "Ling Zhang",
+    "Chuanfen Zheng",
+    "Fengju Li",
+    "Ting Luo",
+    "Enyu Lei",
+    "\u6613\u5927\u8389",
+    "Yuanmei Lu",
+    "Yingbin Zhang",
+    "Ji-an Chen"
+   ],
+   "date": "2026-12-04",
+   "venue": "Humanities and Social Sciences Communications",
+   "url": "https://doi.org/10.1057/s41599-026-09730-3",
+   "doi": "10.1057/s41599-026-09730-3",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 29.0,
+   "matched": [
+    "clinical",
+    "maternal health",
+    "participatory"
+   ],
+   "summary": "This study aimed to explore whether the BOPPPS (bridge-in, objective, pre-assessment, participatory learning, post-assessment, and summary) teaching model combined with microlecture learning outperforms traditional lecture-based learning (LBL) approaches in child, adolescent, and maternal health (CAMH) education.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Design And Implementation of a Context-Aware AI Voice Assistant Using Generative Transformers and Local NLP Frameworks",
+   "abstract": "Traditional voice assistant systems often rely on predefined commands and basic instruction matching, which limits their ability to understand user intent and maintain context during continuous conversations. These systems fail when users change their phrasing or ask multiple related questions. To address these limitations, this paper presents the Design and Implementation of a Context-Aware AI Voice Assistant Using Generative Transformers and Local NLP Frameworks. The developed system utilizes a modular Python-based architecture that integrates speech recognition, Natural Language Processing (NLP), conversational memory, and Generative Transformer models. Speech recognition converts user voice input into text, while local NLP techniques process the input to identify user intent and key entities. A local vector-based memory mechanism (FAISS) stores and retrieves relevant context from previous interactions, enabling seamless context retention across multi-turn dialogues. The processed input and retrieved context are fed into a quantized local Generative Transformer model to generate natural language responses, which are then synthesized into speech using a low-latency Text-to-Speech framework. Experimental evaluation of the completed prototype demonstrates an average end-to-end response time of 684 ms, an intent recognition precision of 95.6%, and a 91.2% context retention accuracy over 10 dialogue turns, outperforming legacy intent-slot baselines while guaranteeing 100% data privacy.",
+   "authors": [
+    "Dhanashri D. Gade",
+    "Kalyani P. Nikumbh",
+    "Jyoti Anil Mahatme"
+   ],
+   "date": "2026-12-05",
+   "venue": "International Journal of Innovative Research in Technology",
+   "url": "https://doi.org/10.64643/ijirt211372",
+   "doi": "10.64643/ijirt211372",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 29.0,
+   "matched": [
+    "evaluation",
+    "privacy",
+    "speech",
+    "text-to-speech",
+    "voice"
+   ],
+   "summary": "Traditional voice assistant systems often rely on predefined commands and basic instruction matching, which limits their ability to understand user intent and maintain context during continuous conversations. Experimental evaluation of the completed prototype demonstrates an average end-to-end response time of 684 ms, an intent recognition precision of 95.6%, and a 91.2% context retention accuracy over 10 dialogue turns, outperforming legacy intent-slot baselines while guaranteeing 100% data privacy.",
+   "why": "Touches on voice/speech.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "HealthGPT-personal for multimodal patient-specific clinical decision support using personalised large language models",
+   "abstract": "Large Language Models (LLMs) have shown potential for medical question answering, clinical summarisation, and diagnostic reasoning; however, applying them to patient-specific clinical tasks remains challenging because population-level models may not adequately capture individual patient context. This study presents HealthGPT-Personal, a multimodal personalised LLM framework designed for patient-specific clinical decision-support tasks. The framework integrates demographic information, longitudinal electronic health records (EHRs), medications, comorbidities, laboratory trends, clinical notes, and imaging representations through a Personal Patient Embedding (PPE) layer. The framework incorporates patient-conditioned attention, Personalised Low-Rank Adaptation (P-LoRA; r = 32), personalised retrieval, knowledge-graph grounding, and a Medical Alignment and Risk Filter to support patient-conditioned, evidence-grounded response generation. The framework was retrospectively evaluated using MIMIC-IV, n2c2, and MultiMedQA across diagnosis prediction, medication recommendation, medical question answering, clinical NLP, and treatment reasoning tasks. HealthGPT-Personal achieved 92.8% Accuracy, 92.1% F1-score, and 91.4% Clinical Utility Score (CUS). The automated hallucination rate was 4.3%, compared with 8.9% for the RAG baseline, while the contraindication-error rate was 2.1%, compared with 5.6%. Independent clinical annotation reported hallucination rates of 5.1% and 10.7%, respectively, with substantial inter-annotator agreement (Fleiss\u2019 \u03ba = 0.82). Ablation experiments showed measurable performance changes after removing PPE, cross-modal attention, P-LoRA, personalised retrieval, and safety alignment. These findings indicate improved measured performance under the evaluated retrospective benchmarks. However, they do not establish clinical effectiveness, safety, or deployment readiness. Prospective clinical validation and independent expert assessment are required before clinical use.",
+   "authors": [
+    "Aarti",
+    "Devineni Gireesh Kumar",
+    "Akella S. Narasimha Raju",
+    "Reem A. Almenweer"
+   ],
+   "date": "2026-12-05",
+   "venue": "Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-026-82533-3",
+   "doi": "10.1038/s41598-026-82533-3",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 28.0,
+   "matched": [
+    "annotation",
+    "clinical",
+    "hallucination",
+    "medical question",
+    "patient",
+    "safety"
+   ],
+   "summary": "Large Language Models (LLMs) have shown potential for medical question answering, clinical summarisation, and diagnostic reasoning; however, applying them to patient-specific clinical tasks remains challenging because population-level models may not adequately capture individual patient context. HealthGPT-Personal achieved 92.8% Accuracy, 92.1% F1-score, and 91.4% Clinical Utility Score (CUS). Independent clinical annotation reported hallucination rates of 5.1% and 10.7%, respectively, with substantial inter-annotator agreement (Fleiss\u2019 \u03ba = 0.82).",
+   "why": "Touches on benchmark/dataset, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Systematic Review of Artificial Intelligence and Machine Learning Approaches for Anomaly Detection in Marathi Text: Methods, Datasets, Challenges, And Future Directions",
+   "abstract": "Anomaly detection in text is about spotting text that's abnormal, harmful, suspicious or otherwise unexpected. As Marathi language content on media, messaging apps and online news sites keeps growing the need for automatic detection of offensive, hateful, spam and misinformation becomes more urgent. Marathi is a language for NLP and anomaly detection is harder than ordinary text classification. The challenge is that anomalous examples are few highly imbalanced depend on context and vary a lot linguistically. I present a review of AI, ML and deep learning methods for anomaly detection in Marathi text focusing on offensive language hate speech and harmful content. The review looks at ML models, deep neural networks, transformer-based language models and unsupervised anomaly detection techniques. It also examines Marathi datasets, pre-processing methods, evaluation metrics reported performance and key limitations. The findings show that transformer models BERT variants trained on Marathi usually beat traditional ML and earlier deep learning ones. Still the field faces problems: lack of annotated data, dialects, code-mixing with Hindi and English class imbalance, no standard benchmark and poor explainability. I highlight these datasets, explainability and fairness issues in this focused review of AI/ML methods, for Marathi text anomaly detection.",
+   "authors": [
+    "Asst. Prof. Shraddha Dnyaneshwar Gawali",
+    "Asst. Prof. Vaishali Balasaheb Gaikwad"
+   ],
+   "date": "2026-12-05",
+   "venue": "International Journal of Innovative Research in Technology",
+   "url": "https://doi.org/10.64643/ijirt211668",
+   "doi": "10.64643/ijirt211668",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 28.0,
+   "matched": [
+    "benchmark",
+    "evaluation",
+    "fairness",
+    "hindi",
+    "misinformation",
+    "speech"
+   ],
+   "summary": "Anomaly detection in text is about spotting text that's abnormal, harmful, suspicious or otherwise unexpected. Still the field faces problems: lack of annotated data, dialects, code-mixing with Hindi and English class imbalance, no standard benchmark and poor explainability.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Creating an Emotion Recognition Chatbot using Machine Learning",
+   "abstract": "This research presents an emotion-aware conversational chatbot that integrates machine learning, large language models (LLMs), and an animated cat interface to enhance user interaction. Using Logistic Regression, the system identifies six emotions\u2014Happy, Sad, Fear, Angry, Normal, and Surprise\u2014and adapts its responses accordingly. The chatbot also incorporates text-to-speech and sound effects to create an engaging conversational experience. The classifier achieved a reported accuracy of 93.103%, while user evaluations showed longer average interaction time compared with ChatGPT. The findings highlight the potential of combining emotion recognition and interactive design to create more personalized and engaging AI conversations. Keywords: Emotion recognition, Text classification, Logistic Regression, conversational AI, large language models, human-computer interaction. Preprint Notice: This manuscript is an open-access scientific preprint published in the Global Youth Science Journal (GYSJ) Preprints repository. It has not undergone formal journal peer review. Permanent Repository URL: https://globalyouthsciencejournal.app/preprint/202611.0032",
+   "authors": [
+    "Evan Dennis"
+   ],
+   "date": "2026-12-05",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.24865271",
+   "doi": "10.5281/zenodo.24865271",
+   "arxiv_id": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 28.0,
+   "matched": [
+    "chatbot",
+    "speech",
+    "text-to-speech"
+   ],
+   "summary": "This research presents an emotion-aware conversational chatbot that integrates machine learning, large language models (LLMs), and an animated cat interface to enhance user interaction. The classifier achieved a reported accuracy of 93.103%, while user evaluations showed longer average interaction time compared with ChatGPT.",
+   "why": "Touches on voice/speech.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "The power of youth to sustain HIV services in Africa: a rapid mixed methods analysis.",
+   "abstract": "HIV disproportionately affects youth aged 10-35 years in Africa, where nearly 70% of people living with HIV reside. Although youth are increasingly recognized as key partners in the HIV response, most research focuses on risks and deficits, rather than youth strengths. This study explores how African youth leveraged their strengths amid funding disruptions and structural challenges to sustain HIV services. We conducted a rapid sequential mixed methods study across seven African countries - Nigeria, Uganda, Zambia, South Africa, Malawi, Tanzania and Kenya - within the US NIH-funded PATC3H-IN research consortium. An online survey recruited youth aged 10-35 years involved in HIV service delivery through community organizations, digital networks and a regional NIH youth advisory board. Initial themes on challenges and strengths in sustaining HIV services were refined at an online participatory workshop. Open-ended survey responses and workshop text were systematically coded using NVivo software and analyzed using an asset-based framework. African youth led survey design, data collection, analysis and interpretation. Among 191 survey participants, 49.2% (94) were female, with a median age of 24 years (IQR 5.5). Thematic analysis revealed that US Government funding cuts caused substantial disruptions in African youth HIV services. Funding cuts disrupted local youth HIV programs, constrained peer outreach workers and demotivated youth volunteers. Stigma and discrimination at multiple levels limited youth access to HIV services. Thematic analysis revealed that resilient youth provided peer support, continued digital advocacy and led community outreach. African youth provided emotional, social and occasionally financial support to sustain services. Youth play a vital role in sustaining HIV services in Africa through peer support, community advocacy and leadership. Despite challenges, such as stigma and funding disruptions, their resilience and contributions are essential to maintaining HIV services.",
+   "authors": [
+    "Progress Agboola",
+    "Aishat Adedoyin Koledowo",
+    "Nomujuni Natukwatsa",
+    "Kelechi P Chima",
+    "Suzanne Day",
+    "Weiming Tang",
+    "Jacaranda van Rheenen",
+    "Folahanmi Akinsolu",
+    "Oliver C Ezechi",
+    "Juliet Iwelunmor",
+    "Elvin H Geng",
+    "Joseph D Tucker"
+   ],
+   "date": "2026",
+   "venue": "Sexual health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144817/",
+   "doi": "10.1071/sh26068",
+   "arxiv_id": "",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 28.0,
+   "matched": [
+    "hiv",
+    "participatory",
+    "stigma"
+   ],
+   "summary": "HIV disproportionately affects youth aged 10-35 years in Africa, where nearly 70% of people living with HIV reside.",
+   "why": "Touches on human/stakeholder eval.",
+   "summary_by": "abstract"
+  }
+ ]
+}
