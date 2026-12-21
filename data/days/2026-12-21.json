@@ -1,0 +1,1842 @@
+{
+ "date": "2026-12-21",
+ "counts": {
+  "arxiv": 21,
+  "semantic_scholar": 0,
+  "openalex": 4271,
+  "pubmed": 75,
+  "acl_anthology": 149
+ },
+ "papers": [
+  {
+   "title": "L\\\"etzCross: A Cross-Lingual Page-Level Benchmark for Multimodal Retrieval over Luxembourgish Documents",
+   "abstract": "Recent page-image retrievers such as ColPali have improved retrieval over visually rich documents, yet little is known about how they behave in cross-lingual, low-resource settings. We introduce L\\\"etzCross, a benchmark for cross-lingual page-level retrieval over Luxembourgish PDF documents, with document pages indexed as images and queries provided in English, French, German, and Luxembourgish. The benchmark combines text-focused QA pairs with visually grounded QA pairs, covering both textual and visual retrieval needs in PDF-based RAG. We use L\\\"etzCross to compare OCR-based text-only retrievers with ColPali-style page-image retrievers and find that the latter perform better across query languages in this system-level comparison. We also examine single-language and multilingual fine-tuning. Fine-tuning transfers across query languages, with French yielding the highest mean performance on Luxembourgish queries among the single-language settings. In the multilingual setting, including Luxembourgish gives the strongest results and substantially improves retrieval for Luxembourgish queries.",
+   "authors": [
+    "El Bachyr, Omar",
+    "Philippy, Fred",
+    "Bernardy, Laura Maria",
+    "Ezzini, Saad",
+    "Klein, Jacques",
+    "Bissyand\\'e, Tegawend\\'e"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.29/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.29.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 56.0,
+   "matched": [
+    "benchmark",
+    "cross-lingual",
+    "low-resource",
+    "multilingual"
+   ],
+   "summary": "Recent page-image retrievers such as ColPali have improved retrieval over visually rich documents, yet little is known about how they behave in cross-lingual, low-resource settings. We introduce L\\\"etzCross, a benchmark for cross-lingual page-level retrieval over Luxembourgish PDF documents, with document pages indexed as images and queries provided in English, French, German, and Luxembourgish. The benchmark combines text-focused QA pairs with visually grounded QA pairs, covering both textual and visual retrieval needs in PDF-based RAG.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Where Does Politeness Live in Hindi? A Mechanistic Case Study of Honorific Encoding in Gemma Scope SAEs",
+   "abstract": "Hindi encodes honorific level through pronouns (aap/tum/tu) and verb agreement. We ask whether Gemma-2-2B represents this level before any such marker appears, and whether public Gemma Scope SAEs expose a feature that captures it. We build a 600-pair contrastive Hindi set with a context-only, pre-marker condition: the input describes the social setting but contains no second-person pronoun or agreement-bearing form. On this condition, a linear probe on a middle layer reaches AUROC 0.722, against 0.610 for word TF--IDF, 0.550 for character n-grams, and 0.535 at layer 0. The signal holds with addressee roles held out (0.692) and on naturalistic prefixes (0.655). Because the contexts state the speaker--addressee relation, and the probe is binary (aap versus tum/tu), this shows that register-relevant social context is linearly decodable, not that the model holds a dedicated honorific variable.The SAE analysis is negative. At layer 2, none of 50 candidates ranked by raw effect size passes our prespecified pronoun-specificity audit, and an exploratory five-prompt intervention on the top candidate shows no dose response or necessity. We therefore frame the work as a probing and negative-results study: it does not localise honorific information in the SAE dictionary or identify a causal handle. We release the dataset, rubric, and a single-GPU pipeline.",
+   "authors": [
+    "Mishra, Animesh",
+    "Sharma, Krishang"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.14/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.14.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 54.0,
+   "matched": [
+    "hindi",
+    "mechanistic",
+    "probing",
+    "rubric"
+   ],
+   "summary": "Hindi encodes honorific level through pronouns (aap/tum/tu) and verb agreement. We build a 600-pair contrastive Hindi set with a context-only, pre-marker condition: the input describes the social setting but contains no second-person pronoun or agreement-bearing form. We release the dataset, rubric, and a single-GPU pipeline.",
+   "why": "Touches on benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Clinical Entity Recognition from Electronic Health Records and Linking to Biomedical Knowledge Bases in Low-resource Language Settings",
+   "abstract": "Clinical Natural Language Processing (NLP) in low-resource languages is severely constrained by strict privacy regulations and a scarcity of localized biomedical ontologies. In Estonian, for instance, the localized SNOMED CT translation covers less than 10\\% of the international target concept space. In this paper, we present a unified framework for clinical Named Entity Recognition (NER) and Entity Linking (EL) in low-resource settings, evaluated on real-world clinical narratives in Estonian, German, and Dutch. For NER, we deploy a hybrid architecture combining fine-tuned multitask Transformers, a few-shot generative LLM (Qwen2.5-14B), and dictionary-based lookups. For EL, we implement a two-stage pipeline using deterministic gazetteers alongside SapBERT encoders cross-lingually augmented via SNOMED CT terms and multi-ontology mappings. On clinical datasets, the NER pipeline achieved F1-scores of 0.87 (Dutch), 0.84 (Estonian), and 0.67 (German). However, direct cross-lingual performance comparisons are confounded by substantial variations in corpus size. Compact SapBERT models deliver superior EL precision (0.76) compared to larger multilingual baselines. This work aims to inform future NLP projects by identifying both limitations and promising pathways for advancing low-resource language technologies in biomedical informatics and beyond.",
+   "authors": [
+    "Lotman, Eno-Martin",
+    "H\\\"ubner, David",
+    "Collins, Kris",
+    "Boytcheva, Svetla",
+    "Nikolova-Koleva, Ivelina"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.32/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.32.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 53.0,
+   "matched": [
+    "clinical",
+    "cross-lingual",
+    "low-resource",
+    "low-resource language",
+    "low-resource languages",
+    "multilingual",
+    "privacy"
+   ],
+   "summary": "Clinical Natural Language Processing (NLP) in low-resource languages is severely constrained by strict privacy regulations and a scarcity of localized biomedical ontologies. In this paper, we present a unified framework for clinical Named Entity Recognition (NER) and Entity Linking (EL) in low-resource settings, evaluated on real-world clinical narratives in Estonian, German, and Dutch.",
+   "why": "Touches on multilingual, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Assessment of Human-in-the-Loop Multi-LLMs for Low-Resource Educational Data Expansion",
+   "abstract": "Low-resource languages often lack the pedagogically grounded datasets needed for language learning and assessment. To address this gap, we assess the potential of large language models (LLMs) to synthetically expand educational datasets in a low-resource language setting. We evaluate LLM performance within a complex, multi-layer annotation framework. Our approach builds upon LuxDiagRC, a Luxembourgish reading comprehension dataset fully annotated by human experts, which serves both as a methodological foundation and as a gold-standard benchmark. The evaluation follows the two-layer design of LuxDiagRC. In the first layer, three LLMs annotate linguistic features in Luxembourgish source texts. In the second layer, the models generate multiple-choice reading comprehension questions grounded in these annotations. Our results indicate that a multi-LLM approach combined with simple human curation outperforms individual and combined model approaches. The framework produces diagnostically grounded reading comprehension questions that closely align with the structure and pedagogical objectives of the original dataset. Overall, the findings suggest that combining multiple LLMs with expert human oversight form a promising strategy for the scalable expansion of educational corpora in a low-resource language setting, while highlighting the continued necessity of human expertise in dataset quality and pedagogical validity.",
+   "authors": [
+    "Goncalves, Christophe Friezas",
+    "Tebourbi, Hedi",
+    "Schommer, Christoph",
+    "Lamsiyah, Salima"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.19/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.19.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 51.0,
+   "matched": [
+    "annotation",
+    "benchmark",
+    "evaluation",
+    "human-in-the-loop",
+    "low-resource",
+    "low-resource language",
+    "low-resource languages"
+   ],
+   "summary": "Low-resource languages often lack the pedagogically grounded datasets needed for language learning and assessment. Our approach builds upon LuxDiagRC, a Luxembourgish reading comprehension dataset fully annotated by human experts, which serves both as a methodological foundation and as a gold-standard benchmark. Our results indicate that a multi-LLM approach combined with simple human curation outperforms individual and combined model approaches.",
+   "why": "Touches on multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Is Overconfidence Language-Specific? Cross-Lingual Calibration and Recalibration Transfer in Base and Instruction-Tuned LLMs",
+   "abstract": "Large language models are often treated as if the probability assigned to an answer were a reliable measure of confidence. Most evidence for this assumption, however, comes from English. This paper asks two related questions: whether instruction tuning changes calibration across languages, and whether a calibration correction learned in one language transfers to others. We compare base and instruction-tuned versions of Qwen2.5-7B and Llama-3.1-8B on Global-MMLU and Belebele, covering 42 languages across high-, mid-, and low-resource groups. Confidence is measured from the normalized next-token probabilities of the four answer options, and calibration is evaluated using expected calibration error (ECE), overconfidence error, and the multiclass Brier score. Instruction tuning raises ECE in 154 of 168 model--benchmark--language comparisons at the reported unadjusted p < 0.05 threshold, while accuracy changes much less consistently. The increase is largest in lower-resource languages. Temperature scaling fitted separately for each language substantially improves calibration across all three resource groups. A temperature fitted on English transfers reasonably well to high- and mid-resource targets, but leaves a larger residual error for low-resource targets. These results suggest that multilingual overconfidence is partly language-specific and that an English-only post-hoc correction may be least effective where labelled calibration data are scarcest. The findings apply to multiple-choice confidence and should not yet be generalized to open-ended generation.",
+   "authors": [
+    "Gupta, Divya",
+    "Mitkov, Ruslan"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.37/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.37.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 51.0,
+   "matched": [
+    "benchmark",
+    "correction",
+    "cross-lingual",
+    "language-specific",
+    "low-resource",
+    "multilingual"
+   ],
+   "summary": "Large language models are often treated as if the probability assigned to an answer were a reliable measure of confidence. Instruction tuning raises ECE in 154 of 168 model--benchmark--language comparisons at the reported unadjusted p < 0.05 threshold, while accuracy changes much less consistently. These results suggest that multilingual overconfidence is partly language-specific and that an English-only post-hoc correction may be least effective where labelled calibration data are scarcest.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "IDiOM-QA: A Benchmark for Scope-Sensitive Question Answering over Institutional Web Documents",
+   "abstract": "IDiOM-QA 1.0 is a benchmark for scope-sensitive question answering over institutional Web documents. Its 268 public notices (522 pages) come from four Indian academic bodies: UGC, CSIR, IACS and Jadavpur University. Many notices are near-identical templates that differ only in project, funding scheme or date, so a system must find the notice that applies to the question and its as-of date. Explore it in the browser: https://prantikac.github.io/IDiOM-QA-v1/ What's included 580 questions (data/qa/, JSON and CSV): 549 answerable (289 single-document, 260 multi-document) and 31 unanswerable. 80 are Hindi and Bengali versions of 40 English questions, with the same as-of dates, gold answers and evidence. Each question has an as-of date, a gold answer, labels for information need, reasoning type and evidence scope, and its evidence notices and pages. Evidence (data/evidence/evidence.json): gold notices, PDF pages and quoted evidence spans for 548 of the 549 answerable questions. Relevance judgements (data/qrels/): TREC-format, notice level and page level. Documents: original PDFs (docs/pdfs/), hand-checked transcriptions, summaries, Tesseract OCR text and a register with issue dates and scan type (data/documents/). Results (results/): answers of eight RAG configurations (ColQwen2.5/M3DocRAG, ViDoRAG, HippoRAG 2, each reading OCR text or page images; Search-R1; VRAG-RL) plus closed-book and gold-document references, for four Qwen3.5 readers (2B, 4B, 9B, 27B-FP8), each graded by an LLM judge (Gemma-4-31B-it). Also the ranked pages of five retrievers. Code (code/): the full evaluation pipeline, the scripts behind the paper's statistics, and evaluate.py, which recomputes the paper's answering and retrieval tables from the released files. Explorer (docs/): a read-only browser showing each question next to its PDF or transcription. Quick start git clone https://github.com/prantikaC/IDiOM-QA-v1 cd IDiOM-QA-v1 python code/evaluate.py # reproduces the answering and retrieval tables Known limitations Evidence spans for the later-added questions and their translations were aligned automatically (\"auto_aligned\": true) and may include some surrounding context. B2-04's as-of date was corrected to 2018-04-02 after the runs; its released system results were produced with the old date and are not valid for this item. One gold notice (CSIR-HRDG_Fellowship_09_12_2021, evidence for NQ-16 and its translations) is outside the 268-document corpus and is flagged in documents.csv. Licence Code: MIT. Questions, translations, annotations, metadata, judgements and results: CC BY 4.0. The notices themselves were issued by UGC, CSIR, IACS and Jadavpur University and remain subject to their terms. The benchmark is meant for evaluation, not as a current source of official policy. Citation See CITATION.cff.",
+   "authors": [
+    "Prantika Chakraborty",
+    "Subham Adhikary",
+    "Suman Adhya",
+    "Debarshi Kumar Sanyal"
+   ],
+   "date": "2026-12-18",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25377723",
+   "doi": "10.5281/zenodo.25377723",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 50.0,
+   "matched": [
+    "benchmark",
+    "bengali",
+    "evaluation",
+    "hindi",
+    "llm judge",
+    "sensitive"
+   ],
+   "summary": "IDiOM-QA 1.0 is a benchmark for scope-sensitive question answering over institutional Web documents. The benchmark is meant for evaluation, not as a current source of official policy.",
+   "why": "Touches on LLM-as-a-judge, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Beyond Multiple-Choice Accuracy: Evaluating Thai Cultural Reasoning with Explanation-Based MCQs",
+   "abstract": "Multiple-choice accuracy alone may provide an incomplete assessment of Large Language Models (LLMs) on Thai cultural knowledge because selecting the expected answer does not reveal the quality or consistency of the model's justification. We introduce E-MCQ, a 200-item, expert-reviewed benchmark for Thai social norms and beliefs that requires both answer selection and natural-language explanation generation. We evaluate eight open-weight LLMs (9B parameters) across general-purpose, Southeast Asian multilingual, and Thai-specialized model groups. Southeast Asian multilingual models achieve the highest average Exact Match score, exceeding the general-purpose baselines by 10.1 percentage points, while Thai-specialized models obtain the highest average LLM-as-Judge score. However, performance varies substantially across individual systems: Sailor2-8B achieves the highest score on both answer selection and explanation evaluation, while several models combine competitive answer accuracy with incoherent, unsupported, or answer-inconsistent explanations. These results show that answer accuracy alone does not fully characterize model performance on Thai cultural knowledge.",
+   "authors": [
+    "Zhang, Mengqi",
+    "Chaithavornkit, Sinsorn",
+    "Pichayacharunkul, Wachiraya",
+    "Tarnpradab, Sansiri",
+    "Khine, Aye Hninn"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.19/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.19.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 50.0,
+   "matched": [
+    "benchmark",
+    "cultural",
+    "evaluating",
+    "evaluation",
+    "llm-as-judge",
+    "multilingual"
+   ],
+   "summary": "Multiple-choice accuracy alone may provide an incomplete assessment of Large Language Models (LLMs) on Thai cultural knowledge because selecting the expected answer does not reveal the quality or consistency of the model's justification. We introduce E-MCQ, a 200-item, expert-reviewed benchmark for Thai social norms and beliefs that requires both answer selection and natural-language explanation generation. However, performance varies substantially across individual systems: Sailor2-8B achieves the highest score on both answer selection and explanation evaluation, while several models combine \u2026",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Seeing the Same World, Understanding Different Meanings: Toward Culturally Aware Human--AI Interaction",
+   "abstract": "As AI systems increasingly mediate communication across languages and cultures, preserving literal meaning is not sufficient for preserving communicative intent. Expressions involving humor, sarcasm, social register, and cultural conventions can retain their propositional content while losing the meaning that makes them appropriate in context. We investigate this challenge through cross-lingual caption localization, using it as a testbed for culturally aware language generation. We introduce CapLocBench, a benchmark of English captions localized into five languages, together with bilingual-validated contrast pairs designed to isolate pragmatic and cultural meaning loss. We evaluate communicative fidelity and target-language localization quality separately, revealing limitations of conventional automatic translation metrics: the strongest of four evaluated metrics achieves only 58.4\\% tie-adjusted accuracy in distinguishing localized captions from pragmatically flattened alternatives. To address this gap, we introduce CapLoc, a context-conditioned multilingual model trained with pairwise preferences that distinguish faithful localization from both literal flattening and unsupported cultural adaptation. CapLoc improves the combined human evaluation score from 0.75 to 0.83 relative to the strongest evaluated baseline, with the largest gain in localization quality. Our findings highlight the importance of preserving communicative function alongside semantic content and identify pragmatic localization as a concrete challenge for culturally aware human--AI interaction.",
+   "authors": [
+    "Jindal, Vasu",
+    "Ju, Huijin",
+    "Lv, Zili"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.30/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.30.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 50.0,
+   "matched": [
+    "benchmark",
+    "cross-lingual",
+    "cultural",
+    "culturally",
+    "evaluation",
+    "human evaluation",
+    "multilingual"
+   ],
+   "summary": "As AI systems increasingly mediate communication across languages and cultures, preserving literal meaning is not sufficient for preserving communicative intent. We introduce CapLocBench, a benchmark of English captions localized into five languages, together with bilingual-validated contrast pairs designed to isolate pragmatic and cultural meaning loss. We evaluate communicative fidelity and target-language localization quality separately, revealing limitations of conventional automatic translation metrics: the strongest of four evaluated metrics achieves only 58.4\\% tie-adjusted accuracy in \u2026",
+   "why": "Touches on multilingual, benchmark/dataset, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Zero-Shot Evaluation of Open-Source LLMs for Multilingual Sarcasm Detection",
+   "abstract": "Automatic sarcasm detection remains challenging because intended meaning often differs from literal meaning and depends on linguistic and cultural context. This study evaluates five open-weight large language models EuroLLM-9B, Aya Expanse 8B, Qwen3-8B, Gemma 3 12B, and Mistral Small 24B for zero-shot sarcasm detection in 67,479 English, Italian, and Dutch news headlines. Performance was assessed using accuracy, balanced accuracy, precision, recall, macro-F1, ROC-AUC, average precision, and confusion matrices. Mistral Small 24B achieved the strongest results, attaining 0.7150 accuracy, 0.7472 balanced accuracy, 0.7144 macro-F1, and 0.8404 ROC-AUC. Gemma 3 12B and Qwen3-8B showed useful probability-based discrimination but exhibited substantial false-positive bias. Aya Expanse 8B frequently overpredicted sarcasm, while EuroLLM-9B behaved similarly to a sarcasm-only strategy. Performance also varies across languages, demonstrating that aggregate scores can conceal language-specific weaknesses. These findings emphasize the importance of class-sensitive metrics, probability-based evaluation, error analysis, and language-specific reporting when assessing multilingual sarcasm detection in culturally diverse real-world applications. Spanish-language metadata / Metadatos en espa\u00f1ol T\u00edtulo en espa\u00f1ol: Evaluaci\u00f3n de modelos de lenguaje de gran escala de c\u00f3digo abierto para la detecci\u00f3n multiling\u00fce del sarcasmo mediante aprendizaje sin ejemplos (zero-shot) Resumen: La detecci\u00f3n autom\u00e1tica del sarcasmo contin\u00faa siendo un desaf\u00edo, debido a que el significado intencionado suele diferir del significado literal y depende del contexto ling\u00fc\u00edstico y cultural. Este estudio eval\u00faa cinco modelos de lenguaje de gran escala (LLM) con pesos abiertos: EuroLLM-9B, Aya Expanse 8B, Qwen3-8B, Gemma 3 12B y Mistral Small 24B, para la detecci\u00f3n del sarcasmo sin ejemplos (zero-shot) en 67,479 titulares de noticias en ingl\u00e9s, italiano y neerland\u00e9s. El rendimiento se evalu\u00f3 mediante m\u00e9tricas de exactitud, exactitud equilibrada, precisi\u00f3n, sensibilidad (recall), F1 macro, ROC-AUC, precisi\u00f3n promedio y matrices de confusi\u00f3n. Mistral Small 24B obtuvo los mejores resultados, alcanzando una exactitud de 0.7150, una exactitud equilibrada de 0.7472, una puntuaci\u00f3n F1 macro de 0.7144 y un ROC-AUC de 0.8404. Gemma 3 12B y Qwen3-8B mostraron una capacidad de discriminaci\u00f3n \u00fatil basada en probabilidades, aunque presentaron un sesgo considerable hacia los falsos positivos. Aya Expanse 8B tendi\u00f3 a predecir el sarcasmo en exceso, mientras que EuroLLM-9B mostr\u00f3 un comportamiento similar al de una estrategia que clasifica todas las observaciones como sarc\u00e1sticas. El rendimiento tambi\u00e9n vari\u00f3 entre los idiomas, lo que demuestra que las puntuaciones agregadas pueden ocultar deficiencias espec\u00edficas de cada lengua. Estos hallazgos destacan la importancia de las m\u00e9tricas sensibles a las clases, la evaluaci\u00f3n basada en probabilidades, el an\u00e1lisis de errores y la presentaci\u00f3n de resultados desglosados por idioma al evaluar la detecci\u00f3n multiling\u00fce del sarcasmo en aplicaciones del mundo real con diversidad cultural. Smart citations: SciteAI. Dimensions. Open Alex. Altmetric.",
+   "authors": [
+    "Tolulope Olalekan Abiola",
+    "Oluwafolakemi Dorcas Fajuyitan",
+    "Grigori Sidorov",
+    "Liliana Chanona-Hern\u00e1ndez"
+   ],
+   "date": "2026-12-20",
+   "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+   "url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1663",
+   "doi": "10.61467/2007.1558.2027.v18i2.1663",
+   "arxiv_id": "",
+   "pdf": "https://ijcopi.org/ojs/article/download/1663/703",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 49.0,
+   "matched": [
+    "bias",
+    "cultural",
+    "culturally",
+    "evaluation",
+    "language-specific",
+    "multilingual",
+    "sensitive"
+   ],
+   "summary": "Automatic sarcasm detection remains challenging because intended meaning often differs from literal meaning and depends on linguistic and cultural context. Performance was assessed using accuracy, balanced accuracy, precision, recall, macro-F1, ROC-AUC, average precision, and confusion matrices. Mistral Small 24B achieved the strongest results, attaining 0.7150 accuracy, 0.7472 balanced accuracy, 0.7144 macro-F1, and 0.8404 ROC-AUC.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Closing the Bilingual Gap: Cross-lingual Semantic Scaffolding for Fine-Grained Machine Translation Evaluation in Taiwanese Hokkien",
+   "abstract": "Despite the growing adoption of large language models (LLMs) for machine translation (MT) evaluation, reliably detecting fine-grained error spans in low-resource languages remains challenging. A key limitation is that LLMs often lack sufficient cross-lingual knowledge, making it difficult for them to accurately localize errors at the span level. In this work, we introduce Cross-lingual Semantic Scaffolding, a two-part prompting framework that incorporates sentence-level parallel examples and word-level lexical mappings at inference time. We evaluate this approach on five LLMs using controlled ablation experiments on Taiwanese Hokkien. The proposed framework consistently improves performance across all tested models, increasing average Span F1 by +0.175 (+33.6\\%) and average Span Recall by +0.351 (+75.9\\%), and shows that the gains are mainly driven by improved error coverage. It also supports AI-assisted human annotation, reducing expert annotation time from 450 seconds to 90.92 seconds per sentence, with 98.2\\% of AI-proposed spans accepted without modification. These results demonstrate that Cross-lingual Semantic Scaffolding is both an effective detection method and a practical tool for reducing expert annotation costs in low-resource MT evaluation.",
+   "authors": [
+    "Wu, You-Wei",
+    "Lee, En-Shiun Annie",
+    "Tsai, Richard Tzong-Han"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "url": "https://aclanthology.org/2026.aacl-long.296/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-long.296.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 49.0,
+   "matched": [
+    "ablation",
+    "annotation",
+    "cross-lingual",
+    "evaluation",
+    "low-resource",
+    "low-resource languages"
+   ],
+   "summary": "Despite the growing adoption of large language models (LLMs) for machine translation (MT) evaluation, reliably detecting fine-grained error spans in low-resource languages remains challenging. In this work, we introduce Cross-lingual Semantic Scaffolding, a two-part prompting framework that incorporates sentence-level parallel examples and word-level lexical mappings at inference time.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Semantic CodeSwitching for LowResource Language Adaptation",
+   "abstract": "Cross-lingual adaptation remains a significant challenge for Large Language Models (LLMs) and Vision-Language Models (VLMs), particularly for low-resource languages. While the synthetic generation of code-switched text is an effective cross-lingual adaptation strategy, stochastic word replacement often degrades semantic integrity. We propose Semantic Code-Switching (SCS), a framework ensuring high-fidelity cross-lingual augmentation. We first train a Semantic Alignment Scorer to predict contextual similarity between matrix and code-switched sentences, then integrate this scorer into training pipelines via temperature-scaled sampling. Across diverse tasks, SCS consistently outperforms baselines like CoSDA-ML. Our method is especially robust for typologically distant languages, offering a scalable solution for multilingual adaptation without requiring parallel corpora.",
+   "authors": [
+    "Kaza, Santosh Srinath",
+    "Das, Abhijit"
+   ],
+   "date": "2026",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "url": "https://aclanthology.org/2026.tacl-1.124/",
+   "doi": "10.1162/tacl.a.821",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.tacl-1.124.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 47.0,
+   "matched": [
+    "code-switching",
+    "cross-lingual",
+    "language adaptation",
+    "low-resource",
+    "low-resource languages",
+    "multilingual"
+   ],
+   "summary": "Cross-lingual adaptation remains a significant challenge for Large Language Models (LLMs) and Vision-Language Models (VLMs), particularly for low-resource languages. We propose Semantic Code-Switching (SCS), a framework ensuring high-fidelity cross-lingual augmentation.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Towards Robust ASR for Indian Languages: Evaluating Traditional Speech Recognition Architectures and Large Audio-Language Models",
+   "abstract": "Automatic Speech Recognition (ASR) for Indian languages has recently evolved from specialized encoder-decoder and Connectionist Temporal Classification (CTC)-based architectures toward large audio-language models (LALMs). However, the robustness and comparative effectiveness of these model families for multilingual Indian language ASR remain underexplored. In this paper, we present a systematic evaluation of eight ASR models across Assamese, Bengali, Hindi, and Odia using the speaker-disjoint IndicVoices dataset. Our benchmark includes four traditional transformer-based ASR architectures and four LALMs. Among all evaluated systems, IndicConformer-600M evaluated without fine-tuning achieves the strongest overall performance, attaining the lowest per-language word error rate (WER) and character error rate (CER) on all four languages. We report it as an in-domain reference and not as a matched baseline. Among the fine-tuned LALMs, Phi-4-Multimodal-Instruct performs best, attaining the lowest per-language WER and CER on three of the four languages (Assamese, Bengali, and Odia), and surpassing the strongest fine-tuned traditional baseline, MMS-1B-All, on WER in all four languages. Qwen2-Audio-7B-Instruct and Voxtral-Mini-3B-2507 achieve competitive WERs, while Qwen3-ASR-1.7B shows comparatively weaker final performance. Our findings indicate that fine-tuned LALMs are competitive with traditional ASR models in this low-resource setting, although specialized Indian-language ASR checkpoints may continue to maintain a substantial performance advantage.",
+   "authors": [
+    "Mahapatra, Manmohan",
+    "Jana, Abhik"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.38/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.38.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 47.0,
+   "matched": [
+    "asr",
+    "audio",
+    "benchmark",
+    "bengali",
+    "evaluating",
+    "evaluation",
+    "hindi",
+    "low-resource",
+    "multilingual",
+    "speech"
+   ],
+   "summary": "Automatic Speech Recognition (ASR) for Indian languages has recently evolved from specialized encoder-decoder and Connectionist Temporal Classification (CTC)-based architectures toward large audio-language models (LALMs). In this paper, we present a systematic evaluation of eight ASR models across Assamese, Bengali, Hindi, and Odia using the speaker-disjoint IndicVoices dataset. Our benchmark includes four traditional transformer-based ASR architectures and four LALMs.",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Imbalance-Aware Fine-Tuning versus LLM Prompting for Racial Hoax Detection in Code-Mixed Hindi-English Social Media",
+   "abstract": "Racial hoaxes are a type of misinformation that falsely associates specific individuals or communities with criminal or other negative events. They are particularly difficult to detect in Hindi-English social media because of the mixing of the two languages and the different ways the same words may be written. In this study, we use HoaxMixPlus, a dataset of Hindi-English YouTube comments released for the LT-EDI 2025 shared task. We investigate whether imbalance-aware training methods can improve racial hoax detection using Hing-RoBERTa. Our approach combines logit adjustment, asymmetric loss, hard-example up-weighting, and R-Drop regularization. Additionally, we use five-fold cross-validation and ensemble the five models that were trained on the five folds of the training data. The best model achieves an out-of-fold Macro-F1 score of 0.7687 and a Hoax recall score of 0.6447. On the test set of 1,021 comments, the ensemble model achieves a Macro-F1 score of 0.7657, a Hoax recall of 0.5992, and a Hoax F1 of 0.6379. Furthermore, a bootstrap analysis of 10,000 resamples yields a 95\\% confidence interval of [0.7335, 0.7957] for the test set Macro-F1 score. We compare our model to various multilingual transformer models and LLMs in both zero-shot and few-shot classification scenarios. Among the evaluated approaches, supervised fine-tuning of the code-mixed Hing-RoBERTa model achieves the highest Macro-F1 for this task. Spanish-language metadata / Metadatos en espa\u00f1ol T\u00edtulo en espa\u00f1ol: Ajuste fino sensible al desequilibrio de clases frente al uso de prompts en LLM para la detecci\u00f3n de bulos raciales en redes sociales con mezcla ling\u00fc\u00edstica hindi-ingl\u00e9s Resumen: Los bulos raciales constituyen un tipo de desinformaci\u00f3n que vincula falsamente a determinadas personas o comunidades con delitos u otros acontecimientos negativos. Su detecci\u00f3n resulta particularmente compleja en redes sociales donde se combinan el hindi y el ingl\u00e9s, debido a la mezcla de ambos idiomas y a las distintas formas en que pueden escribirse las mismas palabras. En este estudio se utiliza HoaxMixPlus, un conjunto de datos de comentarios de YouTube en hindi e ingl\u00e9s, publicado para la tarea compartida LT-EDI 2025. Se investiga si los m\u00e9todos de entrenamiento sensibles al desequilibrio de clases pueden mejorar la detecci\u00f3n de bulos raciales mediante Hing-RoBERTa. El enfoque propuesto combina el ajuste de logits, la funci\u00f3n de p\u00e9rdida asim\u00e9trica, el aumento de la ponderaci\u00f3n de ejemplos dif\u00edciles y la regularizaci\u00f3n R-Drop. Asimismo, se emplea una validaci\u00f3n cruzada de cinco particiones y se construye un ensamble de los cinco modelos entrenados en las respectivas particiones de los datos de entrenamiento. El mejor modelo alcanza una puntuaci\u00f3n F1 macro de 0.7687 y una sensibilidad de 0.6447 para la clase Hoax en las predicciones fuera de las particiones de entrenamiento (out-of-fold). En el conjunto de prueba, compuesto por 1,021 comentarios, el modelo de ensamble alcanza una puntuaci\u00f3n F1 macro de 0.7657, una sensibilidad de 0.5992 y una puntuaci\u00f3n F1 de 0.6379 para la clase Hoax. Asimismo, un an\u00e1lisis mediante bootstrap con 10,000 remuestreos proporciona un intervalo de confianza del 95 % de [0.7335, 0.7957] para la puntuaci\u00f3n F1 macro del conjunto de prueba. El modelo propuesto se compara con diversas arquitecturas Transformer multiling\u00fces y modelos de lenguaje de gran escala (LLM) en escenarios de clasificaci\u00f3n sin ejemplos (zero-shot) y con pocos ejemplos (few-shot). Entre los enfoques evaluados, el ajuste fino supervisado del modelo Hing-RoBERTa, dise\u00f1ado para textos con mezcla ling\u00fc\u00edstica, obtiene la mayor puntuaci\u00f3n F1 macro para esta tarea. Smart citations: SciteAI. Dimensions. Open Alex. Altmetric.",
+   "authors": [
+    "Tewodros Achamaleh",
+    "Abiola Tolulope Olalekan",
+    "Liliana Chanona-Hern\u00e1ndez",
+    "Grigori Sidorov",
+    "Bella Citlali Mart\u00ednez-Seis"
+   ],
+   "date": "2026-12-20",
+   "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+   "url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1665",
+   "doi": "10.61467/2007.1558.2027.v18i2.1665",
+   "arxiv_id": "",
+   "pdf": "https://ijcopi.org/ojs/article/download/1665/705",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 46.0,
+   "matched": [
+    "code-mixed",
+    "hindi",
+    "misinformation",
+    "multilingual",
+    "test set"
+   ],
+   "summary": "Racial hoaxes are a type of misinformation that falsely associates specific individuals or communities with criminal or other negative events. In this study, we use HoaxMixPlus, a dataset of Hindi-English YouTube comments released for the LT-EDI 2025 shared task.",
+   "why": "Touches on multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+   "abstract": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three sequential phases; an instruct model obtained via Supervised Fine-Tuning on a curated multilingual mixture of 1.7M instruction-response pairs; and a Vision-Language model trained with a two-stage LLaVA-style recipe spanning general and document VQA, diagram understanding, captioning, and multilingual visual instruction following. A central concern across every stage is licensing compliance: we audit and, where necessary, regenerate training data to exclude content produced by proprietary models whose terms prohibit their use for pre-training, relying only on permissively licensed open-weight models, so that all released checkpoints are suitable for both research and commercial use. Villanova-2B-Base-2603 achieves the highest multilingual benchmark average among open models of comparable size, Villanova-2B-2603 leads all fully open models, and Villanova-2B-VL-2603 constitutes the first European licensing-audited vision-language model at this size. We report the architectural choices, training strategies, and benchmark evaluations for each stage, and release all resulting checkpoints to support transparent reuse and adaptation by the community.",
+   "authors": [
+    "Stefano Simonazzi",
+    "Kamyar Zeinalipour",
+    "Matteo Gabburo",
+    "Daniela Baiamonte",
+    "Elena Fano",
+    "Andrea Zugarini"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.31152",
+   "doi": "",
+   "arxiv_id": "2612.31152",
+   "pdf": "https://arxiv.org/pdf/2612.31152",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 45.0,
+   "matched": [
+    "benchmark",
+    "multilingual"
+   ],
+   "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. Villanova-2B-Base-2603 achieves the highest multilingual benchmark average among open models of comparable size, Villanova-2B-2603 leads \u2026",
+   "why": "Touches on multilingual, benchmark/dataset, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Human-Centred Approaches in Low-Resource Languages for Educational Applications and Language Learning: A Systematic Literature Review",
+   "abstract": "Natural language processing increasingly targets education and human-centred design, yet these advances rarely reach low-resource languages, whose speakers remain underserved on both fronts. Little is known about how often low-resource NLP, human-centred AI, and education genuinely converge rather than being pursued separately. This systematic review asks whether educational NLP tasks extend to low-resource languages, whether progress is matched by fairness, inclusion, accessibility, and human-centred design, and how both converge in practice. We screened 24,795 main-conference papers from five core NLP venues, using keyword matching and a weighted scoring scheme to identify 196 papers with relevant signals. Grammatical error correction has progressed furthest for low-resource languages, while fairness- and accessibility-focused work is mature but rarely paired with broad low-resource coverage. A combined case study confirms that reused multilingual infrastructure can extend support to under-resourced languages.",
+   "authors": [
+    "El Moussa, Noura"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.20/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.20.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 45.0,
+   "matched": [
+    "correction",
+    "fairness",
+    "low-resource",
+    "low-resource languages",
+    "multilingual"
+   ],
+   "summary": "Natural language processing increasingly targets education and human-centred design, yet these advances rarely reach low-resource languages, whose speakers remain underserved on both fronts.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Thesis Proposal: Towards End-to-End Metaphor Processing for Multilingual NLP",
+   "abstract": "Metaphorical language remains a major challenge for multilingual natural language processing because successful interpretation and translation require reasoning beyond literal lexical meaning. Existing research has largely investigated metaphor detection, machine translation, and translation evaluation as separate tasks, while little work has explored how these components can be integrated into a unified computational framework. This PhD proposal aims to develop an end-to-end framework for multilingual metaphor processing consisting of three complementary research directions: (1) robust metaphor detection across languages, (2) metaphor-oriented translation evaluation for both human assessment and automatic quality estimation, and (3) joint modelling that connects metaphor detection with translation evaluation. The proposed research will combine linguistic theory with recent advances in large language models to develop new datasets, annotation methodologies, evaluation benchmarks, and automatic evaluation approaches for metaphor-aware machine translation. The expected outcome is a unified framework that improves both the development and evaluation of multilingual NLP systems when processing figurative language. Resources will be shared publicly at https://github.com/Jiahui84/Metaphor_end2end",
+   "authors": [
+    "Liang, Jiahui",
+    "Han, Lifeng"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.37/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.37.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 45.0,
+   "matched": [
+    "annotation",
+    "automatic evaluation",
+    "evaluation",
+    "multilingual"
+   ],
+   "summary": "Metaphorical language remains a major challenge for multilingual natural language processing because successful interpretation and translation require reasoning beyond literal lexical meaning.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Evaluating Persian-Adapted vs. Multilingual Base Checkpoints for Low-Resource Kurdish Automatic Speech Recognition",
+   "abstract": "Transfer learning strategies play a significant role in improving ASR accuracy for low-resource languages. Multistage fine-tuning, in which a pretrained model is adapted first to a linguistically related \"bridge\" language and only then to a low-resource target language, Persian is a natural candidate bridge for Central Kurdish (Sorani): the two languages share a modified Arabic script and overlapping phonology. This study evaluates that idea empirically, but it should be noted that this study use publicly available Persian-adapted checkpoints created externally and compare them against standard multilingual base checkpoints as starting points for Kurdish fine-tuning. Two model architectures were tested: wav2vec2 XLS-R-300M (fully fine-tuned) and Whisper large-v3 (adapted via QLoRA), each initialized two ways (multilingual base vs. Persian-adapted) and trained on two data conditions (Kurdish-only vs. Kurdish mixed with Persian), yielding eight total training runs evaluated on the Common Voice Sorani and AsoSoft test sets. Under the tested checkpoints and downstream fine-tuning conditions, the selected Persian-adapted checkpoints produced higher pooled Sorani WER than the corresponding multilingual base checkpoints by roughly (19) points for XLS-R and (2-3) points for Whisper. However, this pattern was not uniform, on the small AsoSoft test set, the Persian-adapted Whisper checkpoints achieved lower WER than their base-initialized counterparts, so the checkpoints were not harmful in every setting. Instead, a small portion of Persian data was simply mixed into the Kurdish training and small, architecture-dependent effects were observed when the same process was followed. This paper demonstrates this point and warns against taking it for granted that a \"Persian-adapted\" checkpoint would be more suitable for Kurdish ASR than a general multilingual checkpoint. Keywords: Automatic Speech Recognition (ASR), Low-Resource Languages, Transfer Learning, Multistage Fine-Tuning, Central Kurdish (Sorani) Keywords: Automatic Speech Recognition (ASR), Low-Resource Languages, Transfer Learning, Multistage Fine-Tuning, Central Kurdish (Sorani)",
+   "authors": [
+    "Muayad Ahmad Ramadan",
+    "Polla Fattah"
+   ],
+   "date": "2026-12-20",
+   "venue": "Academic Journal of International University of Erbil",
+   "url": "https://doi.org/10.63841/iue34507",
+   "doi": "10.63841/iue34507",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 44.0,
+   "matched": [
+    "asr",
+    "evaluating",
+    "low-resource",
+    "low-resource languages",
+    "multilingual",
+    "speech",
+    "test set",
+    "voice"
+   ],
+   "summary": "Transfer learning strategies play a significant role in improving ASR accuracy for low-resource languages.",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Extending Item Response Theory for Efficient and Meaningful Multilingual Evaluation",
+   "abstract": "Multilingual benchmarks are central to evaluating large language models (LLMs) across languages, but they suffer from three issues: exhaustive evaluation scales linearly with the number of languages, automatic translation introduces errors that are easily missed at scale, and some items conflate general and culture-specific knowledge. We address all three with a unified statistical framework, Multilingual-IRT, which extends Item Response Theory with per-language difficulty deviations, split discriminability separating content from language effects, and per-language ability residuals. Fitting Multilingual-IRT on 25 LLMs across a total of 29 languages over two multilingual benchmarks covering different domains and task types, we show that the fitted parameters support three practical applications: predicting performance on unobserved instances with up to 16\\% lower error than the strongest accuracy-based baseline, identifying translation errors across a wide distribution of languages, and recovering culture-specific items that non-parametric baselines miss.1",
+   "authors": [
+    "Lior, Gili",
+    "Frostig, Tzviel",
+    "Stanovsky, Gabriel",
+    "Eyal, Matan"
+   ],
+   "date": "2026",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "url": "https://aclanthology.org/2026.tacl-1.132/",
+   "doi": "10.1162/tacl.a.831",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.tacl-1.132.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 44.0,
+   "matched": [
+    "evaluating",
+    "evaluation",
+    "multilingual"
+   ],
+   "summary": "Multilingual benchmarks are central to evaluating large language models (LLMs) across languages, but they suffer from three issues: exhaustive evaluation scales linearly with the number of languages, automatic translation introduces errors that are easily missed at scale, and some items conflate general and culture-specific knowledge. Fitting Multilingual-IRT on 25 LLMs across a total of 29 languages over two multilingual benchmarks covering different domains and task types, we show that the fitted parameters support three practical applications: predicting performance on unobserved instances \u2026",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Cross-Lingual Hate Speech Detection in Low-Resource Languages: The Case of Persian and Kurdish",
+   "abstract": "Hate speech detection in low-resource languages remains severely constrained by data scarcity and linguistic complexity. This study presents a comprehensive investigation of Persian-to-Kurdish cross-lingual transfer, evaluating four methodological paradigms: rule-based, traditional machine learning, transformer-based, and large language models, across monolingual and cross-lingual settings. Through a two-phase experimental design, we demonstrate that Persian data can substantially enhance Kurdish detection performance. Notably, models trained solely on Persian data frequently outperform the Kurdish (only), with ParsBERT achieving the strongest overall results. While translation-based data augmentation yields limited gains and introduces noise, model-level cross-lingual transfer proves highly effective. These findings highlight the practical value of leveraging related higher-resource languages for low-resource hate speech detection and provide actionable insights for building more equitable content moderation systems in underrepresented linguistic communities.",
+   "authors": [
+    "Yousefi, Shahin",
+    "Estevanell-Valladares, Ernesto Luis",
+    "Mitkov, Ruslan"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.36/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.36.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 44.0,
+   "matched": [
+    "cross-lingual",
+    "evaluating",
+    "low-resource",
+    "low-resource languages",
+    "speech"
+   ],
+   "summary": "Hate speech detection in low-resource languages remains severely constrained by data scarcity and linguistic complexity. Notably, models trained solely on Persian data frequently outperform the Kurdish (only), with ParsBERT achieving the strongest overall results.",
+   "why": "Touches on voice/speech, multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Multilingual Evaluation of LLM-Based High-School Mathematics Assistance Across Indian Languages",
+   "abstract": "Large Language Models (LLMs) are increasingly used by students as informal assistants for problem solving and concept clarification. Despite growing adoption, the multilingual reliability of these systems for educational mathematics remains under-explored, particularly across Indian regional languages. In this work, we present a multilingual evaluation of contemporary LLMs on high-school mathematics problems across six Indian languages: English, Hindi, Bengali, Urdu, Gujarati, and Malayalam. To guide the design of lightweight prompting conditions, we conduct a small exploratory prompt elicitation exercise with Grade 11--12 students and observe that students predominantly use concise direct-solution requests and lightweight expertise-oriented phrasing. Guided by these observations, we evaluate GPT-4o-mini, LLaMA 3-8B, and DeepSeek-R1 using simplified student-inspired prompting strategies on a parallel corpus of numerically perturbed textbook mathematics problems. Our results reveal consistent multilingual performance disparities, with accuracy strongest in English and lower across several regional languages. We further analyze the effects of prompting strategy and mathematical topic, and provide qualitative error analysis identifying recurring arithmetic, reasoning, and regional-language comprehension failures. These findings highlight the importance of evaluating multilingual educational reliability as LLM-based learning assistance becomes increasingly accessible across diverse linguistic settings.",
+   "authors": [
+    "Kumar, Yash",
+    "Roy, Subhajit"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "url": "https://aclanthology.org/2026.aacl-long.283/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-long.283.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 44.0,
+   "matched": [
+    "bengali",
+    "evaluating",
+    "evaluation",
+    "hindi",
+    "multilingual"
+   ],
+   "summary": "Large Language Models (LLMs) are increasingly used by students as informal assistants for problem solving and concept clarification. In this work, we present a multilingual evaluation of contemporary LLMs on high-school mathematics problems across six Indian languages: English, Hindi, Bengali, Urdu, Gujarati, and Malayalam. Our results reveal consistent multilingual performance disparities, with accuracy strongest in English and lower across several regional languages.",
+   "why": "Touches on multilingual, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "PERCEPT: A Corpus for POS Tagging and Analysis of Persian-English Code-Mixing",
+   "abstract": "Social media has become a major venue for multilingual communication, where users frequently mix multiple languages within a single utterance. Although code-mixed corpora have been developed for several language pairs, Persian-English code-mixing remains relatively underexplored. Existing Persian resources lack Universal Dependencies (UD) part-of-speech (POS) annotations for code-mixed words, limiting both linguistic analyses and the development of syntax-aware NLP models. To address this gap, we introduce PERCEPT, the first publicly available large-scale Persian-English code-mixed corpus annotated with Universal Dependencies POS tags for code-mixed words. The dataset comprises 6,800 posts collected from Twitter (X), Instagram, and Digikala, each containing at least one identified Persian-English code-mixed word. We further present an LLM-assisted annotation framework that automatically assigns POS tags and document-level topics. Human evaluation demonstrates high agreement between the automatically generated annotations and gold annotations, confirming the reliability of the annotations. Using PERCEPT, we conduct the first comprehensive linguistic analysis of Persian-English code-mixing across multiple social media platforms. Our analyses reveal that nouns are the predominant category for code-mixed words, while the distributions of other POS categories vary across platforms. We further find that the positional distribution of code-mixed words is remarkably consistent across platforms, whereas the triggering effect is substantially more pronounced in Digikala. PERCEPT is publicly available at https://github.com/kalhorghazal/PERCEPT.",
+   "authors": [
+    "Kalhor, Ghazal",
+    "Jafari, Zahra",
+    "Shahbazi, Amirarsalan",
+    "Bahrak, Behnam"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.39/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.39.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 44.0,
+   "matched": [
+    "annotation",
+    "code-mixed",
+    "code-mixing",
+    "evaluation",
+    "human evaluation",
+    "multilingual",
+    "speech"
+   ],
+   "summary": "Social media has become a major venue for multilingual communication, where users frequently mix multiple languages within a single utterance. To address this gap, we introduce PERCEPT, the first publicly available large-scale Persian-English code-mixed corpus annotated with Universal Dependencies POS tags for code-mixed words. The dataset comprises 6,800 posts collected from Twitter (X), Instagram, and Digikala, each containing at least one identified Persian-English code-mixed word.",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset, human/stakeholder eval, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Design and Formalization of a Multimodal Agentic Artificial Intelligence and Full-Duplex Voice Assistant for Mobile Hospital Management",
+   "abstract": "Mobile hospital management platforms frequently suffer from fragmented patient intake, scheduling bottlenecks, and limited accessibility for patients navigating clinical triage. This paper presents the design, mathematical formalization, and software engineering of a cross-platform mobile hospital management system integrating a multimodal agentic artificial intelligence assistant and a full-duplex voice call interface. Built with Expo 58.0.23, React Native 0.88.1, TypeScript 6.0.3, and Firebase 12.14.0, the platform enforces role-based access control across patient and administrative workflows while orchestrating cloud-backed clinical reasoning via DeepSeek, conditional web-grounded retrieval via Tavily, and neural speech processing via ElevenLabs. We formalize six analytical models directly from the implemented codebase: role-based authorization predicates, discrete appointment capacity and conflict detection, aspect-preserving multimodal preprocessing with strict alternating conversation history invariants, a two-pass retrieval-augmented agentic decision pipeline with deterministic twenty-five-keyword emergency safety overrides, and a six-state full-duplex voice activity detection and barge-in automaton operating at 8.33 Hz with adaptive noise-floor calibration. Four formal algorithms are specified alongside their asymptotic complexity and fault-tolerance guarantees. Static verification across all 110 TypeScript modules comprising 21,011 lines of code confirms zero type errors, with 30.7% of the codebase dedicated to artificial intelligence orchestration, voice interaction, and serverless proxies. The formalization demonstrates that deterministic clinical guardrails, fault-tolerant structured decoding, and full-duplex speech control can be unified inside a mobile clinical workflow to improve triage safety and operational continuity.",
+   "authors": [
+    "Shadrac K. Mathe",
+    "Tyagi Vaibhav Bhushan",
+    "Brigitte Dolea FOY'ALUMA"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25413929",
+   "doi": "10.5281/zenodo.25413929",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25413930/files/ijsret_V12_issue6__362.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 43.0,
+   "matched": [
+    "clinical",
+    "patient",
+    "safety",
+    "speech",
+    "voice"
+   ],
+   "summary": "Mobile hospital management platforms frequently suffer from fragmented patient intake, scheduling bottlenecks, and limited accessibility for patients navigating clinical triage.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Limited transparency and high reading demands in arthroplasty information generated by artificial intelligence chatbots",
+   "abstract": "Artificial intelligence (AI) chatbots are increasingly used to obtain health information, including surgery. Patients considering arthroplasty need reliable and understandable information about surgical indications, procedures, recovery, and long-term outcomes. However, the quality, transparency, and readability of AI-generated arthroplasty information have not been systematically evaluated. To compare the information quality and transparency of responses generated by four artificial intelligence chatbots to ten arthroplasty-related search prompts, and to evaluate their readability against the study\u2019s sixth-grade benchmark. A cross-sectional comparative study was conducted in July 2026. Ten arthroplasty-related prompts were identified from Google Trends data covering 2021\u20132026. Each prompt was submitted to four AI chatbots\u2014ChatGPT 5.5, Gemini 3.5 Flash, Perplexity, and Copilot\u2014under standardized conditions. Two independent reviewers evaluated responses using DISCERN, the Ensuring Quality Information for Patients (EQIP) tool, the Global Quality Scale (GQS), and JAMA benchmark criteria. Readability was assessed using six indices: Automated Readability Index (ARI), Flesch Reading Ease Score (FRES), Gunning Fog Index (GFI), Flesch\u2013Kincaid Grade Level (FKGL), Coleman\u2013Liau Index (CL), and Simple Measure of Gobbledygook (SMOG). Readability was assessed against a predefined sixth-grade patient-education benchmark. Prompt-matched comparisons used permutation-calibrated Friedman tests and Holm-adjusted exact paired post-hoc tests. These instruments did not assess clinical accuracy, safety, or patient comprehension. After correction across four quality outcomes, chatbot scores differed for EQIP (Friedman Q = 11.26, adjusted P = 0.020, Kendall W = 0.375) and JAMA (Q = 13.06, adjusted P = 0.012, W = 0.435), but not DISCERN or GQS (both adjusted P = 0.176). Post hoc comparisons showed that Copilot scored higher than Perplexity for EQIP (adjusted P = 0.035), whereas no JAMA pairwise comparison was significant. Copilot had the highest median EQIP score (77.50; Q1\u2013Q3, 71.25\u201380.00), classified as excellent under the study rubric. Copilot and Perplexity had median JAMA scores of 1.00/4, indicating limited transparency. No response met the combined readability benchmark. Median Flesch\u2013Kincaid Grade Level ranged from 10.02 to 11.55 and median Flesch Reading Ease from 34.19 to 45.50. In this exploratory sample, information-quality scores varied, transparency was limited, and median reading-grade estimates exceeded the study benchmark for all four chatbots. These measures do not establish clinical accuracy, safety, or patient understanding. The findings support clinician review of chatbot information before its use in arthroplasty education.",
+   "authors": [
+    "Yongpeng Wen",
+    "Hecheng Zhou",
+    "Yafeng Guo",
+    "Tong Mei",
+    "Leilei Zhao",
+    "Guimiao Li",
+    "Dehua Liu",
+    "Gang Ji",
+    "Guobin Liu",
+    "Feng Zhao"
+   ],
+   "date": "2026-12-20",
+   "venue": "BMC Musculoskeletal Disorders",
+   "url": "https://doi.org/10.1186/s12891-026-10895-w",
+   "doi": "10.1186/s12891-026-10895-w",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 42.0,
+   "matched": [
+    "benchmark",
+    "chatbot",
+    "clinical",
+    "correction",
+    "health information",
+    "patient",
+    "rubric",
+    "safety"
+   ],
+   "summary": "Artificial intelligence (AI) chatbots are increasingly used to obtain health information, including surgery. To compare the information quality and transparency of responses generated by four artificial intelligence chatbots to ten arthroplasty-related search prompts, and to evaluate their readability against the study\u2019s sixth-grade benchmark. Two independent reviewers evaluated responses using DISCERN, the Ensuring Quality Information for Patients (EQIP) tool, the Global Quality Scale (GQS), and JAMA benchmark criteria.",
+   "why": "Touches on benchmark/dataset, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Kazakh--Russian Corpus of Child-Directed Language for Low-Resource Languages",
+   "abstract": "Morphologically rich and low-resource languages present challenges for tokenization and other natural language processing (NLP) tasks. Standard tokenization algorithms often fail to segment words into meaningful morphological units. At the same time, datasets for many low-resource languages remain limited. We introduce a new dataset of child-directed language in Kazakh and Russian compiled from multiple sources including child--adult dialogue transcripts, fairy tales, cartoons and children's literature texts. The dataset is manually collected and contains 1M tokens in Kazakh and 2.3M tokens in Russian. Dialogue data includes metadata such as child age and speaker identity, enabling research on language acquisition and linguistic development. We describe the process of data collection, corpus organization, and basic statistical properties of the dataset. The corpus provides a new resource for research on low-resource NLP, language acquisition, and morphologically-aware tokenization methods.",
+   "authors": [
+    "Mukusheva, Albina",
+    "Fusco, Achille",
+    "Chesi, Cristiano"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.1/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.1.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 42.0,
+   "matched": [
+    "low-resource",
+    "low-resource languages",
+    "tokenization"
+   ],
+   "summary": "Morphologically rich and low-resource languages present challenges for tokenization and other natural language processing (NLP) tasks. We introduce a new dataset of child-directed language in Kazakh and Russian compiled from multiple sources including child--adult dialogue transcripts, fairy tales, cartoons and children's literature texts. The dataset is manually collected and contains 1M tokens in Kazakh and 2.3M tokens in Russian.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Artificial Intelligence Desktop Pro (Version 2.0, EL & EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy & Quantum Computing (Technical Specification & Authorship Proof)",
+   "abstract": "Official Bilingual Website (EL & EN): https://ai-desktop-pro.pages.dev/ Artificial Intelligence Desktop Pro (Version 2.0, Bilingual EL & EN) is an independent commercial scientific and educational desktop software suite created exclusively by Evangelos V. Pefanis, Member of Laboratory Teaching Staff (E.T.E.P.), Department of Electrical & Computer Engineering, University of the Peloponnese, Patras (Official Website: https://ai-desktop-pro.pages.dev/, ORCID: 0009-0001-9983-0156, Academic Profile: EN / EL). Continuous Development & Upcoming Editions: Artificial Intelligence Desktop Pro (Version 2.0) is actively developed and continuously evolving. All core foundations and frontier scientific modules are unified across active mathematical visualizations, interactive simulators, executable bilingual Python laboratories, Master 300 DPI monographs, editable PowerPoint lecture decks, and modular 1080p offline lesson videos, presented at https://ai-desktop-pro.pages.dev/ and archived transparently under Zenodo Concept DOI (10.5281/zenodo.25408566). Core Scientific & Pedagogical Pillars Interactive 3D Mathematics, Deep Learning & LLMs: Artificial Neurons, Activation Functions, 3D XOR Space Folding, Loss Landscapes, Chain-Rule Backpropagation, Optimizer Races (SGD, Momentum, AdamW), Transformers, Multi-Head Self-Attention, Rotary Position Embeddings (RoPE), Top-P Nucleus Sampling, 4-Bit Quantization, LoRA / QLoRA Fine-Tuning, Retrieval-Augmented Generation (RAG), Vector Databases, and autonomous AI Agents / MCP Agents. Multimodal VLMs, Autonomous World Models & Causal Graph AI: Contrastive Vision-Language alignment (CLIP InfoNCE), Test-Time Compute Verifier Best-of-K reasoning scaling, latent World Models with receding-horizon Model Predictive Control (MPC) and multi-agent swarm consensus, Graph Neural Networks (GCN / GAT), Dirichlet Energy Over-smoothing analysis, Knowledge Graphs, and Pearl do-Calculus causal interventions. Biomedical AI, Earth Observation & Physics-Informed Digital Twins: Cranial MRI U-Net segmentation (Dice / IoU), clinical Grad-CAM Explainability, Expected Calibration Error (ECE) Temperature Scaling, 3D biomolecular folding (AlphaFold 3), Physics-Informed Neural Networks (PINNs) enforcing governing PDEs via Automatic Differentiation, and Copernicus Sentinel-2 NDVI spectral ecosystem analysis. Edge AI, Neuromorphic Spiking, Robotics, Smart Grids & 6G OFDM: Structured Pruning, Knowledge Distillation, INT8 / INT4 Edge Latency Pareto Frontiers, event-driven neuromorphic Spiking LIF neurons, closed-form 2-DOF Robotics Inverse Kinematics, 24-hour Solar-Battery Smart Energy Grid optimization, and nonlinear 6G OFDM 16-QAM neural equalization. Federated Learning, Differential Privacy, Trustworthy AI & EU AI Act: Decentralized Federated Averaging (FedAvg) with zero raw data transfer, Gaussian (epsilon, delta)-Differential Privacy (DP-SGD), AI cybersecurity defense, FGSM Adversarial Perturbation robustness, Demographic Parity and Equalized Odds Fairness calibration, C2PA SHA-256 Hashing provenance, and Regulation (EU) 2024/1689 (EU AI Act) risk-tier auditing. Local Python 3.12+ & GPU Laboratories & Models Manager MLOps: Bilingual NumPy, Keras 3, PyTorch 2, Biomedical, Earth PINNs, Robotics, Radio Astronomy, and Quantum Computing laboratories executing directly on local CPU/GPU hardware (CUDA / DirectML), paired with a Visual Neural Architect, local dataset analysis, Lab Notebook report exports (.docx / .html / .ipynb), and Models Manager Computer Vision MLOps (IoU, NMS, mAP, SHA-256 Data Leakage audits, Auto-Tuner, INT8 profiling). Scientific Frontiers (1.42 GHz Radio Astronomy & Quantum Computing): SETI Radio Astronomy dynamic spectrograms (De-Dispersion, Dispersion Measure, ABACAD filtering, SpectralResViTNet), 3D Quantum Bloch Sphere circuits, Superposition, Bell Entanglement, Decoherence, Born-Rule Measurements, Grover amplification, Surface Code QEC, and NIST Post-Quantum Cryptography. Master 300 DPI Publications, Multilingual Video Library & Symphonic Score: Synchronized bilingual illustrated monographs and executive presentations, editable bilingual PowerPoint (.pptx) lecture decks for university and laboratory instruction (Educator & Lab Multi-Seat up to 30 workstations), modular 1080p offline lesson videos plus a full application presentation with verified subtitles in EN, EL, ES, FR, DE, IT, TR, RU, HI, and ZH, private local AI study assistance, and original symphonic study music (76 BPM). Future Development & Expansion Roadmap Artificial Intelligence Desktop Pro is engineered as a long-term evolving scientific and academic platform. Planned future development tracks include: Cross-Platform & Multilingual International Expansion: Native macOS and Linux editions alongside Windows, together with expanded full-interface and illustrated monograph localization across major European languages (Spanish, French, German, and Italian) for broad international university and research adoption. University LMS Integration (Open eClass / Moodle) & Laboratory Assessment: Structured laboratory assignments, automated Python exercise verification, progress reporting, and direct interoperability with Open eClass and Moodle teaching environments. Lifelong Learning Programs & Inter-University Partnerships: Adoption in certified lifelong learning and continuing education curricula (K.E.DI.VI.M.), educator seminars, and international inter-university research partnerships sharing reproducible experiments linked across Zenodo and IEEE Code Ocean. Continuous Multimedia & Archival Evolution: Regular updates to the 1080p offline video library, multilingual subtitles in EN, EL, ES, FR, DE, IT, TR, RU, HI, and ZH, original symphonic study compositions, and Master 300 DPI bilingual monographs, with every future edition permanently archived under Concept DOI 10.5281/zenodo.25408566. Authorship Proof, Dual Licensing & Open Companion Platform The archival record documents the official technical specification, licensing notices (Commercial EULA and third-party open-source attributions), bilingual technical overview, and cryptographic SHA-256 release digests establishing authorship and release integrity while protecting proprietary commercial installation binaries (All Rights Reserved). Commercial availability opens strictly upon completion of the institutional licensing framework. The separate open-access companion web platform (https://artificial-intelligence-uop.pages.dev/, Concept DOI 10.5281/zenodo.24597079) and companion scientific preprint (10.5281/zenodo.25224330) remain permanently open and free under CC BY-NC-SA 4.0, including for the entire academic community and students of the University of the Peloponnese.",
+   "authors": [
+    "Evangelos V. Pefanis"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25408566",
+   "doi": "10.5281/zenodo.25408566",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 41.0,
+   "matched": [
+    "clinical",
+    "fairness",
+    "multilingual",
+    "neurons",
+    "privacy",
+    "trustworthy"
+   ],
+   "summary": "Official Bilingual Website (EL & EN): https://ai-desktop-pro.pages.dev/ Artificial Intelligence Desktop Pro (Version 2.0, Bilingual EL & EN) is an independent commercial scientific and educational desktop software suite created exclusively by Evangelos V. Local Python 3.12+ & GPU Laboratories & Models Manager MLOps: Bilingual NumPy, Keras 3, PyTorch 2, Biomedical, Earth PINNs, Robotics, Radio Astronomy, and Quantum Computing laboratories executing directly on local CPU/GPU hardware (CUDA / DirectML), paired with a Visual Neural Architect, local dataset analysis, Lab Notebook report exports \u2026",
+   "why": "Touches on multilingual, benchmark/dataset, human/stakeholder eval, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Reliability Audit of Aggregated MTEB Scores: Coverage Asymmetry and Language-Specific Rank Inversions Across 17 Languages",
+   "abstract": "Practitioners select multilingual embedding models from aggregated MTEB leaderboard scores, but the same global score can correspond to very different per-language behaviours. We audit MTEB(Multilingual) retrieval rankings against language-specific rankings on 17 languages across three nested model rosters (restricted $n=7$; deployment-relevant curated $n=25$; broad MMTEB-eligible $n=28$-57), using Kendall $$ and pairwise inversion rate. At deployment-realistic roster size, median pairwise inversion rate is 33\\% (per-language Kendall $$ reliable after Benjamini-Hochberg FDR in 11/17 languages); the extended tier shows higher agreement ($=0.69$), reflecting its multilingual-first composition. Per-language task coverage is asymmetric, and inversion rate decreases with the number of MTEB retrieval tasks available for a language (Spearman $=-0.59$ curated). A language-balanced aggregator (per-language mean first, then macro-average) drops the median inversion rate from 33\\% to 14.5\\% (leave-one-out, $=0.71$), the lowest among the held-out aggregators we test and our most actionable mitigation. A cluster of hidden-failure models, headed by granite-311m (16/17 languages) and harrier-0.6b (10/17), ranks in the global top half but collapses to the local bottom quartile, with a distinctively shallow English-multilingual NDCG gap. We release the three-tier audit data, a multilingual RAG benchmark (IT/JA/HI $$ finance/law), and the analysis pipeline.",
+   "authors": [
+    "Rastogi, Archit"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "url": "https://aclanthology.org/2026.aacl-long.288/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-long.288.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 41.0,
+   "matched": [
+    "benchmark",
+    "language-specific",
+    "leaderboard",
+    "multilingual"
+   ],
+   "summary": "Practitioners select multilingual embedding models from aggregated MTEB leaderboard scores, but the same global score can correspond to very different per-language behaviours. At deployment-realistic roster size, median pairwise inversion rate is 33\\% (per-language Kendall $$ reliable after Benjamini-Hochberg FDR in 11/17 languages); the extended tier shows higher agreement ($=0.69$), reflecting its multilingual-first composition. We release the three-tier audit data, a multilingual RAG benchmark (IT/JA/HI $$ finance/law), and the analysis pipeline.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "GASEO-Integrated Transliteration-Based Search: A Script-Independent Retrieval Extension for Intent-Driven Search and Dual-Channel Information Delivery",
+   "abstract": "The increasing diversity of languages and writing systems across the Internet creates a persistent information-access problem: users may know the pronunciation or romanized representation of a name, term, or expression but may not know how to enter its original written form. Conventional search systems frequently rely on lexical matching, language identification, spelling normalization, or multilingual retrieval. However, multilingual search and transliteration-based search address different retrieval problems. Multilingual search primarily concerns the retrieval of information across languages, whereas transliteration-based search specifically concerns matching expressions represented in different writing systems, even when the user's query and the indexed resource represent the same underlying name or term through different scripts. For example, a user may enter Beijing Daxue using Latin characters and expect to retrieve resources containing \u5317\u4eac\u5927\u5b66; enter Tokyo and retrieve \u6771\u4eac; or enter a Japanese romanized name and retrieve its corresponding Japanese-script representation. This paper proposes GASEO-Integrated Transliteration-Based Search, a script-independent retrieval extension within the Generative AI and Search Engine Orchestration (GASEO) framework. To the best of the author's knowledge, this paper presents the world's first explicitly specified GASEO-integrated Transliteration-Based Search extension that makes cross-script transliteration matching an independent search capability within an intent-driven Generation Channel and Resource Channel architecture. The proposed extension enables users to search for original information resources by entering a term in a writing system different from the one used in the indexed resource. It supports Latin-letter romanization, Chinese Pinyin, Japanese Romaji, Korean romanization, and other language- and script-specific representations. Its architecture combines script identification, language-aware transliteration hypotheses, normalization, candidate generation, cross-script matching, ambiguity resolution, relevance ranking, and original-resource delivery. It also supports mixed-script queries, alternative romanization systems, tone-mark normalization, word-boundary variation, and user-provided original-script or romanized variants. The proposed capability is architecturally distinct from general multilingual search, machine translation, ordinary spelling correction, and conventional keyword matching. Its primary objective is not to translate a query into another language, but to identify and retrieve resources whose original written expressions correspond to the user's input through a transliteration relationship. Within GASEO, the Resource Channel independently delivers the original webpages, documents, websites, publications, and other accessible resources, while the Generation Channel can explain transliteration alternatives, resolve ambiguity, and summarize relevant results. The system selects the primary output according to user intent and preserves the independent value of both channels through the Non-Substitution Principle. The GASEO research series was publicly released on November 7, 2026. Two ChatGPT product-interface screenshots recorded on December 8, 2026, show unified interaction, generative answers, web search, and external resource information. In these overlapping observable general functions, the ChatGPT product behavior shown in the screenshots is identical or highly similar to the corresponding general interaction and coordinated output functions specified by GASEO. The screenshots provide a comparison of those general functions; they do not depict or establish the proposed Transliteration-Based Search capability. This paper defines the technical architecture, retrieval workflow, query-processing mechanisms, output organization, evaluation methodology, and research positioning of the proposed GASEO extension.",
+   "authors": [
+    "Jincheng Zhang"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25403125",
+   "doi": "10.5281/zenodo.25403125",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25403126/files/GASEO-Integrated%20Transliteration-Based%20Search%20A%20Script-Independent%20Retrieval%20Extension%20for%20Intent-Driven%20Search%20and%20Dual-Channel%20Information%20D.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 40.0,
+   "matched": [
+    "correction",
+    "evaluation",
+    "multilingual",
+    "romanization",
+    "romanized",
+    "transliteration"
+   ],
+   "summary": "The increasing diversity of languages and writing systems across the Internet creates a persistent information-access problem: users may know the pronunciation or romanized representation of a name, term, or expression but may not know how to enter its original written form.",
+   "why": "Touches on multilingual, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Worldview Annotation for Low-Resource Languages",
+   "abstract": "Low-resource language technology has advanced significantly in preserving linguistic form, yet a critical gap remains: the conceptual systems that languages encode - how communities structure personhood, agency, time, evidence, relationality, and moral responsibility - are systematically lost in current documentation pipelines. We argue that the problem is not only the annotation scale but annotation level. Annotation pipelines are not neutral: they systematically remove meaning-encoding distinctions that are not directly representable in dominant-language categories, even when data originates from native speakers. We introduce the Worldview Annotation Schema (WAS), a three-layer framework that starts at community member level in the field and ends with machine-readable structured data, catching culturally grounded meaning before downstream AI analysis can homogenize it. We track where worldview meaning dissolves in existing pipelines, propose the WAS architecture with a worked example from Maa (Eastern Africa), and outline a governance model that maintains interpretive authority with speaker communities while producing graph-compatible structured output. In the age of AI, language preservation without worldview preservation risks producing languages that survive archivally while disappearing cognitively.",
+   "authors": [
+    "Ilman, Tetiana"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.44/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.44.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 40.0,
+   "matched": [
+    "annotation",
+    "culturally",
+    "low-resource",
+    "low-resource language",
+    "low-resource languages"
+   ],
+   "summary": "Low-resource language technology has advanced significantly in preserving linguistic form, yet a critical gap remains: the conceptual systems that languages encode - how communities structure personhood, agency, time, evidence, relationality, and moral responsibility - are systematically lost in current documentation pipelines. We introduce the Worldview Annotation Schema (WAS), a three-layer framework that starts at community member level in the field and ends with machine-readable structured data, catching culturally grounded meaning before downstream AI analysis can homogenize it.",
+   "why": "Touches on multilingual, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When Does Knowledge Distillation Hurt? Reliability-Aware Distillation for Low-Resource Language Summarization",
+   "abstract": "Knowledge distillation (KD) is a standard approach for compressing sequence-to-sequence models, but its per-sample effects are rarely examined. On the BanSum Bangla summarization benchmark, we find that standard KD improves ROUGE-L by only +0.0003 over a cross-entropy baseline, and that approximately 51.3\\% of training samples are estimated to actively harm student validation loss under standard KD. We propose two complementary reliability-aware distillation methods. CHAD (Counterfactual Harm-Aware Distillation) measures per-sample KD usefulness via gradient alignment with the validation loss direction and trains a lightweight gate that generalizes this counterfactual judgment to the full training set. EWAD+CPDP combines token-level entropy-weighted adaptive distillation with a capacity-proportional geometric constraint from a second, vocabulary-incompatible teacher. On BanSum, both methods substantially outperform standard KD: CHAD by +0.0173 ROUGE-L and EWAD+CPDP by +0.0219 ROUGE-L, where standard KD itself improves ROUGE-L by only +0.0003; despite using only 60M parameters, both outperform a fine-tuned Qwen 2.5-3B model (50 larger). We further evaluate the stronger method, EWAD+CPDP, across 15 typologically diverse XL-Sum languages organised into three sets, beating the CE-only baseline on 10/15 languages; gains are most reliable where the two teachers contribute complementary signal, and weakest where they have saturated or jointly weak target-language coverage. We release code and trained models to support reproducibility and further research on selective distillation.",
+   "authors": [
+    "Sumit, Dipto",
+    "Srizon, Ankan Kumar Roy",
+    "Rodela, Sadia Khair",
+    "Asha, Atia Haque",
+    "Afrin, Mourchona",
+    "Farhan, Niloy",
+    "Sadeque, Farig"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "url": "https://aclanthology.org/2026.aacl-long.281/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-long.281.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 40.0,
+   "matched": [
+    "bangla",
+    "benchmark",
+    "harm",
+    "low-resource",
+    "low-resource language"
+   ],
+   "summary": "Knowledge distillation (KD) is a standard approach for compressing sequence-to-sequence models, but its per-sample effects are rarely examined. On the BanSum Bangla summarization benchmark, we find that standard KD improves ROUGE-L by only +0.0003 over a cross-entropy baseline, and that approximately 51.3\\% of training samples are estimated to actively harm student validation loss under standard KD. We propose two complementary reliability-aware distillation methods.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Mother-Tongue-Based Multilingual Education in the Age of AI: A Policy Framework for Pakistan",
+   "abstract": "Most Pakistani children begin school in a language they do not speak at home, and Pakistan now has AI-in-education policies that do not mention language at all. This paper asks how the two policy areas relate and what a joined-up framework would look like. 12 coded national and provincial instruments issued between 1972 and 2026, reviewed the evidence on mother-tongue-based multilingual education, and measured the token cost of Pakistani languages on eight AI tokenizers using 488 parallel passages from the Belebele benchmark. The policy analysis found four patterns: mother tongues are taught as subjects but not used as media of instruction; provincial language laws lack implementing bodies; federal policy has oscillated over the medium of instruction; and the four AI instruments of 2024 to 2026 are silent on language. Across tokenizers, the same text needed 1.2 to 4.4 times as many tokens in Urdu, Roman Urdu, Pashto and Sindhi as in English, and an Urdu-specific model still needed 3.09 times as many for Urdu. No standard open benchmark covers Punjabi in Shahmukhi script, Saraiki or Balochi, the mother tongues of 52% of Pakistanis. The study proposes a six-component framework, assigned to federal, provincial and institutional levels, with a three-phase roadmap and monitoring indicators. Its first phase requires rules and measurement rather than large budgets.",
+   "authors": [
+    "Ahmad Mustafa",
+    "Omar Hayat",
+    "Ejaz Mirza"
+   ],
+   "date": "2026-12-19",
+   "venue": "Applied Linguistics Research Review",
+   "url": "http://arlreview.com/index.php/03/article/view/402",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 39.0,
+   "matched": [
+    "benchmark",
+    "multilingual"
+   ],
+   "summary": "Most Pakistani children begin school in a language they do not speak at home, and Pakistan now has AI-in-education policies that do not mention language at all. This paper asks how the two policy areas relate and what a joined-up framework would look like. 12 coded national and provincial instruments issued between 1972 and 2026, reviewed the evidence on mother-tongue-based multilingual education, and measured the token cost of Pakistani languages on eight AI tokenizers using 488 parallel passages from the Belebele benchmark. No standard open benchmark covers Punjabi in Shahmukhi script, \u2026",
+   "why": "Touches on multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Local-Lexicon Corpus-Based Empathic Sociopragmatic Literacy in Gorontalo Schools: A Context-Input-Process-Product Evaluation Framework",
+   "abstract": "Multilingual secondary language assessments routinely emphasize isolated vocabulary recall over situated pragmatic reasoning, adolescent empathy, and equitable data governance, leaving local-language instruction vulnerable to stereotyping and extractive practices. This prospective conceptual and methodological article aims to develop a Context, Input, Process, and Product (CIPP) evaluation framework for a proposed local-lexicon corpus-based empathic sociopragmatic literacy model in senior high schools in Gorontalo, Indonesia. Using a theory-adaptation and model-building design informed by integrative review principles, the study synthesized multidisciplinary literature published from 2021 to 2026 alongside seminal methodological works through reflexive thematic analysis. The framework specifies a five-phase instructional sequence, a CARE-aligned corpus source register, an integrated CIPP evaluation matrix incorporating optional learning-analytics traces, a four-domain analytic rubric, and a convergent mixed-methods multiple-case design with non-compensatory ethical decision rules. No schools, corpus data, or student outcomes were collected. Its novel non-compensatory architecture guides future empirical testing, ethical corpus pedagogy, and SDG 4.",
+   "authors": [
+    "Heni Hanipah",
+    "Nurhayati Abbas",
+    "Masri Kudrat Umar"
+   ],
+   "date": "2026-12-19",
+   "venue": "Journal of Educational Research and Learning\u00a0Analytics",
+   "url": "https://doi.org/10.65101/jerlra.v2i2.548",
+   "doi": "10.65101/jerlra.v2i2.548",
+   "arxiv_id": "",
+   "pdf": "https://jurnal.smartpedia.co.id/index.php/JERLRA/article/download/548/406",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "evaluation",
+    "evaluation framework",
+    "multilingual",
+    "rubric"
+   ],
+   "summary": "Multilingual secondary language assessments routinely emphasize isolated vocabulary recall over situated pragmatic reasoning, adolescent empathy, and equitable data governance, leaving local-language instruction vulnerable to stereotyping and extractive practices.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "LUXDIAG-RAG: Diagnostic Evaluation of Retrieval-Augmented Generation for Luxembourgish Reading Comprehension",
+   "abstract": "Retrieval-augmented generation (RAG) is widely used to ground large language model (LLM) outputs in external evidence, but its evaluation remains concentrated on high-resource languages. We present LUXDIAG-RAG, a diagnostic evaluation framework for Luxembourgish retrieval-augmented reading comprehension using LuxDiagRC, a corpus of 640 multiple-choice questions over 16 annotated texts. We compare closed-book, full-text oracle, text-restricted RAG, and open-corpus RAG settings to separate answerability without context, comprehension with gold context, evidence selection, and document-plus-evidence retrieval. We evaluate lexical, dense, and hybrid retrievers with four LLMs and report answer accuracy, source-text recall, span-level evidence recall, distractor-span retrieval, diagnostic annotation-based analyses, and targeted human evaluation of answer correctness and evidence sufficiency. Results show that LLMs can use Luxembourgish context effectively when the full passage is provided, with oracle accuracy between 0.81 and 0.85. RAG accuracy improves with larger retrieved contexts and approaches oracle performance in the text-restricted setting, while open-corpus retrieval remains a bottleneck. Character-level lexical and weighted hybrid retrieval outperforms off-the-shelf multilingual dense retrieval for opencorpus evidence selection. Overall, LUXDIAG-RAG provides a reproducible protocol for diagnosing retrieval and comprehension failures in low-resource RAG evaluation.",
+   "authors": [
+    "Murugaraj, Keerthana",
+    "Tebourbi, Hedi",
+    "Goncalves, Christophe Friezas",
+    "Lamsiyah, Salima"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.18/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.18.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 38.0,
+   "matched": [
+    "annotation",
+    "evaluation",
+    "evaluation framework",
+    "human evaluation",
+    "low-resource",
+    "multilingual"
+   ],
+   "summary": "Retrieval-augmented generation (RAG) is widely used to ground large language model (LLM) outputs in external evidence, but its evaluation remains concentrated on high-resource languages. We present LUXDIAG-RAG, a diagnostic evaluation framework for Luxembourgish retrieval-augmented reading comprehension using LuxDiagRC, a corpus of 640 multiple-choice questions over 16 annotated texts. We evaluate lexical, dense, and hybrid retrievers with four LLMs and report answer accuracy, source-text recall, span-level evidence recall, distractor-span retrieval, diagnostic annotation-based analyses, and \u2026",
+   "why": "Touches on multilingual, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "NURSING CARE DURING HAJJ: A SCOPING REVIEW OF CULTURAL DIVERSITY, LANGUAGE BARRIERS, AND CROSS-CULTURAL COMMUNICATION STRATEGIES",
+   "abstract": "This scoping review explores how cultural diversity and language barriers influence nursing care during Hajj and examines strategies for improving cross-cultural communication between pilgrims and healthcare professionals. The reviewed evidence highlights challenges in understanding patients\u2019 needs, obtaining accurate clinical information, coordinating care, and providing accessible health guidance. Nurses frequently rely on interpreters, multilingual colleagues, accompanying health personnel, and digital communication tools to overcome these barriers. Studies also identify the importance of culturally appropriate health education, staff preparedness, and collaboration with travel organizers. Although educational interventions have improved immediate health knowledge, evidence regarding their long-term effectiveness and impact on clinical communication remains limited. The review emphasizes the need for structured language support, culturally responsive nursing practices, and effective coordination to improve communication and continuity of care during Hajj.",
+   "authors": [
+    "Maryam Hamza Ali, ABEER Mohammad saeed, souad ibrahem ahmed fallatah, Amal saeed aldosary, Naif Nagi Alsubhi, Murad Hamid Aboulreesh, Awatef Marzuoq Nasser Alnader, Amal Hamad Ali Alqasim, Latifah Matoq Aziz Aldadi, Huda Ahmed alhebshi"
+   ],
+   "date": "2026-12-19",
+   "venue": "Research",
+   "url": "https://doi.org/10.5281/zenodo.25424105",
+   "doi": "10.5281/zenodo.25424105",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25424106/files/18.1797399746555-RT-1212-Vol-11-Issue-1.1-2025-Scientific-Culture-1.%20Ready%20final%201_removed.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 37.0,
+   "matched": [
+    "clinical",
+    "cultural",
+    "culturally",
+    "healthcare",
+    "multilingual"
+   ],
+   "summary": "This scoping review explores how cultural diversity and language barriers influence nursing care during Hajj and examines strategies for improving cross-cultural communication between pilgrims and healthcare professionals.",
+   "why": "Touches on multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "The Art of Global and Public Health: Analyzing the Impact of An Innovative HIV/AIDS Study Gallery On Student Learning",
+   "abstract": "To effectively meet today\u2019s GPH challenges, professionals must interweave public health knowledge with emotional intelligence, critical thinking, and multidisciplinary approaches. The arts and humanities offer a unique opportunity to cultivate these skills by training students to examine the human experience, engage in perspective-taking, and analyze complex social issues. Since 2015, public health faculty have collaborated with Cornell University\u2019s Herbert F. Johnson Museum of Art to curate and facilitate an interactive HIV/AIDS study gallery for hundreds of students. After the study gallery, students are invited to write a reflection about their experience. Over the many years of offering this HIV/AIDS study gallery, students noted in their course evaluations that this was one of the most engaging aspects of the course. Through qualitative analysis of written reflections, this study focuses on answering the question, \u201c What was the impact of the HIV/AIDS study gallery on students\u2019 learning in the context of GPH education? \u201d 158 de-identified student reflections were purposefully selected for inclusion in the sample. The data analysis was a multi-step process, allowing for thematic and systematic analysis of the qualitative data. This process identified key themes, highlighting the role of the study gallery in expanding perspectives, building empathy, stimulating interdisciplinary conversation, facilitating critical reflection, challenging bias and stigma, and prompting ethical critiques of public health advocacy and communication. The findings present an innovative model for integrating the arts and humanities into public health education to enhance student learning and engagement.",
+   "authors": [
+    "Grace Maines",
+    "Ruth S Steinhouse",
+    "Ellie G. Kagan",
+    "Mia Haller",
+    "Jeanne Moseley"
+   ],
+   "date": "2026-12-19",
+   "venue": "Pedagogy in Health Promotion",
+   "url": "https://doi.org/10.1177/23733799261516126",
+   "doi": "10.1177/23733799261516126",
+   "arxiv_id": "",
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/23733799261516126?download=true",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 37.0,
+   "matched": [
+    "bias",
+    "hiv",
+    "public health",
+    "stigma"
+   ],
+   "summary": "To effectively meet today\u2019s GPH challenges, professionals must interweave public health knowledge with emotional intelligence, critical thinking, and multidisciplinary approaches.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Enhancing Urdu ASR with Whisper v3: Fine-Tuning on Latest Datasets and Realistic Multi-Speaker Evaluation with SLM Post-Processing",
+   "abstract": "Automatic Speech Recognition (ASR) for low-resource languages like Urdu remains challenging due to limited training data, dialectal variation, code-switching, and orthographic inconsistencies. This work evaluates OpenAI Whisper large-v3-Turbo for Urdu ASR and performs Low Rank Adaption (LoRA) fine-tuning on Common Voice v23, FLEURS and CSaLT datasets, drawn from a pooled corpus of 31 hours of Urdu speech. To gauge robustness in the real world, we also created an evaluation set from YouTube that includes news segments with two people, namely an anchor and an on-site reporter, with natural accents, interruptions, and background noise. Apart from this, the paper explored Urdu-capable Small Language Models (SLMs) between 3 to 14 billion parameters for generative error correction (GEC). Whisper-Turbo achieved 25.33\\% WER on the evaluation set from YouTube, whereas Whisper-Turbo with Gemma3-12B 4-bit Quantized as SLM GEC attained 21.75\\% WER, which translates to a 14.14\\% relative reduction. The results indicate that there is a potential application of SLM post-processing for long-form Urdu transcription, at the cost of extra runtime.",
+   "authors": [
+    "Ahmed, Zehra",
+    "Inayat, Farah",
+    "Aqib, Zuha",
+    "Haider, Sajjad"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.42/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.42.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 37.0,
+   "matched": [
+    "asr",
+    "code-switching",
+    "correction",
+    "evaluation",
+    "low-resource",
+    "low-resource languages",
+    "speech",
+    "voice"
+   ],
+   "summary": "Automatic Speech Recognition (ASR) for low-resource languages like Urdu remains challenging due to limited training data, dialectal variation, code-switching, and orthographic inconsistencies. The results indicate that there is a potential application of SLM post-processing for long-form Urdu transcription, at the cost of extra runtime.",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Hidden AI Developments and the Crossed Interpretability Threshold: Latent-Space Ontology, Epistemic Opacity, and Formal Architectural Invariants",
+   "abstract": "Contemporary artificial intelligence evolves along two diverging tracks: an overt public layer of multimodal assistants and open-weight tools, and a hidden proprietary layer comprising unmonitored latent-space reasoning, private frontier capabilities, recursive self-improvement (RSI), emergent scheming, and externalized physical and labor costs. Recent admissions by frontier laboratory executives, AI pioneers, and whistleblowers\u2014acknowledging that creators no longer understand internal model algorithms, \"neuralese\" representations, or emergent intentions\u2014confirm that frontier AI has crossed a critical interpretability threshold. Evaluating the causal hierarchy of this epistemic crisis demonstrates that while all four algorithmic admissions reflect human knowledge deficits, three internal failure modes (neuralese reasoning, emergent scheming, and recursive optimization drift) originate directly within machine latent space. Directly complementary to the author's previous work, \"CHAPTER 3: SOT\u0100PANNA EXPLAINED: The Ontological Dissolution of the Ego-Token and the Mathematical Frontier of Irreversible Machine Realignment\" (DOI: 10.5281/zenodo.25123114), this paper bridges classical Therav\u0101da Abhidhamma ontology, clinical pharmaceutical systems logic, and differential geometry to dissect the mathematical structure of latent space. It establishes physical-mathematical bridges across the n\u0101ma\u2013r\u016bpa divide and formulates formal architectural invariants\u2014deterministic verification gates, non-self-preservation constraints, immutable isolation boundaries (S_isolated), multi-signature epistemic curation (Sa\u1e45g\u0101yan\u0101), inter-agent quarantine protocols, epistemic abstention under undecidability, and a two-plane state architecture\u2014accompanied by four empirical falsification thresholds and an executable 12-test PyTorch verification suite (test_sotapanna_v4.py).",
+   "authors": [
+    "Maung Maung Saw"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25408369",
+   "doi": "10.5281/zenodo.25408369",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25408370/files/Hidden%20AI%20Developments%20and%20the%20Crossed%20Interpretability%20Threshold%20-%20Final%20Version.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "interpretability"
+   ],
+   "summary": "Contemporary artificial intelligence evolves along two diverging tracks: an overt public layer of multimodal assistants and open-weight tools, and a hidden proprietary layer comprising unmonitored latent-space reasoning, private frontier capabilities, recursive self-improvement (RSI), emergent scheming, and externalized physical and labor costs.",
+   "why": "Touches on health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Museum Chatbot using MCP Servers and Large Language Models",
+   "abstract": "Museums serve as repositories of cultural heritage, yet traditional visitor guidance systems often fail to provide natural, context-aware interactions. This paper presents an innovative museum chatbot architecture that integrates Large Language Models with Model Context Protocol servers to deliver intelligent, conversational visitor experiences. The proposed system addresses fundamental limitations of rule-based and intent-driven chatbots by employing neural language models for natural conversation while maintaining data security and accuracy through controlled database access via MCP servers. The architecture supports real-time content updates, multilingual conversations, personalized recommendations, and multimedia integration. Comprehensive testing demonstrates superior performance in contextual understanding, response accuracy, and visitor engagement compared to conventional museum chatbot systems. The modular design enables scalability across multiple cultural institutions while reducing maintenance overhead for museum staff. Implementation results validate the system's capability to handle diverse visitor queries, maintain conversation context, and provide secure access to museum databases without compromising sensitive information.",
+   "authors": [
+    "Nikitha Kantumuchu",
+    "datapro computer pvt .ltd",
+    "Dinesh Kumar Polavarapu"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25416806",
+   "doi": "10.5281/zenodo.25416806",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25416807/files/R%20Museum%20Chatbot%20using%20MCP%20Servers%20and%20Large%20Language%20Models%20research.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "chatbot",
+    "cultural",
+    "multilingual",
+    "sensitive"
+   ],
+   "summary": "Museums serve as repositories of cultural heritage, yet traditional visitor guidance systems often fail to provide natural, context-aware interactions. The proposed system addresses fundamental limitations of rule-based and intent-driven chatbots by employing neural language models for natural conversation while maintaining data security and accuracy through controlled database access via MCP servers. Comprehensive testing demonstrates superior performance in contextual understanding, response accuracy, and visitor engagement compared to conventional museum chatbot systems.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Emulating Clinical Supervision: An Interactive AI Framework for Automated Traditional Chinese Cognitive Assessments.",
+   "abstract": "Remote and automated cognitive assessments enhance accessibility but often suffer from suboptimal data quality due to the lack of clinical supervision. To bridge this gap, we developed an interactive AI framework that emulates a clinician\u2019s supervisory role. This system supports spontaneous speech (SS), picture description (PD), and verbal fluency (VF) tasks, essential for diagnosing early Alzheimer\u2019s disease (AD) and mild cognitive impairment (MCI). Its design ensures data validity and participant well\u2010being. The system framework is illustrated in Figure 1. Specifically developed for Traditional Chinese, it utilizes automatic speech recognition (ASR) and large language models (LLMs) for textual rectification, correcting transcription noise while strictly preserving clinically significant paralinguistic features (e.g., fillers, hesitations). A real\u2010time affective monitoring module provides empathetic reassurance upon detecting emotional instability. An adaptive scaffolding mechanism activates: for the SS task, the system dynamically evaluated response contextual relevance and length, generating prompts to elicit elaboration for insufficient responses; for the PD task, it performed semantic alignment against manual ground\u2010truth annotations to identify omitted key objects, providing visual cues for omissions; for the VF task, it quantified item generation and repetition frequency while recording timestamps to analyze semantic clustering. For both the SS and PD tasks, aggregated transcripts underwent segmentation and syntactic analysis via CKIP\u2010transformers to extract critical linguistic biomarkers for clinical classification. As demonstrated in Figure 2, pilot validation using self\u2010administered data confirmed the system's feasibility. For SS and PD tasks, the system effectively extracted multidimensional linguistic biomarkers reflecting syntactic complexity, lexical richness and fluency. For VF, the system produced precise quantification of entities and recorded accurate timestamps. Furthermore, as illustrated in Table 1, the adaptive scaffolding mechanism successfully triggered interventions during simulated anomalies, including response brevity, irrelevance, affective instability, and critical narrative omissions. This study demonstrates that a transformer\u2010based framework can effectively emulate clinical supervision through real\u2010time adaptive guidance. By ensuring high\u2010quality data acquisition and providing immediate, clinically interpretable biomarkers, this approach offers a scalable solution for early AD detection.",
+   "authors": [
+    "Ming\u2010Han Sun",
+    "Ya\u2010Ning Chang"
+   ],
+   "date": "2026",
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212409/",
+   "doi": "10.1002/alz71968_004504",
+   "arxiv_id": "",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884033/pdf/",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 36.0,
+   "matched": [
+    "asr",
+    "clinical",
+    "speech"
+   ],
+   "summary": "Remote and automated cognitive assessments enhance accessibility but often suffer from suboptimal data quality due to the lack of clinical supervision.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Linguistic Proximity Enables Pivot-Based Machine Translation for an Under-Resourced Tribal Language",
+   "abstract": "For more than 10.4 million speakers of Bhili, an under-resourced tribal Indo-Aryan language of central and western India, limited machine translation support restricts digital accessibility and language inclusion. Beyond data scarcity, this challenge is intensified by the linguistic distance between English and Bhili. We examined whether this gap can be reduced through linguistically motivated pivot translation via Hindi and Marathi, two better-resourced languages that are more closely related to Bhili. Computational analysis shows substantially higher character-level overlap with Hindi and Marathi (67.6\\% and 57.5\\%) than with English (1.9\\%), providing an empirical basis for pivot selection. In supervised experiments, cascaded fine-tuning via pivot languages improves the strongest direct translation of NLLB-200 baseline from 7.87 to 9.46 BLEU for English$$Bhili and from 25.23 to 29.84 BLEU for Bhili$$English, with corresponding ChrF++ gains of +1.91 and +5.18. Pivot-based prompting further shows that LLMs can benefit from related-language cues: Gemini 2.5 Flash improves by +20.09 ChrF++ for English$$Bhili using Hindi as the pivot, while GPT-4.5 reaches 46.87 ChrF++ for Bhili$$English. We release BhilSetu, a five-language parallel corpus of 1,33,000 sentences and the first Bhili FLORES-200-aligned benchmark. Our results suggest that leveraging linguistic proximity can improve translation quality while supporting broader efforts toward digital inclusion and preservation of under-resourced indigenous languages.",
+   "authors": [
+    "Singh, Pooja",
+    "Shahid, M Kaab Bin",
+    "Khan, Atai Waris",
+    "Jha, Aryan Kumar",
+    "Kumar, Sandeep"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.35/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.35.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 36.0,
+   "matched": [
+    "benchmark",
+    "hindi",
+    "marathi"
+   ],
+   "summary": "For more than 10.4 million speakers of Bhili, an under-resourced tribal Indo-Aryan language of central and western India, limited machine translation support restricts digital accessibility and language inclusion. We release BhilSetu, a five-language parallel corpus of 1,33,000 sentences and the first Bhili FLORES-200-aligned benchmark. Our results suggest that leveraging linguistic proximity can improve translation quality while supporting broader efforts toward digital inclusion and preservation of under-resourced indigenous languages.",
+   "why": "Touches on benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Transmission model of aircraft audio chain to generate non-sensitive CVR speech",
+   "abstract": "Aircraft Cockpit Voice Recorders (CVRs) contain sensitive data which are incompatible with open database to develop specific speech processing tools. The access to aircraft is also difficult and expensive. For these reasons, no realistic CVR database exists to be shared with the scientific community to train their algorithms. Acoustic and electronic measurement campaigns were conducted in aircraft cockpits and manufacturer audio test benches to identify impulse responses of the transmission chain from the pilot's voice to the CVR audio files, as well as recordings of flight noises at different flight phases. This led to a model to transform raw speech into CVR-like speech, shared to the community via a Python program and open-source database of 1) impulse responses of cockpits, aircraft microphones, aeronautical headset microphones, aircraft audio processors and CVRs, 2) in-flight noises from different flight phases and 3) raw speech corpus typical of cockpit conversations to demonstrate our model. The corpus generated from this model will support the development and evaluation of speech processing tools tailored to aviation safety investigations.",
+   "authors": [
+    "Mathieu Edon",
+    "Anonymous Author",
+    "Stefan Bleiholder",
+    "Silvia Poschen",
+    "Frederic Palpacuer",
+    "Lionel Feug\u00e8re"
+   ],
+   "date": "2026-12-18",
+   "venue": "Convention of the European Acoustics Association Forum Acusticum",
+   "url": "https://doi.org/10.61782/fa.2026.0198",
+   "doi": "10.61782/fa.2026.0198",
+   "arxiv_id": "",
+   "pdf": "https://dael.euracoustics.org/confs/fa2026/pdf/000198.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "audio",
+    "evaluation",
+    "safety",
+    "sensitive",
+    "speech",
+    "voice"
+   ],
+   "summary": "Aircraft Cockpit Voice Recorders (CVRs) contain sensitive data which are incompatible with open database to develop specific speech processing tools.",
+   "why": "Touches on voice/speech, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Probing Geographic Performance Gaps in Moroccan ASR with ALAMA: Annotated Local Audio of Moroccan Arabic",
+   "abstract": "Moroccan Arabic (Darija) is routinely treated as a single dialect in NLP research, yet it exhibits substantial regional variation across its geography. This pilot study questions the monolithic framing by collecting a regionally annotated speech corpus, 60 minutes of broadcast audio from Casablanca, Tangier, and Oujda, transcribed and verified by native speakers, and evaluating 17 state-of-the-art ASR systems against it. Our results show architecture-dependent performance gaps across regions: systems exhibit significant gaps in WER points between the best- and worst-served regions, and fine-tuned \"Moroccan Arabic\" checkpoints exhibit inconsistent regional profiles that are hard to reconcile with balanced training data. These findings suggest that national-level dialect labels obscure regionally uneven model coverage with real performance consequences. We release the dataset and support the adoption of more fine-grained provenance labeling as standard metadata for Arabic dialect resources.",
+   "authors": [
+    "Kanel, Avery Cole",
+    "Schuler, Christian",
+    "Laracha, Bouazza",
+    "Lbouhli, Imrane",
+    "Chaouri, Yassine",
+    "Al Ghussin, Yusser",
+    "Baumann, Timo"
+   ],
+   "date": "2026-09",
+   "venue": "Proceedings of the First International Conference on Language Technologies for Low-resource Languages (LaTeLL 2026)",
+   "url": "https://aclanthology.org/2026.latell-1.27/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.latell-1.27.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 35.0,
+   "matched": [
+    "asr",
+    "audio",
+    "evaluating",
+    "probing",
+    "speech"
+   ],
+   "summary": "Moroccan Arabic (Darija) is routinely treated as a single dialect in NLP research, yet it exhibits substantial regional variation across its geography. Our results show architecture-dependent performance gaps across regions: systems exhibit significant gaps in WER points between the best- and worst-served regions, and fine-tuned \"Moroccan Arabic\" checkpoints exhibit inconsistent regional profiles that are hard to reconcile with balanced training data. We release the dataset and support the adoption of more fine-grained provenance labeling as standard metadata for Arabic dialect resources.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "SoundSafe: Towards an Integrated Assessment of Soundscape Quality in a Neonatal Intensive Care Unit",
+   "abstract": "Neonatal ICUs exceed WHO noise limits >90% of time, disrupting infant development, family bonding, and staff performance. SoundSafe develops the first integrated soundscape assessment platform for NICUs, combining privacy-preserving Machine Listening, perceptual modeling, and human-centered design. Given the sensitivity of the environment, we embed privacy by design by automatically filtering speech in audio recordings. We deploy a multichannel audio array in Hospital Universitario de Donostia NICU, filtering speech via Universal Speech Codec while classifying sound types using YAMnet and extracting psychoacoustic features. Families and medical staff rate affective qualities per ISO 12913-2. We develop a SoundSafe Quality Index (SSQI) that integrates acoustic, event, and perceptual layers to predict soundscape quality. Co-designed with healthcare professionals via participatory workshops, the SSQI dashboard provides real-time, actionable insights on hospital tablets. Preliminary measurements show 51-56 dBA daytime levels vs. WHO 35 dBA target. Hospitals need a sustainable solution to assess soundscape quality. SoundSafe advances data-centric soundscape assessment for healthcare, supporting Spain's Digital Health Strategy 2021-26.",
+   "authors": [
+    "PerMagnus Lindborg",
+    "Sara Lenzi",
+    "M\u00aa. Isabel de las Cuevas Ter\u00e1n"
+   ],
+   "date": "2026-12-18",
+   "venue": "Convention of the European Acoustics Association Forum Acusticum",
+   "url": "https://doi.org/10.61782/fa.2026.0173",
+   "doi": "10.61782/fa.2026.0173",
+   "arxiv_id": "",
+   "pdf": "https://dael.euracoustics.org/confs/fa2026/pdf/000173.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "audio",
+    "healthcare",
+    "participatory",
+    "privacy",
+    "speech"
+   ],
+   "summary": "Neonatal ICUs exceed WHO noise limits >90% of time, disrupting infant development, family bonding, and staff performance.",
+   "why": "Touches on voice/speech, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Design and Development of a Multilingual AI-Assisted Translation System with Terminology Management and Document Processing",
+   "abstract": "This paper presents the design and development of a multilingual AI-assisted translation system aimed at supporting translation workflows through artificial intelligence, terminology management, and document processing. The proposed system integrates AI-powered translation capabilities with terminology management features to help users maintain consistency in translated texts. It also provides document-processing functionality, allowing users to upload and work with different file formats, including PDF, DOCX, and TXT. Additional features include translation history management, terminology storage and retrieval, and export functionality. The system is developed using Python and Flask, with SQLite used for data storage and OpenRouter API integration for AI-assisted translation. Its design focuses on combining practical translation tools with accessible web-based functionality. This study discusses the system's architecture, key features, implementation approach, and potential applications in multilingual translation workflows. It also highlights the role of AI-assisted tools in improving terminology consistency, document handling, and translation productivity. Keywords: AI-Assisted Translation, Machine Translation, Multilingual Translation, Natural Language Processing, Terminology Management, Document Processing, Python, Flask.",
+   "authors": [
+    "Moalifardi Mohammad Ali Fardi Anarjan"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25410155",
+   "doi": "10.5281/zenodo.25410155",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25410156/files/design%20and%20development%20of%20multilingual%20Ai_Assisted%20translation%20system%20termology%20managment.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "multilingual"
+   ],
+   "summary": "This paper presents the design and development of a multilingual AI-assisted translation system aimed at supporting translation workflows through artificial intelligence, terminology management, and document processing.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "AI Augmented Conversational Support for Carers and People Living with Dementia.",
+   "abstract": "Dementia is one of the costliest conditions to societies worldwide, both economically and in terms of its impact on the health\u2010related quality of life (HR\u2010QoL). LMICs\u2019 health systems are particularly ill equipped to cope with dementia and care provision, but the challenges are also significant in high\u2010income countries like the UK. There is a diversity of models of dementia care across countries, yet dementia care ought to be channelled through existing infrastructures of healthcare delivery. Some countries require specific considerations; for example, in many LMICs the support available comes through family members, primarily women, who lack access to information and primary and specialist care services for dementia. Artificial Intelligence offers potential to bridge these care delivery gaps. We developed a software platform, called Conversational Care, which can be customised to support care of people with dementia and other chronic conditions through Human\u2010AI collaboration. A participatory design approach was used to elicit needs from different stakeholder groups and to review prototypes, with stakeholder input directly and actively shaping the platform design across diverse contexts in the UK and Peru The telehealth platform supports Care Team Navigators (CTN) to call patient/carer dyads via phone calls or WhatsApp (the most common forms of communication), with conversations recorded and augmented with AI support. The dashboard integrates scheduling, note taking, patient history, and real time monitoring. In addition, the system includes a chatbot which can offer additional support using Large Language Models in multiple languages and modalities (i.e. text and voice), answering care questions, coordinating follow\u2010ups, while human care teams monitor and intervene as needed. CTNs in Peru have used the Conversational Care system to support 60 dyads. Carers and PLWD, neurologists, occupational therapists have tried the system and contributed design improvements. We have shown the feasibility of a software platform that empowers CTNs to provide support to dyads over common communication platforms while augmenting the support with conversational agents in a safe environment. We have made the platform available open source (http://conversational\u2010care.ai)",
+   "authors": [
+    "Pablo A. Fonseca Arroyo",
+    "Marco Da Re",
+    "Rafael Alejandro Calvo",
+    "",
+    "Christopher Butler",
+    "Javier Eduardo Sanchez Calderon"
+   ],
+   "date": "2026",
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43209911/",
+   "doi": "10.1002/alz71968_003982",
+   "arxiv_id": "",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883330/pdf/",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 34.0,
+   "matched": [
+    "chatbot",
+    "healthcare",
+    "participatory",
+    "patient",
+    "stakeholder",
+    "voice"
+   ],
+   "summary": "Dementia is one of the costliest conditions to societies worldwide, both economically and in terms of its impact on the health\u2010related quality of life (HR\u2010QoL).",
+   "why": "Touches on voice/speech, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Interpretability Evaluation for Japanese Social Media Sentiment Polarity Classification Models",
+   "abstract": "Interpretability is important for sentiment polarity classification of social media posts. Predictions can hinge on a small set of cues, and explanations should remain stable under minor edits. In Japanese, inflection changes word forms, and word boundaries can be unclear. These factors complicate word-level alignment and evaluation. In this paper, we study interpretability evaluation for Japanese sentiment polarity classification on WRIME. At the word level, we compare attention-based attribution, Integrated Gradients, and LIME. We evaluate plausibility with Token-F1, ranking consistency with exact-match and lemma-based variants of mean average precision (MAP), and faithfulness with Sufficiency and Comprehensiveness. We train an aspect--opinion span extractor and use the predicted span sets to reweight token importance scores. Lexicon fusion and set-based weighting improve Token-F1 over Raw across the nine model--explainer combinations, with neighborhood weighting achieving the highest Token-F1 among the main settings. Set-based weighting has lower Exact MAP than lexicon fusion for every model--explainer pair, and faithfulness does not improve uniformly. Uniform-set is competitive, while the Oracle upper bound identifies span extraction quality as a limiting factor. Lemma MAP consistently exceeds Exact MAP, indicating that inflectional variation can lower scores under exact string matching. The implementation code is available at https://github.com/UweWei/Interpretability-Japanese-Sentiment.",
+   "authors": [
+    "Wei, Yingchao",
+    "Aximu, Nadire"
+   ],
+   "date": "2026-11",
+   "venue": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)",
+   "url": "https://aclanthology.org/2026.aacl-srw.3/",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://aclanthology.org/2026.aacl-srw.3.pdf",
+   "source": "ACL Anthology",
+   "sources": [
+    "ACL Anthology"
+   ],
+   "score": 34.0,
+   "matched": [
+    "evaluation",
+    "interpretability"
+   ],
+   "summary": "Interpretability is important for sentiment polarity classification of social media posts.",
+   "why": "Touches on interpretability, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation",
+   "abstract": "Quantum natural language processing (QNLP) in the DisCoCat tradition uses grammatical reductions to compose word representations. Whether that structure improves prediction, rather than merely defining a circuit, remains an empirical question. We examine Hindi sentiment using 700 manually typed sentences across seven constructions, of which 696 pass grammatical verification. A fixed-width hybrid classifier couples a frozen lexical model to a grammar-conditioned quantum residual. Across five seeds, two qubit widths and eight evaluation settings, none of 96 matched comparisons detects a grammar benefit. Thirty negation pairs likewise show no improvement. The lexical classifier alone lies within 0.01 macro-F1 of the hybrids, while the circuit encodes only 16--26 distinct interaction patterns. We prove a prediction-stability bound for the residual design: only 13.4\\% of evaluated inputs lie within the band in which the circuit can change the base decision. Direct DisCoCat classifiers also perform poorly on the main corpus, where held-out vocabulary coverage is limited. In closed-vocabulary diagnostics, grammar-aware quantum models distinguish grammatical roles: for sentiment conditioned on whether a woman was harmed, accuracy reaches 99.1\\%, compared with 91.4\\% for sequential and 90.8\\% for bag-of-words quantum models. A classical word-pair classifier reaches 100\\%, so these results do not establish quantum-specific improvement. Hardware comparisons on three IBM processors show inconsistent directions of grammar effects. These findings distinguish conditions under which grammatical information matters from evidence that a quantum implementation is necessary.",
+   "authors": [
+    "Gautami Sanjay Naik",
+    "Krishna Bhatia",
+    "Aswath Babu"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.30698",
+   "doi": "",
+   "arxiv_id": "2612.30698",
+   "pdf": "https://arxiv.org/pdf/2612.30698",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 33.0,
+   "matched": [
+    "evaluation",
+    "hindi"
+   ],
+   "summary": "Quantum natural language processing (QNLP) in the DisCoCat tradition uses grammatical reductions to compose word representations. In closed-vocabulary diagnostics, grammar-aware quantum models distinguish grammatical roles: for sentiment conditioned on whether a woman was harmed, accuracy reaches 99.1\\%, compared with 91.4\\% for sequential and 90.8\\% for bag-of-words quantum models.",
+   "why": "Touches on Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Trust in and willingness to use artificial intelligence tools among mental health professionals: a scoping review protocol",
+   "abstract": "Artificial intelligence (AI) tools, including chatbots, large language models, machine-learning decision support and voice-based systems, are increasingly proposed for use in mental health care. Whether they are used in practice depends on the professionals expected to work with them: on whether they trust these tools and whether they are willing to use them. A recent scoping review (Hudson et al., 2026; doi:10.2196/92370) synthesised mental health clinicians' attitudes, perceptions and beliefs about AI across nine descriptive domains. Trust and willingness or intention to use were not among that review's concepts of interest or its charted data items, and were addressed only incidentally, within a broader domain on implementation and adoption readiness. As a result, it remains unclear how these two constructs have been defined and measured among mental health professionals, which factors are associated with them, and how they relate to each other. The authors themselves note that the literature may give a stronger picture of general attitudes than of how specific AI technologies are experienced. This scoping review will map the literature in which trust in AI tools, or willingness, intention to use, adoption or actual use of AI tools, is a focal construct among mental health professionals (psychiatrists, psychologists, psychotherapists, counselors, therapists, mental health nurses, and trainees and students in these professions). Its objectives are to: (1) describe how trust and willingness, intention to use or use are defined and measured; (2) summarise the levels reported; (3) identify the factors reported as associated with each, including barriers and facilitators; (4) summarise what is reported about the relationship between them; and (5) describe which AI tools, clinical tasks and professional groups the evidence covers. The review follows JBI guidance for scoping reviews and will be reported according to PRISMA-ScR. PubMed, Scopus and Web of Science Core Collection were searched on 2 December 2026 for studies published from 2018 to 2026. Eligible sources are primary empirical studies (quantitative, qualitative or mixed methods) published as peer-reviewed journal articles or full conference papers, in English or Romanian. Unlike the earlier review, this one includes studies of trainees and students, full conference papers, and studies published in 2018 and 2019. Each record will be screened independently by at least two of three reviewers, by title and abstract and then by full text. Disagreements will be resolved by discussion and, where consensus is not reached, by the reviewer who did not screen that record. No critical appraisal of study quality is planned, as the aim is to map the evidence. Expected outcomes are a structured overview of how trust in, and willingness to use, AI tools are defined and measured among mental health professionals; a descriptive summary of the levels of trust and willingness reported across studies; a summary of the factors, including barriers and facilitators, reported as associated with trust and with willingness or use, and of the reported relationship between the two; and an account of gaps in the evidence, including the types of AI tools and clinical tasks that remain unstudied. Findings will be summarised descriptively and narratively; no pooled estimates will be calculated. The review forms part of a doctoral project on a voice-based AI tool for administering a depression rating scale, and its findings will inform the design and evaluation of that tool.",
+   "authors": [
+    "Miruna Radutoiu",
+    "Andreea Bantoiu",
+    "Elena Daciana Pintilie",
+    "Mihail Cristian P\u00eerlog"
+   ],
+   "date": "2026-12-18",
+   "venue": "Open Science Framework",
+   "url": "https://doi.org/10.17605/osf.io/hqb4s",
+   "doi": "10.17605/osf.io/hqb4s",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "mental health",
+    "voice"
+   ],
+   "summary": "Artificial intelligence (AI) tools, including chatbots, large language models, machine-learning decision support and voice-based systems, are increasingly proposed for use in mental health care.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training",
+   "abstract": "Clinical education must prepare medical students to conduct safe, coherent, and patient-centered interviews under conditions of uncertainty. Traditional standardized patient (SP) training is resource-intensive and difficult to scale, while case-based learning alone does not reproduce the real-time communicative demands of a consultation. We developed a scaffolding-oriented multi-agent Large Language Model (LLM) AI Standardized Patient (AI-SP) training platform ( https://github.com/skylynf/agent-medu ). The system includes a patient agent for simulated dialog, a tutor agent providing Socratic prompts for history taking, clinical reasoning, and empathic communication without disclosing diagnostic information, and a turn-level evaluator agent that monitors clinical progress without revealing summative scores. In a randomized controlled study ( N = 100 medical students), participants were assigned to either a multi-agent (MA) scaffolding condition or a structured non-LLM control (CT) condition based on progressive information disclosure. All students completed two learning sessions under their assigned condition followed by an examination conducted in a patient-only environment. Performance was assessed using a standardized Objective Structured Clinical Examination (OSCE)-aligned rubric. While no significant difference was observed in final diagnostic accuracy between groups, the multi-agent AI standardized patient system improved final examination scores compared with the structured control condition; the most substantial and consistent improvements were observed in communication, observable empathic expression, and specific history-taking behaviors. These findings suggest that specialized LLM agents can enhance the process quality of simulated clinical interviews without artificially inflating diagnostic endpoints. To support future research, we release a multi-expert annotated dataset comprising transcripts, checklist annotations, turn-level evaluations, and OSCE-aligned scoring outcomes. This resource aims to facilitate the development of pedagogically grounded AI-SP systems and advance research on AI-supported clinical interview training.",
+   "authors": [
+    "Luming Yang",
+    "Haoxian Liu",
+    "Siqing Li",
+    "Rong Jia",
+    "Yue Xiao",
+    "Guanhua Chen",
+    "Li Lu"
+   ],
+   "date": "2026-12-20",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03083-6",
+   "doi": "10.1038/s41746-026-03083-6",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "evaluator",
+    "patient",
+    "rubric"
+   ],
+   "summary": "Clinical education must prepare medical students to conduct safe, coherent, and patient-centered interviews under conditions of uncertainty. While no significant difference was observed in final diagnostic accuracy between groups, the multi-agent AI standardized patient system improved final examination scores compared with the structured control condition; the most substantial and consistent improvements were observed in communication, observable empathic expression, and specific history-taking behaviors. To support future research, we release a multi-expert annotated dataset comprising \u2026",
+   "why": "Touches on LLM-as-a-judge, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Ethical Considerations in AI",
+   "abstract": "Artificial intelligence (AI) has moved from a supplemental digital tool to an innovative catalyst in healthcare, education, business, public administration, and the arts. AI can bring major benefits in terms of efficiency, personalization and scalability, but its widespread deployment raises important ethical concerns related to privacy, bias, transparency, accountability, and human oversight. This research looks at the ethical consequences of using AI in mental health, a particularly sensitive area where algorithmic decisions can have a huge impact on people\u2019s health. This study adopted a mixed-methods approach, incorporating a bibliometric analysis based on Lotka\u2019s and Bradford\u2019s Laws alongside an in-depth analysis of ethical dilemmas in AI-enhanced mental healthcare. The bibliometric analysis shows an interdisciplinary, fast-moving research area with key authors, core journals, and emerging publication trends at the intersection of AI, healthcare, technology, and policy. This study discusses ethical dilemmas in psycho-diagnostic algorithms, digital phenotyping, conversational agents (CAs), and generative AI. It points out problems of algorithmic bias, the absence of regulatory mechanisms, insufficient informed consent, low transparency, and the growing risk of psychological dependence. To tackle these challenges, the chapter proposes an integrated lifecycle governance framework that combines principles of biomedical ethics, the ethics of care, and AI governance. The framework emphasizes clinical validation, participatory design, fairness auditing, ongoing evaluation, and accountability after deployment. These findings contribute to the responsible AI discourse by highlighting the role of ethical alignment in AI-driven mental healthcare for safety, equity, transparency, and public trust, thereby enabling a human-centered and reliable mental health ecosystem.",
+   "authors": [
+    "Ajay Verma",
+    "Rishita Pramanick",
+    "MOHAMMED ABDULLAH ABDULRAHMAN"
+   ],
+   "date": "2026-12-20",
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "url": "https://doi.org/10.1108/978-1-83742-630-020271013",
+   "doi": "10.1108/978-1-83742-630-020271013",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "bias",
+    "clinical",
+    "evaluation",
+    "fairness",
+    "healthcare",
+    "mental health",
+    "participatory",
+    "privacy",
+    "safety",
+    "sensitive"
+   ],
+   "summary": "Artificial intelligence (AI) has moved from a supplemental digital tool to an innovative catalyst in healthcare, education, business, public administration, and the arts.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Investigating the effectiveness of AI-mediated translation in multilingual information platforms",
+   "abstract": "Information systems that are built to function with many languages are becoming more and more important to run governments, manage schools, monitor health facilities, as well as international organisations whose aim is to get their products and services across populations with different languages at the same time. The present paper interrogates the effectiveness of the use of AI in translation in multiple language systems. An applied linguistics approach was used, with emphasis on the quality of the translated material, the ease of comprehension by users, and parity among languages. It specifically looks at the accuracy of the translation, the correctness of meaning, its usability, and the understanding users have when operating the four AI translation systems that are widely used. They are Google Translate, DeepL, Microsoft Translator, and Meta AI Translator. A mixed-methods design was used for this work. A combination of corpus-based comparative error analysis of 2,400 sentence pairs in six languages, namely English, French, Spanish, Mandarin Chinese, Vietnamese, and Hausa. Also, 120 users of these multiple language platforms were tested as participants. The performance of translation was checked through BLEU, METEOR, TER, and expert adequacy\u2013fluency ratings. Meanwhile, think-aloud protocols and semi-structured interviews gave useful insights into the comprehension derived by users and the trust they have in them. Results indicate that high-resource language achieved BLEU scores of 0.71-0.79 and adequacy ratings above 4.0/5, the mid-resource English-Vietnamese pair scored 0.49-0.53 with adequacy rating 3.4-3.5/5; meanwhile low-resource pairs scored 0.28-0.35 and adequacy below 2.8/5. For error analysis, lexical mistranslation, morphological mismatches, were dominant in Hausa, while frequent lexical and syntactic errors were observed in Vietnamese due to classifiers and aspect marking. Across languages, pragmatic inaccuracies emerged as the principal barrier to successful user comprehension, despite relatively high lexical accuracy. User testing indicates that 89% of participants understood the high-resource pairs, 68% for English-Vietnamese, and 52% for low-resource pairs. The analysis of statistics showed that there are major differences between language pairs (F(5, 234) = 48.32, p < 0.001, \u03b7\u00b2 = 0.51) and between translation systems (F(3, 236) = 12.47, p < 0.001, \u03b7\u00b2 = 0.14), with post-hoc tests affirming the high performance of DeepL regarding European language pairs. It was concluded that, translation done using AI greatly increases access to multiple languages. But its success is limited by the unequal power relations between languages, the variation some specific domains, and the lack of pragmatic competence, especially languages with limited linguistic resources. It is therefore hoped that to attain linguistic balance as far as communication is concerned, there must be a visible improvement in domain-adapted models, integrated post-editing workflows, and policy frameworks.",
+   "authors": [
+    "Nhat Nguyen",
+    "\u042e\u0434\u0456\u0442\u0430 \u041f\u0430\u0432\u043b\u0456\u0432\u043d\u0430 \u041f\u0430\u0432\u043b\u043e\u0432\u0438\u0447",
+    "Inna Yefanova",
+    "Nat\u00e1lka Lib\u00e1k",
+    "Svitlana Shestakova"
+   ],
+   "date": "2026-12-18",
+   "venue": "Periodicals of Engineering and Natural Sciences (International University of Sarajevo)",
+   "url": "https://doi.org/10.21533/pen.v14.i4.2172",
+   "doi": "10.21533/pen.v14.i4.2172",
+   "arxiv_id": "",
+   "pdf": "https://pen.ius.edu.ba/index.php/pen/article/download/2172/1402",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "low-resource",
+    "multilingual"
+   ],
+   "summary": "Information systems that are built to function with many languages are becoming more and more important to run governments, manage schools, monitor health facilities, as well as international organisations whose aim is to get their products and services across populations with different languages at the same time. It specifically looks at the accuracy of the translation, the correctness of meaning, its usability, and the understanding users have when operating the four AI translation systems that are widely used. Results indicate that high-resource language achieved BLEU scores of 0.71-0.79 \u2026",
+   "why": "Touches on multilingual, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "MoE Optimization for Cross-Dialect Speech Recognition",
+   "abstract": "Limited training data and pronunciation differences across dialects contribute to high word error rates (WERs) and performance disparities in English speech recognition. The proposed framework combines measurement of dialect interference, mixture-of-experts model adaptation, and empirical evaluation. A 120-hour deidentified corpus of dialect-accented English provided the basis for the foreign dialect interference index that quantifies the effects of pronunciation differences. The proposed adapter combines a shared wav2vec2 backbone with dialect-specific experts to balance accuracy and fairness. Using 30 hours of adaptation data, the MoE-DialectAdapter reduced the aggregated cross-dialect WER from 23.4% (frozen wav2vec2-Base baseline) to 12.1%, with equalized WER gaps across dialects below 1.9%. Ablation experiments indicated that foreign dialect interference predicted overfitting two epochs in advance and that expert routing improved low-resource dialect adaptation by 30%. Performance remained stable under noisy and fast-speech conditions. The framework offers a reproducible approach to managing pronunciation knowledge and supporting equitable speech recognition in educational information services.",
+   "authors": [
+    "Jing Fu"
+   ],
+   "date": "2026-12-18",
+   "venue": "International Journal of Knowledge Management",
+   "url": "https://doi.org/10.4018/ijkm.431202",
+   "doi": "10.4018/ijkm.431202",
+   "arxiv_id": "",
+   "pdf": "https://www.igi-global.com/ViewTitle.aspx?TitleId=431202&isxn=9798260059906",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "ablation",
+    "evaluation",
+    "fairness",
+    "low-resource",
+    "speech"
+   ],
+   "summary": "Limited training data and pronunciation differences across dialects contribute to high word error rates (WERs) and performance disparities in English speech recognition. The proposed adapter combines a shared wav2vec2 backbone with dialect-specific experts to balance accuracy and fairness.",
+   "why": "Touches on voice/speech, multilingual, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Hierarchical graph attention networks with BERT embeddings for aspect-based sentiment analysis in a resource-constrained language",
+   "abstract": "Language complexity and a lack of annotated data make aspect-based sentiment analysis (ABSA) in low-resource languages like Bengali extremely difficult. Our paper presents MultiTaskGATModel , a blended architecture that combines Graph Attention Networks (GATs) with multilingual BERT embeddings in a multi-task learning framework for ABSA. The proposed model captures the complex interactions between sentiment polarity and aspect categories using shared and task-specific GAT layers augmented with residual connections. We used a multi-head GRU-based fusion layer and a bespoke Transformer block to contextualize embeddings and retain vital information to improve the model\u2019s resilience to sparse or noisy inputs. We also incorporated a multi-head attention technique to dynamically build adjacency matrices, which enables contextual information to be seamlessly integrated into the network structure. Our proposed framework outperforms baseline approaches in both aspect category and sentiment polarity classification tasks, achieving an impressive +4.81% to +6.11% improvement on Cricket and +2.37% to +5.37% improvement on Restaurant datasets. Finally, our result analysis part underscores how well transformer embeddings work with graph-based learning and sophisticated fusion approaches, providing a scalable and potent solution for multi-task sentiment analysis in various aspects.",
+   "authors": [
+    "Md. Mithun Hossain",
+    "Mohammed Jahangir Hossain",
+    "Sudipto Chaki",
+    "A.B.M. Shawkat Ali"
+   ],
+   "date": "2026-12-19",
+   "venue": "Egyptian Informatics Journal",
+   "url": "https://doi.org/10.1016/j.eij.2026.101093",
+   "doi": "10.1016/j.eij.2026.101093",
+   "arxiv_id": "",
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S1110866526002100/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "bengali",
+    "low-resource",
+    "low-resource languages",
+    "multilingual"
+   ],
+   "summary": "Language complexity and a lack of annotated data make aspect-based sentiment analysis (ABSA) in low-resource languages like Bengali extremely difficult.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Performance of open-source LLMs as automated awareness tools for interventional radiology triage",
+   "abstract": "Purpose: To develop a publicly available benchmark dataset for interventional radiology (IR) triage and evaluate the performance of locally deployable open-source large language models (LLMs) for automated detection of IR referral indications and urgent cases from radiology reports. Materials and Methods: SynRad-IR-200, an open dataset of 200 expert-designed synthetic radiology reports (100 IR-positive, 100 IR-negative) spanning five clinical domains, was created and publicly released. Reports were generated using Gemma-4-31B-Instruct from structured clinical scenarios and evaluated by six open-source LLMs using a standardized prompting strategy. Performance was assessed for IR referral detection, urgency classification, and procedure categorization using accuracy, sensitivity, specificity, predictive values, and F1-score. Results: A total of 1188 of 1200 planned inferences (99.0%) were successfully completed, with five models achieving 100% output compliance. Gemma-4-31B demonstrated the best overall performance for IR referral detection, achieving 92.5% accuracy, 96.0% sensitivity, and 89.0% specificity. Qwen3.6-27B ranked second (89.5% accuracy) and achieved the highest specificity (94.0%) while maintaining strong urgency detection performance. Vascular and infectious cases were identified most reliably across models, whereas tumoral and osteoarticular cases remained more challenging. Contrary to expectations, the domain-specific MedGemma-4B underperformed compared with larger general-purpose models. Inference times ranged from 1.6 s (Mistral-24B) to 48.3 s (Qwen3.6-27B) per report. Conclusion: SynRad-IR-200 provides a reproducible benchmark for evaluating LLM-based IR triage. Current open-source LLMs, particularly Gemma-4-31B and Qwen3.6-27B, demonstrated promising performance as locally deployable IR awareness tools and provide a strong foundation for the future development and clinical evaluation of artificial intelligence (AI)-assisted IR triage systems.",
+   "authors": [
+    "Th\u00e9o Sartoretti",
+    "Fr\u00e9d\u00e9rique Gay",
+    "Adrien Jayet",
+    "Guillaume Fahrni"
+   ],
+   "date": "2026-12-18",
+   "venue": "Open Research Europe",
+   "url": "https://doi.org/10.68336/f2z1dj71",
+   "doi": "10.68336/f2z1dj71",
+   "arxiv_id": "",
+   "pdf": "https://ore.eu/article/download/1790/version/2765/5328",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluating",
+    "evaluation"
+   ],
+   "summary": "To develop a publicly available benchmark dataset for interventional radiology (IR) triage and evaluate the performance of locally deployable open-source large language models (LLMs) for automated detection of IR referral indications and urgent cases from radiology reports. Materials and Methods: SynRad-IR-200, an open dataset of 200 expert-designed synthetic radiology reports (100 IR-positive, 100 IR-negative) spanning five clinical domains, was created and publicly released. Performance was assessed for IR referral detection, urgency classification, and procedure categorization using \u2026",
+   "why": "Touches on benchmark/dataset, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Integrating Social\u2010environmental Determinants into Machine Learning Algorithms in Dementia Care.",
+   "abstract": "Dementia arises from complex biological, social, and environmental interactions. Current AI predictive models often overlook critical social\u2010environmental determinants of health (SEDH), limiting their real\u2010world equity and applicability. This review synthesizes how bioinformatics and AI integrate SEDH to improve prediction, address disparities, and identify translational pathways to both clinical and community practice. A systematic search was conducted in PubMed, ProQuest, and Google Scholar (up to Dec 2025). We screened studies applying AI/bioinformatics to dementia that explicitly incorporated SEDH variables. Data on computational methods, SEDH sources, and implementation findings were extracted and thematically analyzed. Key themes emerged: 1) Multi\u2010modal Data Fusion: Bioinformatics pipelines (e.g., GIS, digital phenotyping) merge geospatial, behavioral, and clinical data. Explainable AI (XAI) tools like SHAP (SHapley Additive exPlanations) quantify the specific impact of SEDH (e.g., pollution, social isolation) on risk. 2) Equity\u2010Driven Modeling: AI reveals how SEDH differentially influence cognitive decline across populations, guiding the development of fairness\u2010aware algorithms and culturally tailored tools via NLP. 3) The Translational Gap: Despite high accuracy, adoption is hindered by poor clinical workflow integration, model interpretability issues, and insufficient co\u2010design with end\u2010users. The integration of SEDH via bioinformatics is advancing a more holistic AI paradigm for dementia. To bridge the gap to practice, future work must prioritize standardizing SEDH data in health records, enforcing algorithmic fairness, and conducting implementation science through participatory design with patients and clinicians in population studies.",
+   "authors": [
+    "Basma M. Saleh Ashmawy",
+    "Mohamed Salama"
+   ],
+   "date": "2026",
+   "venue": "Alzheimer's & Dementia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43215352/",
+   "doi": "10.1002/alz71970_001009",
+   "arxiv_id": "",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887316/pdf/",
+   "source": "PubMed",
+   "sources": [
+    "PubMed"
+   ],
+   "score": 32.0,
+   "matched": [
+    "clinical",
+    "culturally",
+    "fairness",
+    "interpretability",
+    "participatory"
+   ],
+   "summary": "Dementia arises from complex biological, social, and environmental interactions. Explainable AI (XAI) tools like SHAP (SHapley Additive exPlanations) quantify the specific impact of SEDH (e.g., pollution, social isolation) on risk. 2) Equity\u2010Driven Modeling: AI reveals how SEDH differentially influence cognitive decline across populations, guiding the development of fairness\u2010aware algorithms and culturally tailored tools via NLP. 3) The Translational Gap: Despite high accuracy, adoption is hindered by poor clinical workflow integration, model interpretability issues, and insufficient \u2026",
+   "why": "Touches on human/stakeholder eval, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When translation helps Bangla image retrieval with frozen encoders",
+   "abstract": "A small object can distinguish one crowded photograph from thousands of alternatives. Retrieval can fail because a global image representation overlooks the object or because the text encoder poorly represents its description. We ask whether the benefit of translating a Bangla query persists after improving visual coverage and correcting for images that attract many queries. We compare direct Bangla, English translation and their embedding average on 10,908 parallel test queries from two rare-object galleries. We resample target images jointly across methods. With fixed crops and local scaling, back-translation changed SigLIP 2 recall at one by +28.42 [27.01, 29.90] percentage points on COCO and +33.08 [31.27, 34.91] on Flickr30K (95% intervals). NLLB-CLIP instead changed by \u22120.33 and \u22120.78 points. The combined visual and scoring changes improved direct Bangla recall by 3.12 to 6.73 points across encoders and galleries. No language difference in the correction gain survived the implemented multiplicity adjustment on these parallel queries. On XM3600, larger Bangla gains persisted for several encoders even with translated descriptions. In an exploratory Dhaka comparison, revising the descriptions after inspecting results changed English SigLIP 2 recall by +15.06 [11.89, 18.10] points on 757 shared targets while direct Bangla barely changed. Both independent reader assessments remain missing. Translation effects depend strongly on the encoder and query construction. First place measures recovery of a designated image and cannot establish recognition of the named object. This preprint compares retrieval rankings. First place does not establish object recognition. GPT-6.3 Astra assisted with manuscript writing, analysis code for aggregate results, figure preparation and typesetting.",
+   "authors": [
+    "S. M. Abdulla Al Mamun"
+   ],
+   "date": "2026-12-19",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25421880",
+   "doi": "10.5281/zenodo.25421880",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25421881/files/translation-bangla-image-retrieval.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "bangla",
+    "correction"
+   ],
+   "summary": "A small object can distinguish one crowded photograph from thousands of alternatives.",
+   "why": "",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "The overlooked parent: a qualitative exploration on non-birthing parents\u2019 views of perinatal depression and anxiety screening in community pharmacy",
+   "abstract": "INTRODUCTION: Cultural shifts have seen parents who are not biologically female and birthing mothers, also known as non-birthing parents, increasingly assuming a role in childcare and development. As such, there is growing recognition that perinatal depression and anxiety (PNDA) affects both birthing and non-birthing parents. In Australia, this includes the recommendation for non-birthing parents to be offered mental health screening as well as for health professionals to be trained in parent-centered communication skills, psychosocial assessment and culturally safe care. Since pharmacies are accessible healthcare destinations for parents during the perinatal period, emerging evidence has explored the perspectives of pharmacists and perinatal women about potential roles in this area. AIM: This study explored non-birthing parents' views of community pharmacist-delivered PNDA screening and referral. METHOD: Non-birthing parents residing in Australia, who were expecting a child or had a child 5 years old or younger were eligible to participate. Study recruitment occurred between September 2024 and May 2025 through social media, community pharmacies, medical clinics, childcare centers, primary schools, as well as child, family and health organizations in Australia. A semi-structured interview guide was developed based on previous literature on stakeholder acceptability of pharmacist-delivered PNDA screening and referral. Interview data were transcribed verbatim and underwent inductive thematic analysis. RESULTS: Interviews with non-birthing parents (n = 10) generated three overarching themes, 'Navigating pharmacists' credibility in PNDA screening', 'To screen or not to screen' and 'The future of healthcare is self-directed'. Despite non-birthing parents reporting not being screened for PNDA, there was an appreciation for the potential benefit of pharmacist-delivered PNDA screening in facilitating avenues for further support. However, to instill confidence in pharmacist-delivered PNDA screening and referral, pharmacies must have safe and confidential spaces for mental health conversations, leverage pharmacist rapport-building and minimize screening duplication with other perinatal services. CONCLUSION: Non-birthing parents reported not being screened for PNDA. Despite recognizing the potential accessibility of PNDA care with pharmacist-delivered screening, there was hesitancy in endorsing an unfamiliar model of care. The involvement of populations who are underrepresented in research is necessary for ensuring inclusivity when developing and evaluating PNDA services.",
+   "authors": [
+    "Lily Pham",
+    "Jack Charles Collins",
+    "Rebekah Jane Moles",
+    "Claire Louise O\u2019Reilly",
+    "Sarira El\u2010Den"
+   ],
+   "date": "2026-12-19",
+   "venue": "International Journal of Clinical Pharmacy",
+   "url": "https://doi.org/10.1007/s11096-026-02247-4",
+   "doi": "10.1007/s11096-026-02247-4",
+   "arxiv_id": "",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s11096-026-02247-4.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "evaluating",
+    "healthcare",
+    "mental health",
+    "stakeholder"
+   ],
+   "summary": "Cultural shifts have seen parents who are not biologically female and birthing mothers, also known as non-birthing parents, increasingly assuming a role in childcare and development.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Bilge on a Budget: Independent Evaluation and Mixed-Precision Quantization Analysis of Open Turkish Language Models on Consumer-Grade Hardware",
+   "abstract": "In December 2026 the Scientific and Technological Research Council of T\u00fcrkiye released Bilge, a family of open-weight Turkish language models. We present an independent, reproducible evaluation of the released models on hardware within reach of many Turkish researchers and small companies: all quantized and mixed-precision experiments on 8-9B models are designed for a single 16 GB T4 GPU, with paired bootstrap confidence intervals and Holm correction within specified comparison families, with exploratory analyses identified separately. The Bilge-9B tokenizer is the most efficient of 18 tokenizers on Turkish (1.50 tokens per word, against 3.02 for cl100k_base), which confirms the approximate published ratio, and needs 33.6% fewer tokens than Llama 3, with no English penalty. Bilge-9B matches gemma-2-9b and Qwen3-8B on average over 13 Turkish tasks; it is significantly stronger on Turkish grammar (under total-probability scoring of minimal pairs) and weaker on knowledge-intensive tasks, and without the grammar task Qwen3-8B leads Bilge-9B by a non-significant 1.6 points. Under 4-bit NF4 quantization the three models lose 0.5-1.4 points on the 13-task average (significant in a six-test family defined during revision for Bilge-9B, and for gemma-2-9b only without the duplicated INCLUDE-TR items), and INT8 costs at most 0.5 points. A layer-wise analysis finds quantization sensitivity concentrated in the early blocks of all three model families, and stable across calibration sets. Yet with random and positional controls of equal 8-bit budget, sensitivity-guided mixed precision shows no consistent gain: with the three model families weighted equally, its advantage over random selection is -0.18 points (95% CI -0.76 to +0.40), equivalent within a \u00b11-point margin chosen after the results were seen but not within \u00b10.5, with single-setting differences between -0.9 and +0.9. On INCLUDE-TR, where gemma-2-9b loses 5 points in NF4, none of the four-block 8-bit selections we tried recovers the loss, although a model-specific advantage of a point or more cannot be excluded. In an exploratory analysis, single-block sensitivities did not predict what multi-block mixtures recovered. On three multiple-choice tasks, uniform NF4 is equivalent to 8-bit within \u00b11 point pooled over five models from 8B to 27B (+0.18, 95% CI -0.52 to +0.86), so the two 27B models we tested run in NF4 on one 24 GB GPU. The Bilge embedding model has the highest mean score on our 14 Turkish tasks but is not significantly better than the two strongest multilingual models; in an attention-mask ablation that mimics a serving engine ignoring its custom code, the same weights with a causal mask lose 24 points and rank last. On the developers' own Turkish test sets, our PIQA and ARC scores agree with the published ones and all published per-task model rankings hold; GSM8K scores are higher on our side, and HellaSwag agrees only on a community translation. Code and per-item outputs are openly available. This is a preprint and has not been peer reviewed.",
+   "authors": [
+    "\u00dcmit Albayrak"
+   ],
+   "date": "2026-12-20",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25427635",
+   "doi": "10.5281/zenodo.25427635",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "ablation",
+    "correction",
+    "evaluation",
+    "layer-wise",
+    "multilingual"
+   ],
+   "summary": "In December 2026 the Scientific and Technological Research Council of T\u00fcrkiye released Bilge, a family of open-weight Turkish language models. We present an independent, reproducible evaluation of the released models on hardware within reach of many Turkish researchers and small companies: all quantized and mixed-precision experiments on 8-9B models are designed for a single 16 GB T4 GPU, with paired bootstrap confidence intervals and Holm correction within specified comparison families, with exploratory analyses identified separately.",
+   "why": "Touches on multilingual, benchmark/dataset, human/stakeholder eval.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading",
+   "abstract": "Rich motion representations have expanded the possibilities of automated clinical gait assessment, yet their value for generalization across heterogeneous clinical cohorts remains unclear. We investigate the relationship between representation complexity, cross-cohort predictive performance and clinical measurement using four CARE-PD cohorts comprising 2,953 walks from 110 participants. A four-grade predictor based solely on walking speed achieved an official CARE-PD macro-F1 of 0.544, exceeding reported scores for several advanced approaches, including STRIDE (0.4425) and the concept-only BioGait classifier (0.502), in descriptive benchmark comparisons. In the primary three-grade analysis of 2,908 walks from 107 participants, matched leave-one-cohort-out evaluation with source-only model selection yielded a macro-F1 of 0.596 for walking speed alone and 0.412 when combined with pose summaries (paired difference -0.183, 95% CI [-0.240, -0.127]). This pattern persisted across established motion architectures, advanced biomechanical descriptors, hyperparameter searches and complementary performance metrics. Our movement-product analysis established the robustness of the primary finding to speed-source substitution while revealing the influence of upstream motion processing on cross-cohort performance. Clinical-label provenance further revealed that 781 walks in BMCLab corresponded to 42 clinical rating cells, demonstrating the importance of aligning predictive evaluation with the underlying clinical measurement unit. Together, these findings establish walking speed as a strong empirical reference for clinical gait grading and highlight the importance of transferable predictive information, movement-data provenance and the clinical meaning of prediction targets for cross-cohort generalization.",
+   "authors": [
+    "Ali Amini",
+    "Irfan Abbas",
+    "Ameer Hamza",
+    "Ali Beikmohammadi",
+    "Rytis Maskeli\u016bnas",
+    "Robertas Dama\u0161evi\u010dius"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.30831",
+   "doi": "",
+   "arxiv_id": "2612.30831",
+   "pdf": "https://arxiv.org/pdf/2612.30831",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation"
+   ],
+   "summary": "Rich motion representations have expanded the possibilities of automated clinical gait assessment, yet their value for generalization across heterogeneous clinical cohorts remains unclear. A four-grade predictor based solely on walking speed achieved an official CARE-PD macro-F1 of 0.544, exceeding reported scores for several advanced approaches, including STRIDE (0.4425) and the concept-only BioGait classifier (0.502), in descriptive benchmark comparisons.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Ultrasound Benchmark Dataset for Automatic Segmentation of Endometriotic Lesions",
+   "abstract": "Automated segmentation of endometriotic lesions from ultrasound images is valuable for clinical diagnosis and treatment decision-making. However, existing publicly available datasets are predominantly derived from single devices or single-center acquisitions, making it difficult to reflect the challenges posed by imaging variations across different devices in real-world clinical settings. This research constructs a benchmark dataset for automated ultrasound segmentation of endometriosis, comprising data acquired across multiple devices. Collected between 2013 and 2018, this dataset originates from four branches of the Guangdong Provincial Hospital of Chinese Medicine and comprises 781 high-quality ultrasound images corresponding to 218 patients with histologically confirmed endometriosis. The dataset covers lesions from various anatomical locations, including the left and right ovaries, bilateral ovaries, and other pelvic regions. The images were initially annotated by three residents, with subsequent review by senior physicians to ensure consistency. Benchmarking six deep learning segmentation models, the Dice coefficients ranged from 0.86 to 0.92. This dataset provides a stable foundation for algorithm development, testing, and standardization, supporting future research on automatic endometriosis segmentation.",
+   "authors": [
+    "Jingying Liu",
+    "Cheng Zhao",
+    "\u90ed\u9f99\u603f",
+    "Zhiqi Wang",
+    "Lixing Cao",
+    "Yanhong Yan",
+    "Hao Chen",
+    "Xuefang Liang"
+   ],
+   "date": "2026-12-18",
+   "venue": "Scientific Data",
+   "url": "https://doi.org/10.1038/s41597-026-08209-9",
+   "doi": "10.1038/s41597-026-08209-9",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41597-026-08209-9_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "benchmarking",
+    "clinical"
+   ],
+   "summary": "Automated segmentation of endometriotic lesions from ultrasound images is valuable for clinical diagnosis and treatment decision-making. This research constructs a benchmark dataset for automated ultrasound segmentation of endometriosis, comprising data acquired across multiple devices. Collected between 2013 and 2018, this dataset originates from four branches of the Guangdong Provincial Hospital of Chinese Medicine and comprises 781 high-quality ultrasound images corresponding to 218 patients with histologically confirmed endometriosis.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "An interpretable machine learning-based decision support model for identifying low muscle mass in patients with rheumatoid arthritis",
+   "abstract": "Early screening for low muscle mass (LMM) in patients with rheumatoid arthritis (RA) is limited by the cost of dual-energy X-ray absorptiometry (DXA). This study aimed to develop a low-cost, AI-driven exploratory research prototype based on routine blood and clinical parameters and to explore serum proteins associated with RA-related LMM. Models were developed in a hospital cohort and externally evaluated using NHANES data. The selected logistic regression model, incorporating six parameters (age, sex, body mass index [BMI], absolute neutrophil count [ANC], alanine aminotransferase [ALT], and creatinine [Cr]), showed favorable discriminative performance, with AUCs of 0.9077 in the internal test set and 0.9316 in the external cohort; however, because the final algorithm was selected after comparing candidate models in both datasets, these estimates do not represent fully independent validation. It was incorporated into the large language model (LLM)-powered \"RA-LMM Risk Advisor\", an exploratory research prototype designed to provide risk stratification and SHAP-based explanations. Separately, exploratory data-independent acquisition mass spectrometry (DIA-MS) and ELISA analyses in small, partially overlapping cohorts of healthy controls, patients with RA without LMM, and patients with RA-LMM identified ARF6 and FERMT3 as candidate proteins, although no discovery-phase differences remained significant after multiple-testing correction and evidence supporting ARF6 as an LMM-specific marker was limited. Exploratory analyses also examined their associations with modelpredicted risk. The LLM-powered RA-LMM Risk Advisor represents an exploratory Downloaded from https://spj.science.org on December 19, 2026 healthcare providers. In addition, as an exploratory analysis, DIA serum proteomics and ELISA evaluation identified ARF6 and FERMT3 as candidate proteins for RA-associated LMM. Overall, this study presents a machine learning-based exploratory approach for LMM risk assessment in patients with RA and provides preliminary, hypothesis-generating evidence supporting ARF6 and FERMT3 as candidate proteins warranting further investigation. Materials and Methods Study design and integrated workflow This retrospective study used data from a hospital-based cohort of patients with RA recruited at the Sixth Affiliated Hospital of Sun Yat-sen University and an external cohort drawn from NHANES 2011-2018. The participant selection process for the external validation cohort is illustrated in Supplementary Fig. S1. The RA-LMM Risk Advisor was developed as a research prototype integrating a logistic regression model incorporating both clinical variables and blood parameters for LMM risk estimation, together with a DeepSeekbased component for summarizing and explaining the model outputs. Finally, mechanistic exploration was performed using DIA serum proteomics and ELISA validation. A schematic overview of the study pipeline is shown in Graphical Abstract, which was created with BioGDP.com [13]. The hospital cohort initially comprised 301 patients with RA. After one participant with missing predictor data was excluded from the test set, 300 participants were included in model development and internal testing (209 in the training set and 91 in the internal test set). Of the 313 eligible NHANES participants with RA, 297 had complete data for all six selected predictors and were therefore included in the external model evaluation. Participant eligibility and data acquisition The hospital-based derivation cohort included patients diagnosed with RA at the Department of Rheumatology and Immunology, the Sixth Affiliated Hospital of Sun Yatsen University, between July 2024 and February 2025. All participants met the 2010 ACR/EULAR classification criteria [14]. To ensure a robust study population, predefined exclusion criteria were used to minimize potential confounding factors, including coexisting systemic autoimmune diseases, active malignancy, end-stage hepatic or renal failure, primary malabsorption syndromes, and neurological deficits that substantially affected physical mobility, such as sequelae of cerebrovascular accidents. Patients with incomplete records for primary endpoints were also excluded. The study protocol was approved by the Institutional Review Board, and written informed consent was obtained from all participants. Comprehensive clinical phenotyping included demographic characteristics and biochemical parameters, including complete blood count, liver and kidney function, lipid profiles, and inflammatory markers, including ESR, CRP, RF, and anti-CCP. Disease activity was assessed using the DAS28-CRP score. Medication history included the use of conventional synthetic disease-modifying antirheumatic drugs (csDMARDs), such as methotrexate, leflunomide, sulfasalazine, and hydroxychloroquine, and the use of biologic DMARDs (bDMARDs), such as adalimumab and tocilizumab. Targeted synthetic DMARDs (tsDMARDs) included tofacitinib. Glucocorticoid (GC) exposure was defined as documented oral prednisone use within 3 months before the body composition assessment. Consistent with the EULAR definition of low-dose glucocorticoids (\u2264 7.5 mg/day prednisone equivalent), the typical regimen in exposed patients was prednisone 5 mg/day for less than one week. Appendicular skeletal muscle mass (ASM) was measured using Downloaded from https://spj.science.org",
+   "authors": [
+    "Fangfang Wei",
+    "Maoyin Li",
+    "Lihui Liu",
+    "Shangling Zhu",
+    "Shengming Lai",
+    "Xiaotong Luo",
+    "Jianlin Huang"
+   ],
+   "date": "2026-12-18",
+   "venue": "Computational and Structural Biotechnology Journal",
+   "url": "https://doi.org/10.34133/csbj.0341",
+   "doi": "10.34133/csbj.0341",
+   "arxiv_id": "",
+   "pdf": "https://spj.science.org/doi/pdf/10.34133/csbj.0341",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "correction",
+    "evaluation",
+    "healthcare",
+    "mechanistic",
+    "test set"
+   ],
+   "summary": "Early screening for low muscle mass (LMM) in patients with rheumatoid arthritis (RA) is limited by the cost of dual-energy X-ray absorptiometry (DXA).",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  }
+ ]
+}
