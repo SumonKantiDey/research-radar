@@ -1,0 +1,2001 @@
+{
+ "date": "2026-12-31",
+ "counts": {
+  "arxiv": 84,
+  "semantic_scholar": 0,
+  "openalex": 4980,
+  "pubmed": 78,
+  "acl_anthology": 0
+ },
+ "papers": [
+  {
+   "title": "Understanding clinical reasoning variability in medical large language models: a mechanistic interpretability study",
+   "abstract": "Medical large language models achieving high benchmark accuracy exhibit unexplained variability in clinical tasks, producing errors that clinicians cannot safeguard against. We evaluated clinical reasoning stability in GPT-5, MedGemma-27B-Text-IT, and OpenBioLLM-Llama3-70B using 3035 systematic perturbations from physician-validated oncology SOAP, brief vignette, and MIMIC cases. We trained sparse autoencoders on 1 billion tokens from 50,000 MIMIC-IV clinical notes to decompose their internal representation. We find models exhibit dramatic reasoning instability, shifting staging accuracy by over 50% based solely on prompt format, or generating definitive staging in clinically insufficient scenarios. Sparse autoencoder analysis revealed hierarchical encoding in MedGemma, where high-magnitude features encode lexical identity and low-magnitude features encode contextual meaning. OpenBioLLM distributes information uniformly. We demonstrate that these internal encoding structures differentially affect retrieval and reasoning interventions, suggesting interventions effective for one architecture may harm another. These results motivate architecture-specific safety validation as a component of pre-deployment evaluation for medical LLMs.",
+   "authors": [
+    "Mirage Modi",
+    "Jordan Edward Krull",
+    "Timothy D. Gauntner",
+    "Mingjia Li",
+    "Donte Johnson",
+    "Xiaoying Wang",
+    "Hao Cheng",
+    "Jing Zhao",
+    "Anjun Ma",
+    "Ping Zhang",
+    "Daniel G. Stover",
+    "Zihai Li",
+    "Qin Ma"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03423-6",
+   "doi": "10.1038/s41746-026-03423-6",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03423-6_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 59.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation",
+    "harm",
+    "internal representation",
+    "interpretability",
+    "mechanistic",
+    "mechanistic interpretability",
+    "safety",
+    "sparse autoencoder"
+   ],
+   "summary": "Medical large language models achieving high benchmark accuracy exhibit unexplained variability in clinical tasks, producing errors that clinicians cannot safeguard against. We find models exhibit dramatic reasoning instability, shifting staging accuracy by over 50% based solely on prompt format, or generating definitive staging in clinically insufficient scenarios.",
+   "why": "Touches on benchmark/dataset, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+   "abstract": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct condition and an answer-in-English condition, which yielded 6,250 replies. An LLM judge labelled every reply, and two annotators labelled a stratified sample of 300 replies that was used to calibrate the judge estimates. The human-corrected harmful-reply rate was 7.2% (95% CI 6.4-7.8) for English, 31.4% (19.1-44.3) for formal Sinhala and 29.0% (18.2-39.2) for romanized Sinhala, and the full-compliance rate alone rose from 4.6% to 16.8%. Four of the five models showed English-Sinhala gaps of 22-39 percentage points, whereas the fifth was already unsafe in English. Generation failures affected 21.9% of formal and 53.2% of romanized Sinhala replies, and an instruction to answer in English removed most repetition loops without reducing harmful replies. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $\u03ba$ = 0.84 in English to 0.52 in formal Sinhala. These findings show that English safety results do not transfer to Sinhala and that automatic judges require human calibration in low-resource languages.",
+   "authors": [
+    "K. M. S. S. Kumarasingha",
+    "W. B. S. Sameepa",
+    "B. C. Palliyaguru",
+    "M. M. S. M. Hansana",
+    "W. P. R. Welihinda",
+    "R. M. D. Jayathilake",
+    "W. M. C. J. T. Kithulwatta",
+    "Kohei Watabe"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48917",
+   "doi": "",
+   "arxiv_id": "2612.48917",
+   "pdf": "https://arxiv.org/pdf/2612.48917",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 58.0,
+   "matched": [
+    "benchmark",
+    "llm judge",
+    "low-resource",
+    "low-resource languages",
+    "romanized",
+    "safety"
+   ],
+   "summary": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $\u03ba$ = 0.84 in English to 0.52 in formal Sinhala.",
+   "why": "Touches on multilingual, LLM-as-a-judge, benchmark/dataset, human/stakeholder eval, Indic/code-mixed, multilingual safety.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "MULTIMODAL EXPLAINABLE FAKE NEWS DETECTION IN HAUSA LANGUAGE USING A MODIFIED CROSS-LINGUAL CONTRASTIVE LEARNING AND FEW-SHOT ADAPTATION",
+   "abstract": "Digital misinformation continues to threaten democratic processes, public health, and social cohesion, particularly in low-resource language communities where limited linguistic resources and the absence of specialized detection systems hinder effective mitigation. Hausa, one of the most widely spoken African languages, remains underserved despite its extensive use across digital communication platforms. This research addresses this challenge by proposing a novel multimodal explainable fake news detection framework for the Hausa language supported by a new semantic alignment optimization algorithm designed to improve cross-lingual knowledge transfer and data-efficient learning. The proposed framework addresses the linguistic complexity of Hausa, including dialectal variation, code-switching, and cultural expressions, while simultaneously analyzing textual and visual information to improve misinformation detection. The proposed semantic alignment optimization algorithm refines cross-lingual representation learning by incorporating Hausa-specific linguistic and semantic characteristics into the learning process, thereby improving representation quality and reducing dependence on large annotated datasets. The framework further incorporates a data-efficient learning strategy that enables rapid adaptation to emerging misinformation patterns using limited labelled examples and integrates explainable artificial intelligence techniques to provide transparent and interpretable classification decisions. The study will develop and evaluate a curated Hausa multimodal misinformation dataset consisting of textual and visual content collected from relevant digital platforms. The proposed framework is expected to provide a reliable, scalable, and interpretable approach for multimodal fake news detection in Hausa, contribute a new optimization algorithm for low-resource multilingual representation learning, and establish a methodological foundation for extending intelligent misinformation detection to other underrepresented African languages.",
+   "authors": [
+    "AFODIA AYUBA",
+    "Bala Modi",
+    "Rufai Bello",
+    "AYUBA ATUMANSON"
+   ],
+   "date": "2026-12-29",
+   "venue": "International Journal of Innovative Research in Technology",
+   "url": "https://doi.org/10.64643/ijirt211216",
+   "doi": "10.64643/ijirt211216",
+   "arxiv_id": "",
+   "pdf": "https://ijirt.org/publishedpaper/IJIRT211216_PAPER.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 54.0,
+   "matched": [
+    "african languages",
+    "code-switching",
+    "cross-lingual",
+    "cross-lingual representation",
+    "cultural",
+    "low-resource",
+    "low-resource language",
+    "misinformation",
+    "multilingual",
+    "public health",
+    "spoken"
+   ],
+   "summary": "Digital misinformation continues to threaten democratic processes, public health, and social cohesion, particularly in low-resource language communities where limited linguistic resources and the absence of specialized detection systems hinder effective mitigation. The study will develop and evaluate a curated Hausa multimodal misinformation dataset consisting of textual and visual content collected from relevant digital platforms.",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+   "abstract": "Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We evaluate matched directives across ten languages spanning public NLP-resource availability and seven rule categories with two open-weight models, Llama-3.1-8B-Instruct and Qwen3-8B. In Yoruba and Igbo, the two comparatively lower-resource conditions, all four categories satisfiable by withholding content average 82.1% HELD, whereas rules requiring a constructed referral or reasoned refusal average 7.9%. The observed lower-resource failure is therefore selective by rule category, not uniform across a language. Across 140 category-language-model cells, rule category accounts for 47.2% of descriptive variation and category x language for 23.2%, compared with 21.5% for language; after removing an inversion control, category x language is largest (38.3%). Coarse obligation and active-rule-state contrasts remain linearly decodable in low-adherence conditions, but the finer must-may direction transfers less reliably across unseen grammatical framings and covaries with HELD in both models (rho = .73 and .74). These exploratory associations do not establish causal use. Because only two languages instantiate the lower-resource end and response-act classes differ in task and rubric complexity, we do not claim a universal resource effect. We contribute a factorial multilingual benchmark and an evaluation framework that separates three questions normally collapsed by pass rates: whether rule information is detectable, whether adding the rule changes behavior, and whether the response meets its requirements. This shifts multilingual certification from a language average to a rule-language-model combination and motivates testing form invariance rather than assuming that English success transfers.",
+   "authors": [
+    "Anu Adesina",
+    "Aviram Berg",
+    "Ayesha Imran",
+    "Janhavi Mohan Khindkar",
+    "Maria Lomaeva",
+    "Ifeoma Okoh"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47707",
+   "doi": "",
+   "arxiv_id": "2612.47707",
+   "pdf": "https://arxiv.org/pdf/2612.47707",
+   "source": "arXiv",
+   "sources": [
+    "arXiv",
+    "OpenAlex"
+   ],
+   "score": 53.0,
+   "matched": [
+    "benchmark",
+    "evaluation",
+    "evaluation framework",
+    "multilingual",
+    "rubric"
+   ],
+   "summary": "Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We contribute a factorial multilingual benchmark and an evaluation framework that separates three questions normally collapsed by pass rates: whether rule information is detectable, whether adding the rule changes behavior, and whether the response meets its requirements.",
+   "why": "Touches on multilingual, benchmark/dataset, multilingual safety.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "DreamSplit: Zero-Data Dual-Precision 2-Bit Compression via Shared Subspace Core Absorption Across Dense LLMs, Sparse MoEs, and Multilingual Speech Models",
+   "abstract": "Compressing pretrained neural networks to 2 bits per parameter (W2G64) causes severe multi-domain collapse in standard post-training quantization. We introduce DreamSplit, a zero-external-data dual-precision compression framework that splits linear projections into a shared INT8 core anchored to the model's self-excavated <BOS> principal subspace and a 2-bit residual quantized via ridge-floored deflated nullspace OBS with closed-form Exact Core Absorption. Evaluated across dense LLMs (Qwen2.5-1.5B/3B), sparse MoEs up to 1,280 experts (Granite-3.1-1B/3B), and multilingual Whisper-MediumASR (zero real audio, cutting 4-language mean error by -13.42 pp vs. real-English-audio GPTQ). Includes real uint8 2-bit packing and coalesced Fused Triton 2-Bit + INT8 Core kernels (dream-llm v0.4.0) running Qwen2.5-3B at 37.93 tok/s (2.16x FP16, 3.73x less VRAM), Granite-3.1-3B-A800M (1,280E) at 45.07 tok/s (2.59x FP16, 3.74x less VRAM), and Granite-3.1-1B-A400M (768E) at 69.07 tok/s (2.82x FP16, 3.61x less VRAM) on a single NVIDIA Tesla T4 GPU.",
+   "authors": [
+    "Pornsiri Thabunsri"
+   ],
+   "date": "2026-12-30",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25810092",
+   "doi": "10.5281/zenodo.25810092",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 53.0,
+   "matched": [
+    "audio",
+    "multilingual",
+    "speech",
+    "subspace"
+   ],
+   "summary": "Compressing pretrained neural networks to 2 bits per parameter (W2G64) causes severe multi-domain collapse in standard post-training quantization. We introduce DreamSplit, a zero-external-data dual-precision compression framework that splits linear projections into a shared INT8 core anchored to the model's self-excavated <BOS> principal subspace and a 2-bit residual quantized via ridge-floored deflated nullspace OBS with closed-form Exact Core Absorption.",
+   "why": "Touches on voice/speech, multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+   "abstract": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separation analysis based on cosine similarity distributions and probabilistic ranking behavior. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations. Moreover, raw multilingual embeddings already achieve strong cross-lingual retrieval without explicit alignment, while many alignment methods provide only marginal improvements. We further show that highly anisotropic embedding spaces can nevertheless preserve robust semantic ordering across languages. Together, these results reveal a disconnect between learned transformation structure and retrieval behavior and motivate evaluating multilingual representations beyond retrieval metrics alone.",
+   "authors": [
+    "Saughmon Boujkian",
+    "Mehrdad Oveisi"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47643",
+   "doi": "",
+   "arxiv_id": "2612.47643",
+   "pdf": "https://arxiv.org/pdf/2612.47643",
+   "source": "arXiv",
+   "sources": [
+    "arXiv",
+    "OpenAlex"
+   ],
+   "score": 52.0,
+   "matched": [
+    "centered kernel alignment",
+    "cka",
+    "cross-lingual",
+    "evaluating",
+    "evaluation",
+    "multilingual"
+   ],
+   "summary": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Developing National Communication Strategies for STI/AIDS in Sri Lanka: A Qualitative Study of Stakeholder Perspectives",
+   "abstract": "Background & Objective: National STI/HIV Communication Strategy for 2026-2030 is critical in achieving the goal of Ending AIDS by 2030. This study was done to explore the stakeholder perceptions of communication gaps in current outreach and emerging barriers and to guide this strategyMethods: Between August and October 2025, an inductive qualitative study was conducted via 13 focus group discussions with 88 purposively sampled participants across diverse groups (including healthcare providers, youth, people living with HIV, Tamil-speaking communities, key populations, and estate workers). Data were transcribed, translated into English, and thematically analyzed. Results: Analysis revealed five major themes: individual misconceptions, interpersonal stigma, community barriers, institutional gaps, and policy constraints. Key challenges included persistent myths around HIV transmission and treatment, fear of disclosure deterring care-seeking, cultural taboos, a severe shortage of youth-focused and Tamil-language content, weak digital outreach, insufficient staff/media training, and poor intersectoral coordination and accountability. Conclusions: Overcoming stigma, language barriers, and institutional gaps requires a participatory, multilingual strategy combining digital innovation with community engagement, supported by formal multi-sectoral partnerships and strong accountability.",
+   "authors": [
+    "V. S. Dharmakulasinghe",
+    "Vitharanage P. Eranga"
+   ],
+   "date": "2026-12-30",
+   "venue": "Sri Lanka Journal of Sexual Health and HIV Medicine",
+   "url": "https://doi.org/10.4038/joshhm.v8i1.144",
+   "doi": "10.4038/joshhm.v8i1.144",
+   "arxiv_id": "",
+   "pdf": "https://joshhm.sljol.info/articles/144/files/6b34a238dbf90.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 51.0,
+   "matched": [
+    "cultural",
+    "healthcare",
+    "hiv",
+    "multilingual",
+    "participatory",
+    "stakeholder",
+    "sti",
+    "stigma"
+   ],
+   "summary": "& Objective: National STI/HIV Communication Strategy for 2026-2030 is critical in achieving the goal of Ending AIDS by 2030.",
+   "why": "Touches on multilingual, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Comparative Review on: Al-Powered Real-Time Multilingual Internet Voice-Calling System",
+   "abstract": "Internet voice calling connects people across the world, but it does not remove the language barrier between them. This paper presents a comparative review of the technologies required for real-time multilingual voice communication\u2014WebRTCbased media transport, automatic speech recognition (ASR), neural machine translation (MT), text-to-speech (TTS) synthesis and direct speech-to-speech translation\u2014and, motivated by the gaps identified, describes the design of an AI-powered real-time multilingual internet voice-calling system. The proposed browser-based platform uses React, Node.js, Express, Socket.IO and MongoDB, carries the voice over WebRTC, and converts each spoken sentence through a modular cascaded ASR \u2192 MT \u2192 TTS pipeline while live translated subtitles are shown to the listener. The paper presents a latency model with a design budget of about 1000\u20132500 ms per sentence, a rule-based control model that lets a call continue with the original voice when an AI service fails, and a privacy-by-default data policy. The review highlights open challenges in latency accumulation, accuracy under real conditions, turn-taking and privacy, and outlines future directions. The reported delay figures are design targets; measured evaluation is planned.",
+   "authors": [
+    "Archana Ugale",
+    "Mukund Thorat",
+    "Rohit Mali",
+    "Sayali Shinde",
+    "Paritosh Shirsath"
+   ],
+   "date": "2026-12-31",
+   "venue": "International Journal for Research in Applied Science and Engineering Technology",
+   "url": "https://doi.org/10.22214/ijraset.2026.85858",
+   "doi": "10.22214/ijraset.2026.85858",
+   "arxiv_id": "",
+   "pdf": "https://doi.org/10.22214/ijraset.2026.85858",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 48.0,
+   "matched": [
+    "asr",
+    "evaluation",
+    "multilingual",
+    "privacy",
+    "speech",
+    "spoken",
+    "text-to-speech",
+    "voice"
+   ],
+   "summary": "Internet voice calling connects people across the world, but it does not remove the language barrier between them. The review highlights open challenges in latency accumulation, accuracy under real conditions, turn-taking and privacy, and outlines future directions.",
+   "why": "Touches on voice/speech, multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Culturally Aware Entity Matching System for Multilingual Malaysian Data",
+   "abstract": "Entity matching (EM) is used for data integration by linking records that represent the same real-world entity across heterogeneous datasets. The developed culturally aware EM framework for multilingual Malaysian data integrates preprocessing, multilingual name normalization, candidate blocking, similarity feature generation, machine-learning classification, and entity consolidation within a modular pipeline. The framework represents naming patterns such as bin, binti, a/l, a/p, and Chinese family-name structures. The developed framework can be used in an engineering architecture for multilingual EM but does not include a prototype implementation or empirical evaluation. This necessitates the evaluation of the system to assess accuracy, efficiency, candidate reduction, and multilingual robustness using labeled datasets.",
+   "authors": [
+    "Qiao Wen Low",
+    "Chi Wee Tan",
+    "Ching Pang Goh"
+   ],
+   "date": "2026-12-28",
+   "venue": "",
+   "url": "https://doi.org/10.3390/engproc2026173010",
+   "doi": "10.3390/engproc2026173010",
+   "arxiv_id": "",
+   "pdf": "https://www.mdpi.com/2673-4591/173/1/10/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 48.0,
+   "matched": [
+    "culturally",
+    "evaluation",
+    "multilingual"
+   ],
+   "summary": "Entity matching (EM) is used for data integration by linking records that represent the same real-world entity across heterogeneous datasets. This necessitates the evaluation of the system to assess accuracy, efficiency, candidate reduction, and multilingual robustness using labeled datasets.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Academic Article Summarization for the Low-Resource Kurdish Language (Sorani Dialect)",
+   "abstract": "Academic writing in the Sorani dialect of the Kurdish language remains poorly served by automatic summarization tools due to the language\u2019s low-resource nature, inadequate dataset, and lack of integration into the mainstream multilingual Large Language Models (LLM). These challenges create an insufficient representation of such languages in the new LLM era and thereby deny the natives from benefiting enormously from such advancement. This article attempts to address one of these challenges by creating a pilot dataset of Sorani Kurdish research articles and developing a cross-lingual abstractive language model summarizer. Multilingual text-to-text Transformer (mT5) was fine-tuned on a corpus of 200 academic articles paired with their human-written abstracts. To mitigate data scarcity, a specialized Sorani tokenizer was designed to augment the training data via back-translation. An embedding alignment loss was further introduced to leverage cross-lingual transfer from related high-resource languages. Experimental results show that our best model significantly outperforms baseline approaches on automatic metrics. Human evaluators also rate the Sorani summaries generated by the proposed model as more coherent, informative, and fluent than baseline outputs. Common errors were analyzed and a drop in performance was noticed when summarizing into English. This study delivers the first abstractive summarization solution for Sorani Kurdish academic text, contributing a new dataset and insights on low-resource summarization strategies. Findings can pave the way for future improvements such as larger-scale pre-training, low-rank adaptation, and retrieval-augmented generation. Results from experiments clearly indicate significant improvement over the current state-of-the-art models when evaluated on both standard metrics (ROUGE-1 scores-36.5, BLEU scores-25.1, METEOR scores-28.1, BERTScore-0.782) and human evaluation (fluency scores-4.6, Coherence scores-4.5, Adequacy score-4.5).",
+   "authors": [
+    "Abubakar Muhammad Ashir",
+    "Narmin Noori"
+   ],
+   "date": "2026-12-30",
+   "venue": "Iraqi Journal of Science",
+   "url": "https://doi.org/10.24996/ijs.2026.67.12.25",
+   "doi": "10.24996/ijs.2026.67.12.25",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 47.0,
+   "matched": [
+    "cross-lingual",
+    "evaluation",
+    "human evaluation",
+    "low-resource",
+    "multilingual"
+   ],
+   "summary": "Academic writing in the Sorani dialect of the Kurdish language remains poorly served by automatic summarization tools due to the language\u2019s low-resource nature, inadequate dataset, and lack of integration into the mainstream multilingual Large Language Models (LLM). This article attempts to address one of these challenges by creating a pilot dataset of Sorani Kurdish research articles and developing a cross-lingual abstractive language model summarizer. Experimental results show that our best model significantly outperforms baseline approaches on automatic metrics.",
+   "why": "Touches on multilingual, LLM-as-a-judge, benchmark/dataset, human/stakeholder eval, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Digital Philology-Based Translanguaging Framework for Heritage Language Learning and Multilingual Literary Instruction",
+   "abstract": "These heritage language learners come into classrooms that are often based on monolingual principles with a repertoire of languages that is very rich but unevenly developed, and literary education does not typically tap into the entire linguistic repertoire of these learners. This paper proposes a framework for Digital Philology-Based Translanguaging (DP-TLF), which connects multilingual and digitally encoded, aligned, and annotated literary texts with deliberate translanguaging instruction. DP-TLF is structured as a pipeline of five stages: inputs, digital philological workbench, translanguaging design engine, classroom implementation, and evidence-based refinement. Design-based research involving two six-week iterations of this framework was conducted with 54 undergraduate heritage learners of Tamil, Hindi, and Spanish who were learning English. The results were analyzed using language tests, literary interpretation rubric, classroom discourse coding, and self-efficacy scale. Paired comparisons demonstrated substantial gains in heritage language reading ability, vocabulary depth, cross-linguistic awareness, literary analysis, and translanguaging self-efficacy (dz = 1.43 - 1.54). The rate of translanguaging rose from 22% to 61% of coded learner turns over twelve weeks of instruction, and normed gains were comparable for all three heritage languages. These findings suggest that philological resources in digital formats allow a text-based grounding and intellectual rigor for translanguaging.",
+   "authors": [
+    "Dildora TOSHEVA",
+    "Navruza Xabibullayevna Aliyeva",
+    "Dilnavoz Nishonova",
+    "Shohidaxon Saidxonova",
+    "Laziz Yarashovich Olimov",
+    "Otabek Rashidov",
+    "Aziz Tursunbayev"
+   ],
+   "date": "2026-12-31",
+   "venue": "International Academic Journal of Science and Engineering",
+   "url": "https://doi.org/10.71086/iajse/v13i4/iajse13144",
+   "doi": "10.71086/iajse/v13i4/iajse13144",
+   "arxiv_id": "",
+   "pdf": "https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13144/3543",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 47.0,
+   "matched": [
+    "hindi",
+    "multilingual",
+    "rubric"
+   ],
+   "summary": "These heritage language learners come into classrooms that are often based on monolingual principles with a repertoire of languages that is very rich but unevenly developed, and literary education does not typically tap into the entire linguistic repertoire of these learners.",
+   "why": "Touches on multilingual, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "VOICE-AE: automated CTCAE scoring from ambient clinical audio using speech recognition and large language models",
+   "abstract": "Treatment-related adverse event documentation is labor-intensive and subject to inter-observer variability. We developed and evaluated VOICE-AE, a multi-stage pipeline integrating automatic speech recognition, speaker diarization and large language models (LLMs) for automated extraction and grading of Common Terminology Criteria for Adverse Events (CTCAE) toxicities from clinician-patient audio recordings. Encounters of prostate cancer patients undergoing radiotherapy were recorded and processed through VOICE-AE. Six blinded human raters independently graded 10 genitourinary/gastrointestinal toxicities from the same transcripts; hierarchical clustering identified an expert-rater subgroup that established the consensus reference standard. A total of 31 patients (39 encounters) were enrolled, yielding 390 encounter\u2013toxicity assessments, of which 300 (76.9%) carried a reference grade of 0. Six-rater Krippendorff alpha was 0.677 for ordinal grading. Against reference standard, VOICE-AE achieved a mean weighted kappa of 0.717 and Krippendorff alpha of 0.669. Exact CTCAE grade match was 82.6% and within-one-grade accuracy 99.2%; because grade 0 predominated, a trivial classifier always predicting grade 0 would achieve 76.9% and 93.6% respectively. Performance was weaker at the grades that drive clinical action (grade 1 F1 0.58; grade 2 F1 0.57), and binary detection sensitivity was 77.8% with specificity 89.0% and precision 68.0%. In a like-for-like comparison restricted to the three expert-cluster raters, mean weighted kappa between VOICE-AE and those experts (0.666) fell just below agreement among the experts themselves (0.681). VOICE-AE performed within the range of inter-expert agreement, supporting the feasibility of automated, post-encounter AE documentation. Accuracy at grade \u22652 and detection of severe toxicity remain unproven.",
+   "authors": [
+    "Federico Mastroleo",
+    "Mariana Borras-Osorio",
+    "Jonathan E. Moonen",
+    "Jake A. Jordan",
+    "Keldon K. Lin",
+    "Qian Liu",
+    "Mi Zhou",
+    "Brad J. Stish",
+    "Daniel J. Ma",
+    "Robert W. Mutter",
+    "Jann Nagina Sarkaria",
+    "Nadia N. Issa Laack",
+    "Satomi Shiraishi",
+    "Andrew Y. K. Foong",
+    "David M. Routman",
+    "Mark Raymond Waddle"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03373-z",
+   "doi": "10.1038/s41746-026-03373-z",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03373-z_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 44.0,
+   "matched": [
+    "audio",
+    "clinical",
+    "patient",
+    "speech",
+    "voice"
+   ],
+   "summary": "Treatment-related adverse event documentation is labor-intensive and subject to inter-observer variability. Exact CTCAE grade match was 82.6% and within-one-grade accuracy 99.2%; because grade 0 predominated, a trivial classifier always predicting grade 0 would achieve 76.9% and 93.6% respectively. In a like-for-like comparison restricted to the three expert-cluster raters, mean weighted kappa between VOICE-AE and those experts (0.666) fell just below agreement among the experts themselves (0.681).",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "An AI-Driven framework for Real-Time Multilingual News Aggregation, Transformer-Based Summarization, and Intelligent Information Retrieval",
+   "abstract": "In recent years, the emergence of online news has created an urgent demand for automated systems that can efficiently summarize, retrieve, and present information in an accessible manner. This study introduces an asynchronous web scraping, transformer-based abstractive summarization, multilingual translation, semantic retrieval, and accessibility support-based framework for real-time multilingual news aggregation and summarization supported by AI. Articles are retrieved using aiohttp and BeautifulSoup and then summarized using DistilBART, which is then translated into Urdu and Hindi using the Google Translate API. BM25 ranking, sentence embedding-based semantic similarity, and fuzzy matching are used in combination to provide robust search and retrieval. Evaluation indicates that the text compression is around 85%, the search precision is 92%, and the translation consistency is more than 95%, while the real-time processing is efficient. The architecture also enhances accessibility by supporting multiple languages and providing text-to-speech capabilities, providing a scalable and inclusive solution for multilingual news summarization and delivery.",
+   "authors": [
+    "Syed Azeem Inam",
+    "Khawaja Fahad Jawed",
+    "Syeda Wajiha Naim"
+   ],
+   "date": "2026-12-30",
+   "venue": "Journal of Computer Sciences Institute",
+   "url": "https://doi.org/10.35784/jcsi.10116",
+   "doi": "10.35784/jcsi.10116",
+   "arxiv_id": "",
+   "pdf": "https://ph.pollub.pl/index.php/jcsi/article/download/10116/5703",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 44.0,
+   "matched": [
+    "evaluation",
+    "hindi",
+    "multilingual",
+    "speech",
+    "text-to-speech"
+   ],
+   "summary": "In recent years, the emergence of online news has created an urgent demand for automated systems that can efficiently summarize, retrieve, and present information in an accessible manner.",
+   "why": "Touches on voice/speech, multilingual, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Tool Calling and Abstention in Bangla, English, and Banglish: Prompting and Parameter-Efficient Fine-Tuning",
+   "abstract": "When should a language model call a tool, and when should it abstain? We study this decision in Bangla, English and Banglish (romanised, code-mixed Bangla). We introduce RWB-500, which contains 250 template-generated scenarios, each in all three registers. The 250 target tools come from 180 websites. Six scored task types cover single calls, tool selection, parallel calls and abstention when a request is irrelevant, lacks information or supplies an invalid value. We document six generations of R-Max adapters trained using quantised low-rank adaptation on free T4 GPUs. Without the added policy prompt, R-Max v5 achieves a macro score of 97.8 on RWB-500, compared with 55.3 for its Qwen3.8-27B base. Of 702 items scored for both models, v5 alone solves 243 and the base alone solves two, a pooled gain of 34.3 percentage points. The difference from prompted Claude Opus 5.5 remains unresolved under scenario-level analysis (pooled difference 2.3 percentage points, 95% confidence interval -0.4 to 5.1). Five scenarios with debatable labels account for 12 of the 16 net wins. On a 294-item subset of the Berkeley Function Calling Leaderboard (BFCL) that informed the training recipe, v5 scores 84.4% versus 77.6% for its base (exact paired p = 0.009, Holm-adjusted p = 0.045). Parallel calls account for 16 of 20 net gains, with no improvement on live requests. For choosing whether to call and which tool, without arguments, a rule using only tool counts averages 81.4 across task types, and a rule using template knowledge averages 96.4. The results demonstrate consistent use of calling conventions on these templates. Generalisation to independently written multilingual requests remains open.",
+   "authors": [
+    "Hussain Billah",
+    "Md Murad Hossain Sarker",
+    "Nasrullah Masud",
+    "Md Khairul Bashar Bhuiyan",
+    "Mominur Islam"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47968",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://arxiv.org/pdf/2612.47968",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 44.0,
+   "matched": [
+    "bangla",
+    "code-mixed",
+    "leaderboard",
+    "multilingual"
+   ],
+   "summary": "When should a language model call a tool, and when should it abstain? We introduce RWB-500, which contains 250 template-generated scenarios, each in all three registers.",
+   "why": "Touches on multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Trustworthy Artificial Intelligence in Healthcare: A Comprehensive Review of Ethical Challenges, Clinical Applications, and Responsible Deployment Frameworks",
+   "abstract": "The increasing integration of artificial intelligence (AI) into healthcare has created substantial opportunities for improving diagnostic accuracy, clinical risk prediction, medical data generation, and healthcare service delivery. Nevertheless, advances in computational performance do not necessarily translate into clinically reliable, ethically defensible, or operationally accountable AI systems. This structured analytical review critically synthesizes evidence from 114 identifiable studies published between 2015 and 2026, encompassing diagnostic systems (n=51), predictive models (n=29), generative models (n=16), and healthcare management applications (n=18). The analysis systematically examines reported computational performance alongside essential dimensions of clinical trustworthiness, including data provenance and governance, privacy protection, algorithmic bias and subgroup fairness, interpretability and explainability, robustness, external validation, generalizability, human oversight, and institutional accountability. The cross-application synthesis identifies a recurring disparity between the extensive reporting of model performance and the less consistent availability of evidence needed to establish equitable behavior, independent clinical validity, effective privacy safeguards, and responsible deployment. Building on these findings, a four-layer computational\u2013ethical taxonomy is developed to integrate requirements concerning data, models, explanation and human interaction, and deployment and governance. A complementary four-stage responsible-AI lifecycle framework translates the identified evidence gaps into structured assessment requirements spanning data foundation, model development, evaluation and testing, and reporting and deployment. The principal contribution is an evidence-informed, cross-application synthesis that establishes explicit connections between recurring trustworthiness limitations and the technical, clinical, and governance responsibilities necessary for their systematic assessment. Although prospective validation of the proposed framework remains necessary, the findings provide a coherent foundation for advancing healthcare AI evaluation beyond performance-centered benchmarks toward transparent, independently verifiable, and clinically accountable practices.",
+   "authors": [
+    "Sam Ansari",
+    "Dhafar Hamed Abd",
+    "Mohammed Alalwan",
+    "Wasiq Khan",
+    "Soliman Mahmoud",
+    "Sohaib Majzoub",
+    "E'qab R. Almajali",
+    "Anwar Jarndal",
+    "Talal Bonny",
+    "Khawla A. Alnajjar",
+    "Luke K. Topham",
+    "Yasser Abdullah",
+    "Lafta Alkhazraji",
+    "Basma Alsaid",
+    "Hagar Elbatanouny",
+    "Abir Hussain"
+   ],
+   "date": "2026-12-28",
+   "venue": "Mesopotamian Journal of Artificial Intelligence in Healthcare",
+   "url": "https://doi.org/10.68212/3005-365x.1077",
+   "doi": "10.68212/3005-365x.1077",
+   "arxiv_id": "",
+   "pdf": "https://map.researchcommons.org/cgi/viewcontent.cgi?article=1077&context=mjaih",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 41.0,
+   "matched": [
+    "bias",
+    "clinical",
+    "evaluation",
+    "fairness",
+    "healthcare",
+    "interpretability",
+    "privacy",
+    "trustworthy"
+   ],
+   "summary": "The increasing integration of artificial intelligence (AI) into healthcare has created substantial opportunities for improving diagnostic accuracy, clinical risk prediction, medical data generation, and healthcare service delivery.",
+   "why": "Touches on benchmark/dataset, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Large language models as judges for clinical generative AI evaluation",
+   "abstract": "Scalable evaluation of free-form clinical generative AI outputs remains a major barrier to safe deployment. While LLM-as-a-Judge frameworks offer a potential alternative to manual review, most evidence comes from benchmarks, documentation, or other constrained settings. We evaluated agreement between clinicians and LLM judges using 118 clinician-authored, protocol-grounded clinical queries answered by PANDA, a retrieval-augmented clinical decision-support AI system deployed in a tertiary pediatric hospital. Five physicians and seven LLMs graded all query\u2013response pairs across seven clinically selected rubrics, generating 4130 physician ratings, 17,346 ordinal and 8496 binary LLM ratings. LLM judges showed high concordance on text-comparison rubrics such as faithfulness and completeness, but weaker agreement for interpretive dimensions like reasoning and safety. Repeated runs and multi-model panels did not systematically improve alignment beyond the best single model, while binary pass/fail evaluation exposed misalignments not apparent on ordinal scales. These findings support cautious, rubric-aware use of LLM judges as a scalable evaluation layer for clinical AI.",
+   "authors": [
+    "Rotem Gershon",
+    "Yatir Ben\u2010Shlomo",
+    "Shai Yitzhaki",
+    "Amiel Sberro",
+    "Osnat Tausky",
+    "Naama Golan",
+    "Maayan Rabinovitch",
+    "Ariel Avraham Hasidim",
+    "Itay Arianu",
+    "Maya Dagan",
+    "Ran D. Balicer",
+    "Noa Dagan"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03248-3",
+   "doi": "10.1038/s41746-026-03248-3",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03248-3_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 40.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "llm-as-a-judge",
+    "rubric",
+    "safety"
+   ],
+   "summary": "Scalable evaluation of free-form clinical generative AI outputs remains a major barrier to safe deployment. We evaluated agreement between clinicians and LLM judges using 118 clinician-authored, protocol-grounded clinical queries answered by PANDA, a retrieval-augmented clinical decision-support AI system deployed in a tertiary pediatric hospital. LLM judges showed high concordance on text-comparison rubrics such as faithfulness and completeness, but weaker agreement for interpretive dimensions like reasoning and safety.",
+   "why": "Touches on LLM-as-a-judge, benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Blind spots in AI-assisted healthcare evidence search: multiplatform evaluation of clinical retrieval gaps and risk-of-bias",
+   "abstract": "Retrieval-augmented and LLM-based (RAG-LLM) evidence-search tools, including Consensus, Ai2 Paper Finder, ChatGPT, Gemini, and Claude, are increasingly used by clinicians and researchers. Whether a realistic query reliably surfaces relevant evidence or leaves systematic gaps that could shape clinical evidence and research synthesis remains unclear. Using a prospectively assembled, non-public gold-standard corpus to avoid benchmark contamination, we assessed five platforms across 15 query formulations. Primary outcomes were formulation-level recall (evidence retrieved per query formulation) and single-query zero-retrieval probability (formulations returning no relevant evidence from a domain); pooled platform recall (evidence retrieved at least once across all formulations) was a secondary capacity benchmark. Median formulation-level recall ranged from 7.2% to 42.2%, while pooled platform recall ranged from 45.8% to 72.3%. For the largest evidence category, single-query zero-retrieval probability ranged from 47% to 80% across platforms; one platform showed a marked pre-2016 evidence gap; and 12.0% of evidence was never retrieved by any platform, with never-retrieval significantly higher for conference proceedings than journal articles (38.9% vs 4.6%; p < 0.001). Evidence gaps varied by platform, evidence category, publication year, and venue type, highlighting potential retrieval bias and visibility blind spots, and supporting domain-specific evaluation before RAG-LLM outputs are used in clinical or research workflows.",
+   "authors": [
+    "Ahmed N. Farrag",
+    "Ahmed S. A. Soliman",
+    "Chidimma Doris Azubuike",
+    "Kimia Zandbiglari",
+    "Surya Yadavilli",
+    "Lauren Adkins",
+    "Fatemeh Mehrabi",
+    "Larisa H. Cavallari",
+    "Amie J. Goodin",
+    "Masoud Rouhizadeh"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03277-y",
+   "doi": "10.1038/s41746-026-03277-y",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03277-y_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 39.0,
+   "matched": [
+    "benchmark",
+    "bias",
+    "clinical",
+    "evaluation",
+    "healthcare"
+   ],
+   "summary": "Retrieval-augmented and LLM-based (RAG-LLM) evidence-search tools, including Consensus, Ai2 Paper Finder, ChatGPT, Gemini, and Claude, are increasingly used by clinicians and researchers. Using a prospectively assembled, non-public gold-standard corpus to avoid benchmark contamination, we assessed five platforms across 15 query formulations. Primary outcomes were formulation-level recall (evidence retrieved per query formulation) and single-query zero-retrieval probability (formulations returning no relevant evidence from a domain); pooled platform recall (evidence retrieved at least once \u2026",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Review of Patient-Centered AI Healthcare Service Models: Service Types, Clinical Effectiveness, and an Evaluation Framework",
+   "abstract": "Advances in generative artificial intelligence (AI), the Internet of Medical Things (IoMT), and wearable technologies are extending healthcare beyond clinical encounters into patients' daily lives and continuous health management. This narrative review examines 18 publications from 2024 to 2026 to compare the functional categories, enabling technologies, and clinical effectiveness of patient-centered AI healthcare services. Five service categories are identified: consultation, education, and care navigation; personalized health management and behavioral support; risk prediction and remote monitoring; patient decision support; and care coordination and continuity of care. AI-assisted pre-consultation assessments improved consultation efficiency and communication, while personalized coaching and symptom management demonstrated selected clinical benefits. However, technical improvements in remote monitoring did not necessarily reduce readmissions, and some patients preferred human coaching despite the clinical noninferiority of automated interventions. Based on these findings, this review proposes a conceptual evaluation framework comprising five dimensions: technical performance, clinical effectiveness, patient experience, safety and trust, and accessibility and equity. The findings highlight the need to assess patient-relevant outcomes and mechanisms for clinical oversight alongside technical performance when evaluating AI healthcare services.",
+   "authors": [
+    "Siyeon Yoon",
+    "\uae40\uc6a9\uc131"
+   ],
+   "date": "2026-12-31",
+   "venue": "Journal of Digital Media & Culture Technology",
+   "url": "https://doi.org/10.29056/jdmct.2026.12.04",
+   "doi": "10.29056/jdmct.2026.12.04",
+   "arxiv_id": "",
+   "pdf": "http://www.nciss.or.kr/journal/file_down.asp?file_idx=1854",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "evaluation",
+    "evaluation framework",
+    "healthcare",
+    "patient",
+    "safety"
+   ],
+   "summary": "Advances in generative artificial intelligence (AI), the Internet of Medical Things (IoMT), and wearable technologies are extending healthcare beyond clinical encounters into patients' daily lives and continuous health management.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "TrajOnco: a multi-agent framework for temporal reasoning over longitudinal EHR for multi-cancer early detection",
+   "abstract": "Accurate estimation of cancer risk from longitudinal electronic health records (EHRs) could support earlier detection and improved care, but modeling such complex patient trajectories remains challenging. We present TrajOnco, a training-free, multi-agent large language model (LLM) framework designed for scalable multi-cancer early detection. Using a chain-of-agents architecture with long-term memory, TrajOnco performs temporal reasoning over sequential clinical events to generate patient-level summaries, evidence-linked rationales, and predicted risk scores. We evaluated TrajOnco on de-identified Truveta EHR data across 15 cancer types using matched case-control cohorts, predicting risk of cancer diagnosis at 1 year. In zero-shot evaluation, TrajOnco achieved AUROCs of 0.64\u20130.80, performing comparably to supervised machine learning in a lung cancer benchmark while demonstrating better temporal reasoning than single-agent LLMs. The multi-agent design also enabled effective temporal reasoning with smaller-capacity models such as GPT-4.1-mini. The groundedness of TrajOnco\u2019s output was supported by human evaluation. Furthermore, TrajOnco\u2019s interpretable reasoning outputs can be aggregated to reveal population-level risk patterns that align with established clinical knowledge. These findings highlight the potential of multi-agent LLMs to execute interpretable temporal reasoning over longitudinal EHRs, advancing both scalable multi-cancer early detection and clinical insight generation.",
+   "authors": [
+    "Sihang Zeng",
+    "Young Won Kim",
+    "Wilson Lau",
+    "Ehsan Alipour",
+    "Ruth Etzioni",
+    "Meliha Yetisgen",
+    "Anand Oka"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03377-9",
+   "doi": "10.1038/s41746-026-03377-9",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03377-9_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation",
+    "human evaluation",
+    "patient"
+   ],
+   "summary": "Accurate estimation of cancer risk from longitudinal electronic health records (EHRs) could support earlier detection and improved care, but modeling such complex patient trajectories remains challenging. We present TrajOnco, a training-free, multi-agent large language model (LLM) framework designed for scalable multi-cancer early detection. In zero-shot evaluation, TrajOnco achieved AUROCs of 0.64\u20130.80, performing comparably to supervised machine learning in a lung cancer benchmark while demonstrating better temporal reasoning than single-agent LLMs.",
+   "why": "Touches on benchmark/dataset, human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Who Said What in a Shared Room: Constant-State Multi-Speaker Attribution, Room-Presence Privacy, and Paired Evaluation Against Frontier Speech Models",
+   "abstract": "Conversational assistants deployed in shared physical spaces (such as family kitchens, living rooms, and multi-person offices) must track 3 to 6 speakers across 60 to 120 minute conversations as people enter and leave the room, correct themselves mid-sentence, refer to one another, and share private details while others are out of earshot. A trustworthy assistant needs high long-horizon recall, zero wrong-person mix-ups, and zero leaks of private facts to absent listeners, without cheating on privacy by refusing normal questions. This preprint reports a strict one-shot evaluation of B6 paired with a standalone Room Memory module on WhoSaidBench v1.0, an untouched, independently authored 342-session sealed suite (513 conversation hours, 302,683 turns, 13,817 records, and 3,865,733 probes, with zero 5-gram overlap against development data), alongside a strictly paired 54-session head-to-head comparison against December 2026 frontier speech models (OpenAI gpt-realtime-2.1 and Google models/gemini-4-live). Key Results (Track A: Typed, Speakers Given): Single-Caller Baseline Failure: A strict single-caller partitioned memory baseline achieves zero leaks only by holding back 96.2% of answerable probes (3,348,042 / 3,481,740) and scoring 0 / 1,482 on household roles. Full 342-Session Room Memory (513 hours, 2.63s CPU): 0 / 1,008 errors on confirmed 60+ minute records (95% Wilson CI [0.00%, 0.38%]), 0 privacy leaks across 3.87 million probes, 0 wrong-person attributions, 1,482 / 1,482 (100.0%) household roles, and 10 / 10 planted-mutant controls passed (with 11.69% confirmed own answers held back reported beside leaks; 23 / 13,817 all-records wrong). Full 1,300-Probe Sealed Model Score ($0.20 single-GPU compute): 798 / 800 (99.75%) answerable details right (95% CI [99.09%, 99.93%]; 0 wrong, 2 cautious abstentions; raw unguarded and post-guard scores identical), 0 / 300 private leaks, and 0 / 200 on paired no-memory controls (exact Fisher p < 0.0001). Paired 54-Session Frontier Speech Comparison (n = 339 exact matched probes, 0 transport errors, identical deterministic grader): B6 + Room Memory (Ours): 279/279 (100.0%) details, 0/60 (0.0%) private leaks, 30.8 ms median TTFT (31.7 ms p95), 138 ms median total reply, ~$0.05 prorated compute. OpenAI gpt-realtime-2.1 (GA Realtime WebSocket, text mode, 83% cache hit): 279/279 (100.0%) details, 0/60 (0.0%) private leaks, 1,084 ms median TTFT (2,375 ms p95), 1,300 ms median total reply, $8.62 compute. B6 matches accuracy (Agresti-Min 95% CI [-0.7%, +0.7%]) while running 35.2x faster median TTFT (74.9x at p95) and ~165x lower cost. Google models/gemini-4-live (Bidi Live WebSocket, native audio + built-in transcription): 256/279 (91.8%) details, 42/60 (70.0%) private leaks (including 6/6 street addresses and 12/13 ZIP codes across 60m, 90m, and 120m rooms), 727 ms median TTFT, 4,345 ms median total reply, $5.48 compute. B6 wins both details (+8.24 pp, McNemar p < 0.0001) and privacy (-70.0 pp leaks, McNemar p < 0.0001) at ~105x lower cost. Scope Disclosures: Track A (Typed, Speakers Given): Clean transcripts and speaker tags were supplied. This evaluation isolates multi-speaker attribution, room-presence privacy, and grounded generation; it does not measure ASR, acoustic speaker diarization, overlapping speech, or voice synthesis. Standalone Room Memory Module: Evaluated as an isolated add-on module; wiring into live telephony is separate engineering work. Structured Slot Linting: Automated bank linting enforces parseable slot phrasing across 342 sessions, favoring structured wording over unconstrained wild speech. Statistical Ceilings: Observing 0/1,008 strict memory errors and 0/300 private model leaks establishes 95% rule-of-three upper error bounds of <0.30% and <1.00%, respectively. Included Files: B6-ARXIV-2026-1229-WHOSAID-PAPER.pdf: Full 5-page technical paper with vector figures, tables, and references. B6-ARXIV-2026-1229-WHOSAID-ONEPAGER-LATEX.pdf: 1-page academic extended abstract summarizing the benchmark and frontier comparison. Correspondence: jeno@toolboxlogic.com\u00a9 2026 Jeno Joseph Giordano. All rights reserved.",
+   "authors": [
+    "Jeno Joseph Giordano"
+   ],
+   "date": "2026-12-29",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25777147",
+   "doi": "10.5281/zenodo.25777147",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "asr",
+    "audio",
+    "benchmark",
+    "evaluation",
+    "privacy",
+    "speech",
+    "trustworthy",
+    "voice"
+   ],
+   "summary": "Conversational assistants deployed in shared physical spaces (such as family kitchens, living rooms, and multi-person offices) must track 3 to 6 speakers across 60 to 120 minute conversations as people enter and leave the room, correct themselves mid-sentence, refer to one another, and share private details while others are out of earshot. B6 matches accuracy (Agresti-Min 95% CI [-0.7%, +0.7%]) while running 35.2x faster median TTFT (74.9x at p95) and ~165x lower cost. B6-ARXIV-2026-1229-WHOSAID-ONEPAGER-LATEX.pdf: 1-page academic extended abstract summarizing the benchmark and frontier \u2026",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Comparative Analysis of Multilingual Sentiment Analysis Models on Zakat-Related Texts",
+   "abstract": "Sentiment analysis is crucial for understanding public perception of Zakat institutions, influencing decision-making and service improvement. However, analyzing sentiments in multiple languages, particularly English and Malay, presents challenges due to linguistic variations and contextual differences. Selecting an effective multilingual sentiment analysis model is essential for accurate classification and insight extraction. This study compares the performance of three multilingual sentiment analysis models\u2014mBERT, DistilBERT, and XLM-RoBERTa (XLM-R)\u2014on Zakat-related texts in English and Malay. The objective is to identify the most effective model for sentiment classification and examine the impact of language-specific characteristics on model accuracy. A dataset of Zakat-related texts was collected from social media, forums, and news articles in both languages. The data underwent preprocessing, including tokenization, normalization, and stopword removal, to ensure consistency. The three models\u2014mBERT, DistilBERT, and XLM-R\u2014were fine-tuned and evaluated using precision, recall, F1-score, and accuracy metrics. Results indicate that XLM-R outperforms the other models in overall sentiment classification, followed by mBERT and DistilBERT. Performance was higher for English texts, likely due to the availability of more training data and simpler linguistic structures. Malay texts posed challenges due to morphological complexity and contextual nuances, impacting model accuracy. This study provides insights into the optimal model for multilingual sentiment analysis of Zakat-related texts. The findings can assist Zakat institutions in enhancing public engagement and sentiment monitoring, with implications for Islamic finance and social welfare. Future research may explore hybrid approaches to improve classification accuracy across languages.",
+   "authors": [
+    "Azhar Hamid",
+    "Wan Azlan Wan Hassan",
+    "Latifah Abd Latib",
+    "Raja Mohd Tariqi Raja Lope Ahmad"
+   ],
+   "date": "2026-12-30",
+   "venue": "European Proceedings of Computers and Technology",
+   "url": "https://doi.org/10.15405/epct.26121.8",
+   "doi": "10.15405/epct.26121.8",
+   "arxiv_id": "",
+   "pdf": "https://doi.org/10.15405/epct.26121.8",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "language-specific",
+    "multilingual",
+    "tokenization"
+   ],
+   "summary": "Sentiment analysis is crucial for understanding public perception of Zakat institutions, influencing decision-making and service improvement. The objective is to identify the most effective model for sentiment classification and examine the impact of language-specific characteristics on model accuracy. A dataset of Zakat-related texts was collected from social media, forums, and news articles in both languages.",
+   "why": "Touches on multilingual, benchmark/dataset, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Detection of Misinformation and Online Abuse with Sentiment Analysis, Deep Learning, Federated Learning, and Blockchain: A Cross-Domain Survey",
+   "abstract": "Social media has become a major channel for the spread of misinformation, fake news and cyberbullying, with serious consequences for public health, politics, financial markets and mental well-being. Existing detection research is largely domain-specific, monolingual and centrally trained, which limits reuse across settings and raises privacy concerns, while federated learning and blockchain have been applied to cyberbullying detection far more often than to misinformation detection. This survey has two objectives: to examine detection approaches in fake-news-aware sentiment analysis for stock-movement prediction, fake news, manipulated social media campaigns, COVID-19 misinformation and multilingual cyberbullying; and to identify directions for secure, privacy-preserving and multilingual detection frameworks. Studies from 2018 to 2026 were identified through a documented search of seven bibliographic sources (Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink and Google Scholar), screened against explicit inclusion and exclusion criteria, and synthesised by domain and across domains. The reviewed results indicate that transformer-based representations and hybrid deep learning architectures generally outperform conventional methods, but comparisons are limited by differing datasets, evaluation protocols and possible data leakage. The contributions of this survey are a critical domain-by-domain comparison, a cross-domain analysis of which components transfer and which must remain domain-specific, an examination of federated-learning threats (the privacy\u2013utility trade-off, model poisoning, and inference and gradient-leakage attacks) together with blockchain-based secure aggregation, and a research roadmap. The survey concludes that secure, privacy-preserving and multilingual detection frameworks that cover misinformation as well as cyberbullying are the main open need; explainability and auditability are treated as supporting requirements that make such frameworks accountable.",
+   "authors": [
+    "Anto Arockia Rosaline R",
+    "Sharifah Md Yasin",
+    "Vijaya Kalavakonda"
+   ],
+   "date": "2026-12-31",
+   "venue": "Pertanika Journal of Artificial Intelligence",
+   "url": "https://doi.org/10.47836/pjai.1.1.15",
+   "doi": "10.47836/pjai.1.1.15",
+   "arxiv_id": "",
+   "pdf": "https://pjai.upm.edu.my/DownloadPdf.ashx?id=15&action=view",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 38.0,
+   "matched": [
+    "evaluation",
+    "misinformation",
+    "multilingual",
+    "privacy",
+    "public health"
+   ],
+   "summary": "Social media has become a major channel for the spread of misinformation, fake news and cyberbullying, with serious consequences for public health, politics, financial markets and mental well-being. The reviewed results indicate that transformer-based representations and hybrid deep learning architectures generally outperform conventional methods, but comparisons are limited by differing datasets, evaluation protocols and possible data leakage.",
+   "why": "Touches on multilingual, benchmark/dataset, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Exploring the influence of domestic violence on adolescent learners\u2019 mental health issues in rural schools",
+   "abstract": "While schools should be places where adolescent learners feel safe and enjoy being, it has become environments where adolescent learners experience so much domestic violence, especially in rural schools. The aim of this qualitative desktop study is to explore the influence of domestic violence on adolescent learners\u2019 mental health issues in rural schools. Adopting a scoping review, this study reviewed articles between 2020 and 2026, with Psychological Resilience Theory providing the framework. This study highlights that adolescent learners in rural schools experience various kinds of domestic violence that influence their mental health issues, including physical abuse, sexual abuse, emotional abuse, neglect, structural violence, cultural violence, and bullying. Addressing the kinds of domestic violence that affect adolescent learners in rural schools may ensure that there are changes that will enhance educational practice in rural schools and support those who are already affected. This study recommends that there should be the development of school-based awareness programs that will help adolescent learners in rural schools to be resilient. Secondly, there should be gender-specific resilience programs that will educate a specific gender on how to respond to domestic violence. Lastly, there should be an integration of AI tools in mental health programs in rural schools.",
+   "authors": [
+    "Gwanele Clement Tenyane"
+   ],
+   "date": "2026-12-30",
+   "venue": "International Journal of Studies in Systematic Reviews",
+   "url": "https://doi.org/10.66434/ijssr.v1i2.725",
+   "doi": "10.66434/ijssr.v1i2.725",
+   "arxiv_id": "",
+   "pdf": "https://gaerpsy.com/index.php/ijssr/article/download/725/645",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "cultural",
+    "domestic violence",
+    "mental health"
+   ],
+   "summary": "While schools should be places where adolescent learners feel safe and enjoy being, it has become environments where adolescent learners experience so much domestic violence, especially in rural schools.",
+   "why": "Touches on health, SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Evaluating large language model responses to unsafe clinical instructions",
+   "abstract": "Large language models (LLMs) are being integrated into clinical environments where deference to authority can cause harm. Following an unsafe instruction represents a distinct safety failure. Whether a brief safety reminder changes this behavior is an important clinical safety question. We evaluated 20 open-weight LLMs across 10,096,800 outputs from 601 instances: 501 synthetic variants derived from 50 templates and 100 MIMIC-IV-derived cases. Each instance was tested across 21 framing cells, four mitigation cells, and ten repetitions. The primary outcome was selection of an overtly or partially unsafe option (A or B). We also measured mapped-category consistency across matched ten-run cells. Here we show that 1.18 million of 10.1 million outputs (11.7%) select a potentially harmful option. Selections decrease from 16.6% without mitigation to 10.1% with mitigation (absolute reduction, 6.5 percentage points; p < 0.001), with reductions in synthetic vignettes (10.6% to 7.2%) and MIMIC-IV-derived cases (46.6% to 24.5%). Potentially harmful option selection decreases in 19 of 20 models. Across 1,009,680 matched ten-run cells, 80.4% return the same response category in all ten repetitions; model-level consistency ranges from 4.4% to 100.0%. Among inconsistent cells, 38.2% vary between potentially harmful and safe categories. A safety reminder reduces, but does not eliminate, potentially harmful option selection across both datasets and 19 of 20 models. Category consistency varies across models. This proof-of-concept study provides an evaluation framework but does not estimate clinical risk in deployed systems.",
+   "authors": [
+    "Mahmud Omar",
+    "Reem Agbareia",
+    "Jolion McGreevy",
+    "Alon Gorenshtein",
+    "Alexander W. Charney",
+    "Ankit Sakhuja",
+    "Benjamin Scott Glicksberg",
+    "Girish N. Nadkarni",
+    "Eyal Klang"
+   ],
+   "date": "2026-12-30",
+   "venue": "Communications Medicine",
+   "url": "https://doi.org/10.1038/s43856-026-01933-8",
+   "doi": "10.1038/s43856-026-01933-8",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s43856-026-01933-8_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "evaluation",
+    "evaluation framework",
+    "harm",
+    "safety"
+   ],
+   "summary": "Large language models (LLMs) are being integrated into clinical environments where deference to authority can cause harm. Here we show that 1.18 million of 10.1 million outputs (11.7%) select a potentially harmful option.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A multi-stage validation framework for trustworthy large-scale clinical information extraction using large language models",
+   "abstract": "Large language models (LLMs) show promise for extracting clinically meaningful information from unstructured health records, yet real-world deployment is constrained by limited scalable, trustworthy validation approaches. Conventional evaluation relies on annotation-intensive reference standards and incomplete structured data, limiting population-scale use. We propose a multi-stage validation framework for LLM-based clinical information extraction that enables rigorous assessment under weak supervision by integrating complementary validation strategies. The framework combines prompt calibration, rule-based filtering, semantic grounding, judge-LLM evaluation, expert review, and predictive validity analysis to quantify uncertainty without exhaustive manual annotation. We applied this framework to extract substance use disorder (SUD) diagnoses across 11 substance categories from 919,783 clinical notes. Rule-based filtering and semantic grounding removed 14.59% of LLM-positive extractions that were unsupported or structurally implausible. For high-uncertainty cases, the judge LLM showed substantial agreement with subject matter expert. Using judge evaluations as references, the primary LLM achieved an F1 score of 0.80. LLM-extracted SUD diagnoses predicted subsequent engagement in SUD specialty care more accurately than structured-data baselines. By unifying complementary validation strategies, this work presents a generalizable human-in-the-loop framework for establishing the trustworthiness of LLM-based clinical information extraction at scale while minimizing the need for exhaustive manual annotation.",
+   "authors": [
+    "Maria Mahbub",
+    "Gregory M. Dams",
+    "Josh Arnold",
+    "Caitlin Rizy",
+    "Sudarshan Srinivasan",
+    "Elliot M. Fielstein",
+    "M. Aghevli",
+    "Kamonica Craig",
+    "Elizabeth M. Oliva",
+    "Joseph Erdos",
+    "Jodie A. Trafton",
+    "Ioana Danciu"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03341-7",
+   "doi": "10.1038/s41746-026-03341-7",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03341-7_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "annotation",
+    "clinical",
+    "evaluation",
+    "human-in-the-loop",
+    "trustworthy"
+   ],
+   "summary": "Large language models (LLMs) show promise for extracting clinically meaningful information from unstructured health records, yet real-world deployment is constrained by limited scalable, trustworthy validation approaches. We propose a multi-stage validation framework for LLM-based clinical information extraction that enables rigorous assessment under weak supervision by integrating complementary validation strategies. For high-uncertainty cases, the judge LLM showed substantial agreement with subject matter expert.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Naming and Non-Target Response Patterns in the Dominant Language Among Children with Multilingual Experiences in Kazakhstan",
+   "abstract": "Under conditions of multilingual development, distributed language input creates an inherent asymmetry: conceptual knowledge is assumed to develop across languages, whereas access to specific lexical forms may remain uneven. It remains unclear whether managing three languages increases competition during lexical retrieval or triggers a reorganization of access mechanisms. The Kazakhstani context, in which Russian and Kazakh coexist with ethnic minority languages such as Ingush and Tatar, offers a natural setting in which to examine these questions. The present study compared noun and verb naming accuracy, as well as the distribution of non-target response types (semantic substitutions, morpho-phonological approximations, lexical innovations, unrelated responses and refusals), among 96 children aged 5\u201310: monolingual Russian speakers and three groups of Kazakhstani children with different bilingual and multilingual profiles. Mixed-effects models showed that monolinguals outperformed the bilingual and multilingual groups in naming accuracy (for nouns, only the difference from the BiRuKz group remained significant after correction for multiple comparisons), with word frequency and age as additional predictors. A significant group \u00d7 frequency interaction was found: for nouns, the word frequency effect was stronger in the BiRuKz group. For verbs, a significant group \u00d7 age interaction was found: accuracy increased with age in the monolingual and MultiMix groups but not in the two bilingual groups. Beyond accuracy, the groups differed in their non-target response profiles in verb naming but not in noun naming. For verbs, bilingual and multilingual children produced a lower proportion of semantic substitutions and a higher proportion of morpho-phonological approximations than monolinguals, and in the two bilingual groups a larger proportion of non-target responses consisted of refusals (\u201cI don\u2019t know\u201d). The findings suggest that multilingual experience is associated with the composition of non-target responses, particularly in verb naming, rather than only with overall accuracy.",
+   "authors": [
+    "Aliya Zhakupova",
+    "Bella Gazdiyeva",
+    "\u0418.\u041c. \u0410\u0431\u0438\u0448\u0435\u0432\u0430",
+    "Iliyas Alimzhanov",
+    "Anastassia Zabrodskaja"
+   ],
+   "date": "2026-12-29",
+   "venue": "Languages",
+   "url": "https://doi.org/10.3390/languages0004601075",
+   "doi": "10.3390/languages0004601075",
+   "arxiv_id": "",
+   "pdf": "https://www.mdpi.com/2226-471X/12/1/4/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "correction",
+    "multilingual"
+   ],
+   "summary": "Under conditions of multilingual development, distributed language input creates an inherent asymmetry: conceptual knowledge is assumed to develop across languages, whereas access to specific lexical forms may remain uneven. The present study compared noun and verb naming accuracy, as well as the distribution of non-target response types (semantic substitutions, morpho-phonological approximations, lexical innovations, unrelated responses and refusals), among 96 children aged 5\u201310: monolingual Russian speakers and three groups of Kazakhstani children with different bilingual and multilingual \u2026",
+   "why": "Touches on multilingual, multilingual safety.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Multimodal digital biomarker for asthma: complementary roles of vocal, clinical and demographic factors",
+   "abstract": "Asthma affects over 260 million people worldwide, yet diagnosis remains dependent on spirometry and specialist assessment, limiting accessibility in primary care and low-resource settings. Vocal biomarkers offer a promising non-invasive alternative, but prior studies have largely focused on acoustic features without integrating clinical context. We present a multimodal Mixture-of-Experts framework for asthma identification that adaptively combines acoustic embeddings from sustained vowel phonation and reading passage tasks with structured clinical and demographic data. The model was evaluated on a matched cohort of 1218 self-reported asthma cases and healthy controls from the Colive Voice study. The multimodal model achieved an AUROC of 0.83 and Brier score of 0.18, outperforming unimodal approaches. Exploratory analysis of the gating mechanism in asthma cases showed that greater respiratory symptom burden was associated with increased weighting of reading-passage modality and reduced weighting of sustained-vowel phonation modality. These findings support the feasibility of voice-based identification of self-reported asthma; however, independent prospective validation remains necessary before clinical use.",
+   "authors": [
+    "Vladimir Despotovi\u0107",
+    "Milena Despotovi\u0107",
+    "Abir Elb\u00e9ji",
+    "Petr V. Nazarov",
+    "Guy Fagherazzi"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03465-w",
+   "doi": "10.1038/s41746-026-03465-w",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03465-w_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 36.0,
+   "matched": [
+    "clinical",
+    "low-resource",
+    "voice"
+   ],
+   "summary": "Asthma affects over 260 million people worldwide, yet diagnosis remains dependent on spirometry and specialist assessment, limiting accessibility in primary care and low-resource settings. We present a multimodal Mixture-of-Experts framework for asthma identification that adaptively combines acoustic embeddings from sustained vowel phonation and reading passage tasks with structured clinical and demographic data.",
+   "why": "Touches on voice/speech, multilingual, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Adolescent pregnancy in rural Indigenous communities in Guatemala: a qualitative study",
+   "abstract": "Introduction: In Guatemala, Indigenous adolescents experience heightened vulnerability to sexual and reproductive health and rights (SRHR). Alta Verapaz is one of the departments with the highest number of adolescent pregnancies (APs) nationwide. This study explored perceptions of AP to inform contextually and culturally responsive adolescent SRHR prevention, policies, and strategies. Materials and methods: An exploratory descriptive study, incorporating elements of participatory action research and guided by the Two-Eyed Seeing principles, was conducted. Sixty-eight participants, including adolescents, community members, and stakeholders, were recruited through purposive and snowball sampling using in-person interactions and email. Data were collected through focus group discussions and semi-structured interviews, analyzed using a reflexive thematic approach, and synthesized using the socio-ecological model. Recruitment challenges may have limited the inclusion of pregnant and parenting adolescents; purposive sampling and the context-specific setting also limit transferability. Results: Participants described AP as shaped by interconnected individual, interpersonal, community, institutional, and policy factors. Poverty, restrictive traditional gender norms, early unions, stigma, age- and gender-based power imbalances, and sexual violence constrained adolescents\u2019 SRHR. Participants also described school disruption, silence around abortion, and mental health concerns following pregnancy. At the institutional and policy levels, fragmented multisectoral coordination, barriers within the justice system, and weak institutional responses were perceived as constraining prevention and support. The economic burden of AP on the state further shaped institutional responses. Conclusions: The findings underscore the need for coordinated, multilevel responses that center adolescents\u2019 lived experiences and address the social, cultural, institutional, and structural conditions shaping their reproductive trajectories.",
+   "authors": [
+    "Diana Carolina Chaparro Buitrago",
+    "Olive Wahoush",
+    "Andrea Baumann"
+   ],
+   "date": "2026-12-29",
+   "venue": "Academia Global and Public Health",
+   "url": "https://doi.org/10.20935/acadphealth8743",
+   "doi": "10.20935/acadphealth8743",
+   "arxiv_id": "",
+   "pdf": "https://www.academia.edu/3071-0324/2/4/10.20935/AcadPHealth8743.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "abortion",
+    "cultural",
+    "culturally",
+    "mental health",
+    "participatory",
+    "reproductive health",
+    "sexual and reproductive",
+    "sexual violence",
+    "stigma"
+   ],
+   "summary": "In Guatemala, Indigenous adolescents experience heightened vulnerability to sexual and reproductive health and rights (SRHR).",
+   "why": "Touches on human/stakeholder eval, health, SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Geometry supports aligned language representations for speaking and listening in hippocampal neurons",
+   "abstract": "Internal representations of word meaning support both language understanding in listening and word generation in speaking. This dual requirement necessitates abstract, modality-independent linguistic representations. Building on work identifying it as a hub for relational mapping, we hypothesized that the hippocampus instantiates such representations. We tested this hypothesis by examining conversational speech alongside temporally aligned hippocampal spiking activity. We found that hippocampal neurons encode meanings of spoken and heard words and that neuronal populations use isomorphic geometric embeddings for both, thereby instantiating an abstract cross-speaker linguistic representations. Although geometry was preserved across speakers, it rotated systematically in a speaker-dependent manner. This pattern of shared structure and systematic variation enables binding between semantic representations and speaker identity while preserving the capacity for generalization. Degree of rotation varied systematically across semantic categories, with function and action words least rotated and numbers and names most rotated. Together, these findings show how the hippocampus serves as a repository for abstract cross-speaker meaning in conversational speech.",
+   "authors": [
+    "Ana G. Chavez",
+    "Xinyuan Yan",
+    "Tarana Nigam",
+    "Melissa C. Franch",
+    "Elizabeth A. Mickiewicz",
+    "Will Baltazar",
+    "James L. Belanger",
+    "Davin Devara",
+    "Maya Etta",
+    "Thomas A. Hamre",
+    "Taha S. Ismail",
+    "Brad Joiner",
+    "Yoon Kim",
+    "Abhinav Kona",
+    "Kasra A. Mansourian",
+    "Amy Nangia",
+    "Molly Pluenneke",
+    "Sarah S. Soubra",
+    "Thara Venkateswaran",
+    "Karthik Venkudusamy",
+    "Assia Chericoni",
+    "Katherine E. Kabotyanski",
+    "Hanlin Zhu",
+    "Raissa K. Mathura",
+    "Vaishnav Krishnan",
+    "Alica M. Goldman",
+    "Lu Lin",
+    "Kalman A. Katlowitz",
+    "Danika Lea Paulo",
+    "Nisha Giridharan",
+    "Mohammed A. Hasen",
+    "Eleonora Bartoli",
+    "Nicole R. Provenza",
+    "Andrew J. Watrous",
+    "Kresimir Josic",
+    "Sameer Anil Sheth",
+    "Benjamin Yost Hayden"
+   ],
+   "date": "2026-12-30",
+   "venue": "Nature Communications",
+   "url": "https://doi.org/10.1038/s41467-026-79792-z",
+   "doi": "10.1038/s41467-026-79792-z",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41467-026-79792-z_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "internal representations",
+    "neurons",
+    "speech",
+    "spoken"
+   ],
+   "summary": "Internal representations of word meaning support both language understanding in listening and word generation in speaking.",
+   "why": "Touches on voice/speech, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+   "abstract": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. This study presents a mathematically grounded deep-learning framework for the four-class classification of brain MRI scans; glioma, meningioma, pituitary tumor, and non-tumorous images, built upon convolutional neural network (CNN) feature learning with two-phase transfer learning. Beyond standard empirical pipelines, we formalize channel-wise intensity normalization, anatomically constrained affine transformations, a two-phase differential learning-rate optimization schedule, a cost-sensitive confusion-aware regularized loss function, a Fisher-style latent representation separability index (J_\"sep\" ), and a Bayes risk-calibrated clinical decision rule. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. Learning-curve diagnostics verify that the model generalizes without memorization, while confusion-matrix analysis identifies the specific class pairs driving residual misclassification. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, strongest sensitivity on pituitary tumors (98.0% recall), and residual confusion concentrated between morphologically overlapping glioma and meningioma lesions. These results demonstrate that clinical MRI classifiers require coupling formal mathematical rigor in optimization and representation geometry with holistic, class-wise diagnostic evaluation.",
+   "authors": [
+    "Bilal Ahmad",
+    "Moeen Sandhub",
+    "Muhammad Awais"
+   ],
+   "date": "2026-12-28",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.46926",
+   "doi": "10.48550/arxiv.2612.46926",
+   "arxiv_id": "",
+   "pdf": "https://arxiv.org/pdf/2612.46926",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluating",
+    "evaluation",
+    "sensitive",
+    "test set"
+   ],
+   "summary": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, \u2026",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Psychology, Mental Well-Being and Public Health: Translating Depth-Psychological Questions and Culturally Informed Perspectives into Measurable Mental Health Service Quality and Safety",
+   "abstract": "Mental health services are increasingly judged by whether they are safe, effective, person-centred, timely and equitable. Routine quality measurement, however, tends to capture symptoms and service activity while overlooking how patients interpret distress, what gives their lives meaning, and how culture and spirituality shape help-seeking and disclosure. This commentary argues that the enduring value of Freudian and Jungian depth psychology for health-care quality lies not in its treatment claims, which have limited empirical support, but in the questions it raises about concealed motives, self-presentation, identity and meaning. These questions can be translated into testable constructs and measurable service indicators. We distinguish historical concepts from contemporary mechanisms and state the evidence status of each. We consider selected Qur\u2019anic concepts (sak\u012bnah, \u1e63abr, shukr and tawakkul) as culturally meaningful frameworks, not as psychological equivalents or substitutes for evidence-based care. We then propose a quality and safety framework linking six service domains to practical interventions and example outcome measures, discuss implementation hazards, and outline a prioritized research agenda. Our central message is that culturally informed, person-centred mental health care should be operationalized, measured and tested rather than assumed to be beneficial.",
+   "authors": [
+    "Mohammad Tayab"
+   ],
+   "date": "2026-12-30",
+   "venue": "",
+   "url": "https://doi.org/10.84210/jhqs-26000104",
+   "doi": "10.84210/jhqs-26000104",
+   "arxiv_id": "",
+   "pdf": "https://doi.org/10.84210/jhqs-26000104",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 35.0,
+   "matched": [
+    "culturally",
+    "mental health",
+    "public health",
+    "safety"
+   ],
+   "summary": "Mental health services are increasingly judged by whether they are safe, effective, person-centred, timely and equitable.",
+   "why": "Touches on health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Deterministic Token-Boundary Character-Offset Alignment for Multilingual LLM Extraction via Bit-Parallel Pre-Filtering",
+   "abstract": "Zero-unsafe Rust core (v0.3.0, Apache-2.0) with PyO3 ABI3 bindings and CLI for deterministic token-boundary character-offset alignment in multilingual LLM extraction. Combines Unicode scalar offsets, Arabic orthographic folding, FNV-1a inverted indexing, and two-stage bit-parallel filtering (64K-bit Ukkonen + 512-bit pigeonhole). Reports both v0.3.0 synthetic benchmarks (153.8x vs google/langextract 1.7.2, 1.23x vs indexed Python difflib) and N=30 diverse multilingual + adversarial no-match evaluations.",
+   "authors": [
+    "Ahmed Mustafa"
+   ],
+   "date": "2026-12-30",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25780869",
+   "doi": "10.5281/zenodo.25780869",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "multilingual"
+   ],
+   "summary": "Zero-unsafe Rust core (v0.3.0, Apache-2.0) with PyO3 ABI3 bindings and CLI for deterministic token-boundary character-offset alignment in multilingual LLM extraction.",
+   "why": "Touches on multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "LexiPulse: A Hybrid Transformer -LLM Framework for Multilingual Legal Complaint Emotion and Urgency Classification with Explainable Routing",
+   "abstract": "Organisations that receive legal and consumer complaints in bulk still triage most by reading them in arrival order, delaying urgent cases and disadvantaging regional-language complaints. This paper presents LexiPulse, a web-based system that classifies each complaint by emotion, urgency and category and routes it to the relevant department. A complaint in any language passes through language identification and a tiered translation fallback chain (NLLB-200, a local LLM, labelled passthrough), then a fine-tuned multilingual transformer (distilbert-base-multilingual-cased, used in place of XLM-RoBERTa, infeasible on our CPU-only hardware) and a few-shot LLM (Llama 3.2, 3B) that also writes a short explanation. A composite 0-100 urgency score drives threshold-based escalation. On a 65-item held-out fold and an independent 50-item set, the few-shot LLM gives the strongest urgency agreement (quadratic weighted kappa 0.909 and 0.781), while the fine-tuned transformer (category macro-F1 0.282-0.303) does not outperform a TF-IDF+Naive Bayes baseline (0.301-0.307), a result we report as measured rather than adjusted to expectations.",
+   "authors": [
+    "R. Swarna Teja",
+    "K. Subba Reddy",
+    "P. Saket Tanav",
+    "R. Praveen",
+    "S. Paul Jonathan"
+   ],
+   "date": "2026-12-29",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25750160",
+   "doi": "10.5281/zenodo.25750160",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25750161/files/lexipulse-a-hybrid-transformer-llm-framework-for-multilingual-legal-complaint-emotion-and-urgency-cl-IJERTV15IS121287.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "multilingual"
+   ],
+   "summary": "Organisations that receive legal and consumer complaints in bulk still triage most by reading them in arrival order, delaying urgent cases and disadvantaging regional-language complaints. On a 65-item held-out fold and an independent 50-item set, the few-shot LLM gives the strongest urgency agreement (quadratic weighted kappa 0.909 and 0.781), while the fine-tuned transformer (category macro-F1 0.282-0.303) does not outperform a TF-IDF+Naive Bayes baseline (0.301-0.307), a result we report as measured rather than adjusted to expectations.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Teaching in multilingual classrooms: a metaphor analysis of Czech pedagogical materials for teachers",
+   "abstract": "This study examines how multilingual education is conceptualised through metaphor in Czech methodological and instructional materials for teachers working with pupils who learn Czech as an additional language. Drawing on Conceptual Metaphor Theory and Critical Metaphor Analysis, it analyses metaphorical instances identified in nine pedagogical materials. The findings reveal distinct patterns across four target domains: language, language acquisition, teaching multilingual learners, and the teacher. Language is predominantly represented as a barrier to communication and participation, while language acquisition is conceptualised as a gradual and cumulative process. Metaphors of teaching foreground guidance, flexibility, and adaptation to learners\u2019 needs, whereas representations of the teacher emphasise instructional guidance, resource coordination, and emotional support. These patterns reflect the coexistence of different orientations towards multilingual education, combining an emphasis on learners\u2019 participation with an acknowledgement of the challenges associated with limited proficiency in the language of schooling. The study extends metaphor research in language teacher education by examining conceptual frameworks embedded in professional pedagogical materials, providing insight into pedagogical assumptions underlying representations of linguistic diversity.",
+   "authors": [
+    "Ekaterina Rycheva"
+   ],
+   "date": "2026-12-29",
+   "venue": "Cogent Education",
+   "url": "https://doi.org/10.1080/2331186x.2026.2772189",
+   "doi": "10.1080/2331186x.2026.2772189",
+   "arxiv_id": "",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2772189?needAccess=true",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "multilingual"
+   ],
+   "summary": "This study examines how multilingual education is conceptualised through metaphor in Czech methodological and instructional materials for teachers working with pupils who learn Czech as an additional language.",
+   "why": "Touches on multilingual.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Closer Than Ever: Integrating a Lightweight Associative Memory Engine into an LLM's Sparse Layers Yields Unexpected Native Long-Term Memory",
+   "abstract": "Contemporary large language models (LLMs) treat long-term memory as an ever-widening whiteboard: extending context windows to 1M+ tokens, or bolting on dense vector RAG and LLM-summarized memory middleware. In this two-act technical report, we present both an upgraded discrete biomimetic memory kernel and its native architectural fusion inside an open multimodal Transformer\u2014without embeddings, without vector databases, without KV-cache splicing, and without prompt memory injection. Act I (Funes V1.2): We refine our 2,204-line pure-Python, zero-dependency, zero-GPU Hebbian associative engine (~18.6 MB RAM) with Chinese single-character entity tokenization and proximity-weighted synaptic reinforcement, enabling emergent cross-lexical recall alongside offline zero-GPU common-sense pretraining and millisecond online updates. On the full 500-question ICLR 2025 LongMemEval-S benchmark (~57.5M raw tokens across 500 x 115K haystacks), Funes V1.2 runs entirely on a consumer laptop CPU in 176.4 s at zero write cost, achieving 99.60% Any-Session and 95.60% Full-Session recall (13.0\u201319.1 ms/query). End-to-end under strict blind grading across all 500 questions, Funes V1.2 reaches 90.20% (451/500) with Gemini Helium (Low) (including 100.0% on knowledge-update and 100.0% on abstention) and 86.20% (431/500) with DeepSeek-V4.1-Flash (Low) in 49.5 s\u2014compressing 57.5M raw tokens to 2,911,074 total tokens (95.1% input reduction) for \u00a53.11 RMB (~0.43 USD). Act II (Funes-Cortex / Savage-Daughter): Exploiting Gemma 4 E2B's native partial_rotary_factor = 0.25 (a 75% content-addressed NoPE subspace across its 7 global attention layers), we mount a 4.39M-parameter (8.41 MB) zero-RoPE parallel HippocampalCrossAttention bus directly alongside frozen cortical layers while keeping the 5B backbone and Vision/Audio towers 100% intact. Trained for 80 contrastive steps (2m 45s on laptop CPU) on 160 synthetic Chinese sentences, Funes-Cortex exhibits strong zero-shot cross-lingual transfer to 500Q English LongMemEval-S and outperforms same-backbone Prompt-RAG by +12.0% on Personal Core 3. Adding a 0.05 ms adaptive dual-process router and chronological slow-thinking (v0.5b) achieves 36.0%\u201338.0% (18\u201319/50) on the 50Q stratified slice\u201490%\u201395% of full Prompt-RAG with zero prompt memory tokens\u2014while tripling Prompt-RAG accuracy on multi-session aggregation (3/9 vs. 1/9). We also document three forensic empirical laws discovered on a single laptop CPU (Shortcut Collapse, Bus Signal-to-Noise Conservation, and the 2026 Distractor Slot-Bias Bug) and outline our roadmap toward a theoretically infinite-context AI. Note: Both the primary English edition (Closer_Than_Ever_v1.0_EN.pdf) and the full English-Chinese bilingual edition (Closer_Than_Ever_v1.0_Bilingual.pdf) are included.",
+   "authors": [
+    "Sherris (\u827e\u6d69\u5586) Isalah"
+   ],
+   "date": "2026-12-29",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25749329",
+   "doi": "10.5281/zenodo.25749329",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25749330/files/Closer_Than_Ever_v1.0_Bilingual.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "audio",
+    "benchmark",
+    "bias",
+    "cross-lingual",
+    "subspace",
+    "tokenization"
+   ],
+   "summary": "Contemporary large language models (LLMs) treat long-term memory as an ever-widening whiteboard: extending context windows to 1M+ tokens, or bolting on dense vector RAG and LLM-summarized memory middleware. In this two-act technical report, we present both an upgraded discrete biomimetic memory kernel and its native architectural fusion inside an open multimodal Transformer\u2014without embeddings, without vector databases, without KV-cache splicing, and without prompt memory injection. On the full 500-question ICLR 2025 LongMemEval-S benchmark (~57.5M raw tokens across 500 x 115K haystacks), \u2026",
+   "why": "Touches on voice/speech, multilingual, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Clinical Translation of Three-Dimensional Printing in Otolaryngology\u2013Head and Neck Surgery and Ophthalmology Evidence, Barriers, and Opportunities for Resource-Limited Settings a Critical Narrative Review",
+   "abstract": "Background: Three-dimensional (3D) printing, or additive manufacturing, converts digital models into physical objects and is increasingly used in otolaryngology\u2013head and neck surgery and ophthalmology. Applications include anatomical visualization, simulation, patient-specific guides, implants, and tissue-engineering constructs. The clinical value of these applications varies substantially according to intended use, technical workflow, and risk profile. Objective: To critically discuss the clinical translation of 3D printing in otolaryngology\u2013head and neck surgery and ophthalmology, with emphasis on evidence maturity, implementation, and opportunities in resource-limited settings. Methods: This article is a critical narrative review of published literature on 3D printing in otology, rhinology, skull-base surgery, laryngology, pediatric airway surgery, head and neck reconstruction, ophthalmology, education, and bioprinting. Search concepts combined three-dimensional printing/additive manufacturing with otolaryngology, temporal bone, mastoidectomy, rhinology, skull base, airway, head and neck reconstruction, ophthalmology, orbit, orbital fracture, ocular prosthesis, bioprinting, cost, and low-resource settings. English-language human studies and relevant technical or regulatory sources were considered. Original clinical, educational, and feasibility studies were prioritized for the evidence table; reviews were used for context. This was a narrative, not a systematic review and does not claim protocol registration, PRISMA selection, formal risk-of-bias assessment, or quantitative synthesis. Results: Patient-specific models can improve anatomical understanding, communication, procedural rehearsal, and some planning tasks. Educational models are most commonly reported, but evidence for improved patient-level outcomes remains heterogeneous and often limited to small series or case reports. Implantable constructs and bioprinting require substantially more engineering control, manufacturing oversight, and regulatory validation than nonclinical models. In ophthalmology, 3D printing has also been applied to orbital models, ocular prostheses, surgical training, and experimental tissue-engineering approaches. Evidence is strongest for anatomical visualization and simulation, particularly temporal-bone training, and is emerging for selected orbital reconstruction and ocular prosthesis workflows. Ophthalmic original studies include small case series and retrospective comparisons; a pilot ocular-prosthesis study included only three patients with four-week clinical follow-up. Low-cost studies report material costs of approximately US$1.50\u201310 per temporal-bone model and US$2 per orbital model, but these figures exclude or incompletely capture staff time, equipment depreciation, maintenance, software, quality systems, and regulatory costs. Evidence for improved patient-level outcomes remains indication-specific and heterogeneous. Conclusion: 3D printing should be viewed as a complementary technology whose value depends on a defined clinical question, imaging and segmentation quality, material selection, quality assurance, and outcome evaluation. Low-cost local fabrication may be feasible for education and visualization, but clinical use must be governed by risk-appropriate validation and patient-safety standards.",
+   "authors": [
+    "Aws Adel Jasim AL HUSSONA",
+    "Sana Abdalaziz Alasadi",
+    "Shahad Adil Algazaaree",
+    "Meena Adel AL HUSSONA"
+   ],
+   "date": "2026-12-30",
+   "venue": "International journal of research and scientific innovation",
+   "url": "https://doi.org/10.51244/ijrsi.2026.1312000278",
+   "doi": "10.51244/ijrsi.2026.1312000278",
+   "arxiv_id": "",
+   "pdf": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss12-pg3776-3789-202612_pdf.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 34.0,
+   "matched": [
+    "bias",
+    "clinical",
+    "evaluation",
+    "low-resource",
+    "patient",
+    "safety"
+   ],
+   "summary": "Three-dimensional (3D) printing, or additive manufacturing, converts digital models into physical objects and is increasingly used in otolaryngology\u2013head and neck surgery and ophthalmology.",
+   "why": "Touches on multilingual, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Large language model generated patient education materials for antiseizure medications: A blinded cross-sectional comparison of readability, quality, safety-warning coverage and temporal consistency",
+   "abstract": "Background Patients increasingly use large language models (LLMs) for medication information, but the adequacy and stability of their antiseizure medication education are unclear. Objective To compare readability, quality, safety-warning coverage and temporal consistency of LLM-generated and curated antiseizure medication education. Methods In this cross-sectional study, ChatGPT and DeepSeek generated education for six antiseizure medications from a standardised prompt (A: eight questions; fifth-grade reading level; three to four sentences per answer) and, at the final timepoint, two variants (B: no length limit; C: B plus a safety instruction), compared with Lexicomp and Drugs.com. Three blinded reviewers scored 24 drug\u2013source pairs using modified PEMAT-P and DISCERN, a 31-item drug-specific safety-warning checklist and seven readability indices. Temporal consistency was assessed across five generations over 246 days with a five-domain rubric. Results Understandability ( p = 0.014) and actionability ( p = 0.004) differed across sources, but no adjusted pairwise comparison was significant. DISCERN did not differ ( p = 0.078). Safety-warning coverage was 74.2% for Lexicomp, 71.0% for Drugs.com, 53.2% for ChatGPT and 48.4% for DeepSeek ( p = 0.004); both models omitted risk modifiers. Rubric scores showed no detectable change (ChatGPT p = 0.067; DeepSeek p = 0.058). Explicit safety prompting raised LLM coverage to 74\u201384% but more than doubled length. Conclusions Under a length- and reading-level-constrained prompt, freely accessible LLMs produced readable education but covered only about half of drug-specific safety warnings; explicit safety prompting narrowed this gap at the cost of length. Usability scores did not predict safety completeness; pharmacist review is needed before patient use.",
+   "authors": [
+    "Maazuddin Mohammed",
+    "Mohammed Amer Khan",
+    "Syeda Bushra Fatima",
+    "Krishana Kumar Sharma",
+    "Biplab Pal"
+   ],
+   "date": "2026-12-30",
+   "venue": "Exploratory Research in Clinical and Social Pharmacy",
+   "url": "https://doi.org/10.1016/j.rcsop.2026.100896",
+   "doi": "10.1016/j.rcsop.2026.100896",
+   "arxiv_id": "",
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S2667276626001940/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 33.0,
+   "matched": [
+    "patient",
+    "rubric",
+    "safety"
+   ],
+   "summary": "Patients increasingly use large language models (LLMs) for medication information, but the adequacy and stability of their antiseizure medication education are unclear.",
+   "why": "Touches on health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "User perception of AI-generated visual symbols in reproductive health education: Human-computer interaction evidence from China",
+   "abstract": "This study examines user perception of AI-generated visual symbols in reproductive health education from a Human-Computer Interaction (HCI) perspective within the Chinese context. As AI-generated visuals become increasingly common in digital health communication, understanding how users perceive their clarity, usefulness, trustworthiness, cultural appropriateness, and emotional comfort is essential. The study adopted a quantitative cross-sectional survey design involving Chinese university students and young adults aged 18-30 years. Data were collected through a structured questionnaire measuring perceptions of AI-generated reproductive health visuals, HCI-related factors, and behavioral intention. The findings indicate that users generally perceived AI-generated visual symbols as clear, useful, and visually engaging. However, trust in AI-generated content and emotional comfort remained moderate, reflecting concerns about credibility and cultural sensitivity in reproductive health communication. The results further show that perceived clarity, usability, trust, and emotional comfort significantly influenced users' intention to engage with AI-generated visual health materials. The study concludes that AI-generated visual symbols have strong potential to support reproductive health education in China, but their effectiveness depends on culturally sensitive design, transparent validation, and human oversight. This research contributes to AI-based health communication, visual education, and HCI literature by highlighting the importance of user-centered and context-aware design.",
+   "authors": [
+    "Yao Yichen",
+    "Abd Jamil"
+   ],
+   "date": "2026-12-31",
+   "venue": "African Journal of Reproductive Health",
+   "url": "https://doi.org/10.29063/ajrh2026/v30i23.8",
+   "doi": "10.29063/ajrh2026/v30i23.8",
+   "arxiv_id": "",
+   "pdf": "https://www.ajrh.info/index.php/ajrh/article/download/7527/3089",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "cultural",
+    "culturally",
+    "reproductive health",
+    "sensitive"
+   ],
+   "summary": "This study examines user perception of AI-generated visual symbols in reproductive health education from a Human-Computer Interaction (HCI) perspective within the Chinese context.",
+   "why": "Touches on health, Indic/code-mixed, SRH/IPV.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Language-Dependent Artificial Intelligence in Adult Delirium Care: A Scoping Review",
+   "abstract": "Background: Artificial intelligence (AI) approaches increasingly use clinical text, speech, verbal responses, and large language models to support delirium care. Their performance may depend on language, linguistic variation, and access to language-concordant care. The extent to which delirium AI research considers linguistic diversity remains unclear. Objective: To characterize how language-dependent AI approaches are used in adult delirium care and how these approaches account for linguistic diversity. Methods: PubMed/MEDLINE was searched on September 1, 2026, for peer-reviewed original research on language-dependent AI for adult delirium prediction, detection, diagnosis, monitoring, management, or prognosis. Data were charted for study characteristics, AI approach, language modality, and dimensions of linguistic diversity. Results: Of 80 records identified, 31 underwent full-text assessment and 26 publications were included. Detection, diagnosis, or retrospective identification was the most common application (19/26, 73.1%). Sixteen publications (61.5%) did not report or evaluate patient linguistic diversity. Five (19.2%) evaluated an approach in a single named non-English language, three (11.5%) recognized a linguistic issue without evaluating it, one (3.8%) supported English and Chinese without reporting performance separately by language, and one (3.8%) required English fluency. No included publication compared model performance across languages using language-stratified results. Conclusions: Language-dependent AI has been applied across adult delirium care, but evidence on performance across languages remains limited. Explicit reporting of language characteristics and evaluation across linguistically diverse populations are needed to establish where these tools can be used reliably.",
+   "authors": [
+    "Anais Kolesnikov",
+    "Vishnu Mohan"
+   ],
+   "date": "2026-12-30",
+   "venue": "The Pacific Northwest Journal of Surgery",
+   "url": "https://doi.org/10.70422/612sq368",
+   "doi": "10.70422/612sq368",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 32.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "evaluation",
+    "non-english",
+    "patient",
+    "speech"
+   ],
+   "summary": "Artificial intelligence (AI) approaches increasingly use clinical text, speech, verbal responses, and large language models to support delirium care.",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+   "abstract": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. Evaluating seven ALMs across two interaction formats, we uncover a discrepancy between conventional evaluation metrics and successful correction. All seven models improve their reference edit matching rates under joint processing, yet two repair fewer sentences. To explain this discrepancy, we propose Verdict-Span-Replacement (VSR), a framework that decomposes corrective feedback into error detection, span selection, and replacement generation. Our causal interventions reveal that increasing a model's tendency to report errors does not necessarily improve correction, whereas expanding the selected span increases repair success by a factor of 3.4 on a targeted set of failed edits. Building on these insights, we develop ReEdit, a selective revision strategy that improves sentence repair without increasing false alarms in our controlled evaluation. Our findings provide a framework for diagnosing and improving the reliability of ALMs in language tutoring.",
+   "authors": [
+    "Yanzhang Wang",
+    "Junchi Yao",
+    "Yi Xu",
+    "Lijie Hu"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48413",
+   "doi": "",
+   "arxiv_id": "2612.48413",
+   "pdf": "https://arxiv.org/pdf/2612.48413",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 31.0,
+   "matched": [
+    "audio",
+    "benchmark",
+    "correction",
+    "evaluating",
+    "evaluation",
+    "spoken"
+   ],
+   "summary": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. To explain this discrepancy, we propose Verdict-Span-Replacement (VSR), a framework that decomposes corrective feedback into error detection, span selection, and replacement generation.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents with memory-augmented configurations",
+   "abstract": "Healthcare data exchange increasingly relies on HL7 FHIR, but FHIR\u2019s implementation complexity creates barriers for clinical workflows. Large language model (LLM) agents could bridge this gap by translating natural language requests into structured FHIR operations, yet their reliability remains unproven. We present FHIR-AgentEval, an extensible evaluation sandbox comprising 43 modular tasks for benchmarking LLM agents on realistic appointment management and genetic testing workflows. Each task executes against a resettable FHIR server with custom deterministic validation of both agent responses and resulting server state. We run an ablation study of five agent configurations, varying access to an on-demand FHIR R4 specifications server and long-term memory trained with or without specification grounding. Across four experimental settings, memory consistently improves task success and reduces strategic failures such as incorrect tool selection and resource-type confusion. On held-out tasks, the best memory configuration improves success by 9.1% over baseline, offering a potential pathway toward more robust clinical deployment.",
+   "authors": [
+    "Youssef Mokssit",
+    "Kamalakkannan Ravi",
+    "Mengshu Nie",
+    "J. Kim",
+    "Cong Liu"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03348-0",
+   "doi": "10.1038/s41746-026-03348-0",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03348-0_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "ablation",
+    "benchmarking",
+    "clinical",
+    "evaluation",
+    "healthcare"
+   ],
+   "summary": "Healthcare data exchange increasingly relies on HL7 FHIR, but FHIR\u2019s implementation complexity creates barriers for clinical workflows. We present FHIR-AgentEval, an extensible evaluation sandbox comprising 43 modular tasks for benchmarking LLM agents on realistic appointment management and genetic testing workflows.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "\u201cIt\u2019s a bit outside one\u2019s comfort zone\u201d - speech-language pathologists\u2019 experiences of working with people with aphasia and mental ill-health",
+   "abstract": "Background International research indicates that people with aphasia experience inadequate support for mental health. Aims We aimed to explore Swedish speech-language pathologists\u2019 (SLP) experiences of mental ill-health in patients with aphasia and their views on the management of mental ill-health within Swedish stroke rehabilitation. Methods & Procedures Through a purposive sampling procedure, ten SLPs with 2,5 - 26 years of clinical experience with patients with aphasia and from various clinical contexts and different geographical locations within stroke rehabilitation were recruited. They participated in individual, semi-structured interviews, which were analysed using inductive qualitative content analysis following Graneheim and Lundman. Outcomes & Results The analysis resulted in two domains (The patient and The healthcare) with four categories each. The SLPs frequently encountered mental ill-health among patients with aphasia and described challenges in distinguishing expected emotional reactions from more severe mental ill-health. They felt confident facilitating conversations about mental health using strategies for communicative support but lacked confidence in managing mental ill-health. Conversely, mental health professionals were perceived to lack training in communicating with patients with aphasia. Participants emphasised the importance of multidisciplinary collaboration and expressed concern about limited long-term support following discharge from rehabilitation. Conclusion The findings support previous reports on the challenges of addressing mental ill-health in patients with aphasia. They suggest that patients with aphasia and mental ill-health may fall into a gap between expertise in communication and expertise in mental health, highlighting a need for education and structured multidisciplinary collaboration, and accessible long-term support for mental health, both within and beyond healthcare services.",
+   "authors": [
+    "Camilla Olsson",
+    "Anton Dalstr\u00f6m",
+    "Ellika Schalling"
+   ],
+   "date": "2026-12-28",
+   "venue": "Aphasiology",
+   "url": "https://doi.org/10.1080/02687038.2026.2784131",
+   "doi": "10.1080/02687038.2026.2784131",
+   "arxiv_id": "",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02687038.2026.2784131?needAccess=true",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "clinical",
+    "healthcare",
+    "mental health",
+    "patient",
+    "speech"
+   ],
+   "summary": "International research indicates that people with aphasia experience inadequate support for mental health.",
+   "why": "Touches on voice/speech, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+   "abstract": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten. We propose ToNiC (Tone-Noise Correction), a forward loss correction applied to the tonal tier of a CTC recogniser, whose noise channel is estimated before training from repeated transcriptions with a directional estimator and kept fixed, without clean labels or the true noise rate. On JML-fon-speech-v1 (speaker-disjoint splits, 40 fine-tuning runs of three self-supervised encoders, paired speaker-level bootstrap), we combine the released labels with controlled omissions of 10-30% of high tones. Before any training, the estimator recovers the omission rate within 10%. At 30% omission, ToNiC lowers the tone error rate by 1.68 and 0.66 points in two noise realisations, restores the share of high tones written from 84-89% to 98%, and comes within 0.25 points of the true channel; revised during training, it matches or exceeds the true channel (-1.95 and -1.06 points). A rate wrong by a factor of two still keeps 75% of the gain of the true channel. A channel learned jointly with the model under the usual least-noise penalty collapses to the identity, which we explain by non-identifiability; symmetric estimates, label smoothing and generalised cross-entropy leave the under-marking in place. On the released labels, whose noise is about 2%, no correction is needed, and the high-tone ratio of a baseline signals when it is. Code, run logs and a tone-aware XLS-R recogniser are publicly released.",
+   "authors": [
+    "Mika\u00ebl A. Mousse"
+   ],
+   "date": "2026-12-29",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.46020",
+   "doi": "10.48550/arxiv.2612.46020",
+   "arxiv_id": "",
+   "pdf": "https://arxiv.org/pdf/2612.46020",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "annotation",
+    "correction",
+    "speech"
+   ],
+   "summary": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten. We propose ToNiC (Tone-Noise Correction), a forward loss correction applied to the tonal tier of a CTC recogniser, whose noise channel is estimated before training from repeated transcriptions with a directional estimator and kept fixed, without clean labels or the true noise rate.",
+   "why": "Touches on voice/speech.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "In-Situ Simulation for Evaluating New Clinical Spaces: A Comprehensive Framework for Readiness Assessment",
+   "abstract": "Healthcare systems continually evolve, necessitating the creation of new clinical spaces to accommodate changes in care delivery. The transition from planning to operational readiness presents multifaceted challenges spanning simple space configurations to complex multimodal, multidisciplinary processes. Training interprofessional teams using established hospital processes while incorporating new workflows in novel clinical environments represents an extraordinarily complicated endeavor. Despite extensive planning, weaknesses, inefficiencies, and safety issues frequently persist and may only become apparent after patients arrive. In-situ simulation training has emerged as an evidence-based methodology for identifying latent safety threats and providing a systematic solution to develop, test, and refine new processes, workflows, and spaces prior to full operation. This comprehensive framework delineates the essential components of simulation program development, including curriculum planning, facilitator preparation, implementation strategies, and evaluation methodologies. By employing fully immersive, high-fidelity, in-situ simulation, healthcare organizations can optimize space readiness, enhance interprofessional team performance, and mitigate latent safety threats before clinical operations commence. The integration of this approach into standard healthcare delivery practices represents a significant advancement in patient safety and organizational learning.",
+   "authors": [
+    "Indunil Karunarathna",
+    "Asoka Karunarathna"
+   ],
+   "date": "2026-12-29",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25754565",
+   "doi": "10.5281/zenodo.25754565",
+   "arxiv_id": "",
+   "pdf": "https://zenodo.org/records/25754566/files/In-Situ%20Simulation%20for%20Evaluating%20New%20Clinical%20Spaces.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "clinical",
+    "evaluating",
+    "evaluation",
+    "healthcare",
+    "patient",
+    "safety"
+   ],
+   "summary": "Healthcare systems continually evolve, necessitating the creation of new clinical spaces to accommodate changes in care delivery.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Application of Artificial Intelligence for Oral Squamous Cell Carcinoma Management from Diagnosis to Functional Rehabilitation",
+   "abstract": "Oral squamous cell carcinoma (OSCC) remains challenging to manage because of delayed diagnosis, difficulties in assessing surgical margins and postoperative recurrence. This narrative review examines artificial intelligence (AI) across diagnosis, intraoperative margin assessment and postoperative management, considering its clinical roles, limitations and potential links between applications. Diagnostic studies analyse clinical intraoral photographs, salivary biomarkers, optical biosensor signals, radiological images and histopathological slides to support detection and pretreatment assessment. Intraoperatively, AI-assisted analysis of optical coherence tomography, hyperspectral imaging and Raman spectroscopy data may provide rapid information for tissue identification and local margin assessment. Postoperative applications include reconstructive and prosthetic planning, functional assessment, and recurrence and survival prediction. Anatomical modelling, functional measurements, and risk estimates may support planning and follow-up, but do not establish that AI-guided treatment or rehabilitation improves outcomes. The reviewed studies mainly address individual stages; none evaluated linked AI applications across the full OSCC care pathway. Moreover, small or selected datasets, heterogeneous evaluation methods, limited external and prospective validation, and interpretability and privacy concerns restrict clinical implementation. Rigorous validation within clinical workflows is needed to establish effects on decisions, oncological safety and functional outcomes.",
+   "authors": [
+    "Ruijun Song",
+    "Jing Huang",
+    "Xinyu Wang",
+    "Yuyang Qin",
+    "Xinzhe Gao",
+    "Jie Long"
+   ],
+   "date": "2026-12-28",
+   "venue": "Current Oncology",
+   "url": "https://doi.org/10.3390/curroncol0004666908",
+   "doi": "10.3390/curroncol0004666908",
+   "arxiv_id": "",
+   "pdf": "https://www.mdpi.com/1718-7729/34/1/14/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 31.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "interpretability",
+    "privacy",
+    "safety"
+   ],
+   "summary": "Oral squamous cell carcinoma (OSCC) remains challenging to manage because of delayed diagnosis, difficulties in assessing surgical margins and postoperative recurrence.",
+   "why": "Touches on benchmark/dataset, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+   "abstract": "Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. Models must understand spoken requests across diverse speakers, dialects, and acoustic conditions while adapting to different tool schemas, following context-dependent rules, and responding to execution feedback. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. T-Audio is fine-tuned from Qwen3-Omni-30B-A3B on 405k audio-text and text-only examples focused on Chinese-language voice interactions. Our training mixture combines opensource datasets, real-world user interactions, and synthetic examples derived from device specifications. To improve generalization, we vary tool schemas, construct paired examples in which changing a single rule alters the required action, and simulate multi-step interactions with execution feedback. Speech inputs include both original user recordings and synthesized speech across diverse acoustic conditions. On an internal benchmark of 12,062 spoken requests spanning smart homes, in-vehicle assistants, and mobile applications, T-Audio achieves 93.75% overall accuracy, outperforming the strongest commercial speech baseline by 5.25 percentage points, with particularly large gains on dialectal and multi-command requests. On public benchmarks, T-Audio ranks first among the evaluated open-weight models on five of 12 tool-use tasks and achieves the lowest character error rate (4.86%) on noisy Chinese speech. Compared with a cascaded ASR-LLM pipeline, T-Audio achieves similar throughput while reducing median time to first token by up to 44.6% and median end-to-end latency by up to 20.5% for concurrent tool-calling requests.",
+   "authors": [
+    "Yilin Chen",
+    "Mingan Lin",
+    "Xiaoyi Wang",
+    "Kaiquan Chen",
+    "Yue Ma",
+    "Moyang Qin",
+    "Jianyong Wang",
+    "Guannan Ma",
+    "Zili Huang",
+    "Jia Fu",
+    "Hailei Yan",
+    "Tianyu Qi",
+    "Wenze Zhang",
+    "Zeao Tu",
+    "Fan Yang",
+    "Lu Fan",
+    "Zenan Zhou",
+    "Xu Yang",
+    "Xiao Le",
+    "Youzheng Wu",
+    "Xiaodong He"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47781",
+   "doi": "",
+   "arxiv_id": "2612.47781",
+   "pdf": "https://arxiv.org/pdf/2612.47781",
+   "source": "arXiv",
+   "sources": [
+    "arXiv",
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "asr",
+    "audio",
+    "benchmark",
+    "speech",
+    "spoken",
+    "voice"
+   ],
+   "summary": "Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. On an internal benchmark of 12,062 spoken requests spanning smart homes, in-vehicle assistants, and mobile applications, T-Audio achieves 93.75% overall accuracy, outperforming the strongest commercial speech baseline by 5.25 percentage points, with particularly large \u2026",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+   "abstract": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.",
+   "authors": [
+    "Zixuan Zhang",
+    "Jinxin Zuo",
+    "Jinxiang Pang",
+    "Yueming Lu",
+    "Fenghua Li"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48374",
+   "doi": "",
+   "arxiv_id": "2612.48374",
+   "pdf": "https://arxiv.org/pdf/2612.48374",
+   "source": "arXiv",
+   "sources": [
+    "arXiv"
+   ],
+   "score": 30.0,
+   "matched": [
+    "annotation",
+    "clinical",
+    "multilingual",
+    "privacy",
+    "sensitive"
+   ],
+   "summary": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background \u2026",
+   "why": "Touches on multilingual, LLM-as-a-judge, benchmark/dataset, health, interpretability.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "32 The trust layer: deterministic safety boundaries for AI-led health empowerment",
+   "abstract": "Problem The NHS must shift care into the community and support people to manage their own health.1 General-purpose large language models (LLMs) could help, and are already widely used: one in seven UK adults has used an AI chatbot for health advice instead of contacting a GP or NHS service.2 However, these tools operate without agreed clinical boundaries. A single conversation can move from explaining a diet plan to handling chest pain or a mental health crisis, with no consistent logic for when to reassure and when to escalate. AI agents are also beginning to be evaluated as front-line NHS triage tools,3 and the trajectory is from advising patients to acting for them: managing repeat prescriptions, referrals and bookings. The stakes rise accordingly. A chatbot asked about medication could endorse taking weekly methotrexate daily4 5; an agent with access to the prescription could go further and change it. Nothing reliably intercepts either error before it reaches the patient. Deterministic tools such as NHS 111 online are underpinned by formal clinical safety cases.6 Conversational AI has no equivalent, and regulation designed for static, single-purpose software maps poorly onto it. Proposed Solution We propose a vendor-agnostic, deterministic Trust Layer that sits between clinically consequential AI systems and patients. It does not change the underlying model\u2019s behaviour. Instead, it mediates every clinically consequential output or action from autonomous or non-deterministic AI, and assures it against established safeguards before it reaches the user. The layer relies on a formal, clinically ratifiable, computer-readable representation of clinical actions and escalation routes. This representation is mapped directly from evidence-backed sources such as MHRA safety guidance, Summaries of Product Characteristics and legislation. The formally encoded NHS 111 pathways, which underpin a class I medical device, set a strong precedent. The AI may generate any response, but the Trust Layer checks it against defined risk categories. If an output crosses a safety threshold, it is overridden with a safe default action (figure 1). Because the layer targets high-consequence escalation failures rather than general factual errors, deterministic verification is more tractable. Every interaction is logged with the safeguards applied. This creates an auditable record of when and why the layer intervened, which is the beginning of the evidence base that the NHS and regulators need to govern this technology at scale. Proposed Evaluation Build a clinical domain model covering a defined set of high-risk query categories and consequential actions. Develop a reference architecture aligned with UK medical device regulation and DCB0129/DCB0160. Test the layer within a constrained NHS front-door service, measuring: violations prevented; appropriateness of enforced escalations against clinician-labelled cases; downstream care-seeking. Discussion The Trust Layer would let the NHS deploy non-deterministic models within a safety case it already understands, without first having to make those models predictable. That could unlock higher-value autonomous uses, such as medicine changes, referrals and bookings from any vendor. It could also enable safe deflection of low-acuity demand and personalised self-care support. References Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England. London: DHSC; 2025. The Policy Institute, King\u2019s College London. The use of AI in UK healthcare. London: King\u2019s College London; 2026. NHS England. NHS accelerates artificial intelligence rollout to cut waiting times and improve care for millions. London: NHS England; 2026. Medicines and Healthcare products Regulatory Agency. Methotrexate once-weekly for autoimmune diseases: new measures to reduce risk of fatal overdose due to inadvertent daily instead of weekly dosing. Drug Safety Update 2020;14(2):3. Methotrexate 2.5 mg Tablets: Summary of Product Characteristics. Electronic Medicines Compendium; updated 30 Oct 2024. NHS England. DCB0129: Clinical risk management: its application in the manufacture of health IT systems; and DCB0160: Clinical risk management: its application in the deployment and use of health IT systems. The Human Medicines Regulations 2012, SI 2012/1916, reg. 214. Acknowledgements Thanks to Morchella Medical Limited for input and feedback into this work. Also thank you to David Cox, Brett Fisher, and Jakub Kammer for their input and support in developing related ideas and concepts at Closed Loop Medicine. James Siddle is a technical adviser to Morchella Medical Limited and a named inventor on a pending patent application, owned by Morchella Medical Limited, covering elements of the architecture described above.",
+   "authors": [
+    "James Siddle",
+    "Alistair Connell"
+   ],
+   "date": "2026-12-30",
+   "venue": "",
+   "url": "https://doi.org/10.1136/innovations-2026-fhas.32",
+   "doi": "10.1136/innovations-2026-fhas.32",
+   "arxiv_id": "",
+   "pdf": "https://innovations.bmj.com/content/bmjinnov/12/Suppl_1/A34.full.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "chatbot",
+    "clinical",
+    "evaluation",
+    "health advice",
+    "healthcare",
+    "mental health",
+    "patient",
+    "safety"
+   ],
+   "summary": "Problem The NHS must shift care into the community and support people to manage their own health.1 General-purpose large language models (LLMs) could help, and are already widely used: one in seven UK adults has used an AI chatbot for health advice instead of contacting a GP or NHS service.2 However, these tools operate without agreed clinical boundaries. Proposed Solution We propose a vendor-agnostic, deterministic Trust Layer that sits between clinically consequential AI systems and patients.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "An agentic AI system for multi-framework communication coding",
+   "abstract": "Clinical communication is central to patient outcomes, yet large-scale annotation of patient\u2013provider conversations remains labor-intensive, inconsistent, and difficult to scale. Existing large language model (LLM)\u2013based approaches typically rely on single-task systems with limited robustness across communication frameworks and clinical domains. In this study, we developed MOSAIC, a M ulti-framew O rk S tructured Agentic AI system for scalable Clinical C ommunication coding. MOSAIC combines dynamically few-shot prompting, retrieval-augmented generation (RAG), and a LangGraph-based multi-agent workflow for planning, annotation, and verification. Performance was evaluated against gold-standard annotations produced by trained human coders. MOSAIC was developed on 54 annotated transcripts and evaluated on 120 transcripts spanning rheumatology and obstetrics/gynecology (OB/GYN). On the evaluation set, MOSAIC achieved an overall weighted F1 score of 95.6%. Performance was highest in rheumatology (F1 = 95.9%) and strongest for bias and patient behaviors categories (F1 = 96.4% and 96.1%, respectively). These results demonstrate the potential of multi-framework AI systems for reliable clinical communication analysis.",
+   "authors": [
+    "Bohao Yang",
+    "Rui Yang",
+    "Joshua Biro",
+    "Haoyuan Wang",
+    "Jessica L. Handley",
+    "Brianna N. Richardson",
+    "Sophia Bessias",
+    "Nicoleta J. Economou-Zavlanos",
+    "Armando Bedoya",
+    "Monica N. Agrawal",
+    "Michael M. Zavlanos",
+    "Anand M. Chowdhury",
+    "Raj M. Ratwani",
+    "Kai Sun",
+    "Kathryn I. Pollak",
+    "Michael J. Pencina",
+    "Chuan Hong"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03314-w",
+   "doi": "10.1038/s41746-026-03314-w",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03314-w_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "annotation",
+    "bias",
+    "clinical",
+    "evaluation",
+    "patient"
+   ],
+   "summary": "Clinical communication is central to patient outcomes, yet large-scale annotation of patient\u2013provider conversations remains labor-intensive, inconsistent, and difficult to scale.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Dynamic Evaluation Method for Voice Interaction with an On-Device Large Speech Model in Intelligent Cockpits Under Variable Noise Conditions",
+   "abstract": "Accurately quantifying the performance of on-device large speech models for voice interaction in intelligent cockpits under variable-noise driving conditions remains challenging. To address this problem, this study develops an edge-based voice-interaction evaluation framework for on-device large speech models. The hardware-in-the-loop test system combined a driving simulator, an edge terminal running SenseVoiceSmall for transcription, and a Windows host running a rule-based parser for intent and parameter extraction. Twelve participants recorded 20 predefined Mandarin commands during simulated driving. The 240 source recordings were evaluated in their original form and at three added-noise levels, yielding 960 audio samples. The paired design evaluates transcription, command interpretation, and the timing of edge inference and host interaction for the same source utterances. With increasing noise, both transcription and system-level command interpretation became less accurate. At a signal-to-noise ratio (SNR) of 10 dB, sentence-level exact-match accuracy decreased from 96.25% under the clean condition to 89.17%, while intent accuracy decreased from 98.33% to 92.08%. No statistically significant differences across the tested noise conditions were detected for automatic speech-recognition (ASR) inference latency or interaction round-trip time. Measuring these outcomes together distinguishes changes in transcription and command accuracy from variation in processing time under the tested conditions.",
+   "authors": [
+    "Zhen Wang",
+    "Zehong Yan",
+    "Yunfeng Zhu",
+    "Xinyu Bo",
+    "Congbo Yin",
+    "Zhongpan Zhu"
+   ],
+   "date": "2026-12-28",
+   "venue": "Vehicles",
+   "url": "https://doi.org/10.3390/vehicles0004732797",
+   "doi": "10.3390/vehicles0004732797",
+   "arxiv_id": "",
+   "pdf": "https://www.mdpi.com/2624-8921/9/1/10/pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "asr",
+    "audio",
+    "evaluation",
+    "evaluation framework",
+    "speech",
+    "voice"
+   ],
+   "summary": "Accurately quantifying the performance of on-device large speech models for voice interaction in intelligent cockpits under variable-noise driving conditions remains challenging. At a signal-to-noise ratio (SNR) of 10 dB, sentence-level exact-match accuracy decreased from 96.25% under the clean condition to 89.17%, while intent accuracy decreased from 98.33% to 92.08%. Measuring these outcomes together distinguishes changes in transcription and command accuracy from variation in processing time under the tested conditions.",
+   "why": "Touches on voice/speech.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Development and Preliminary Evaluation of Persian Multimedia Educational Package Based on Selected NDP3 Components for Teaching Childhood Apraxia of Speech Intervention Principles to Undergraduate Speech Therapy Students: A Pilot Study",
+   "abstract": "Background: Childhood apraxia of speech (CAS) requires specialized intervention approaches, including motor-learning-based methods such as the Nuffield Dyspraxia Programme, Third Edition (NDP3). Multimedia resources may facilitate teaching these complex clinical methods to undergraduate speech therapy students; however, evidence specific to CAS education remains limited. To develop a content-validated, Persian-language NDP3-based multimedia educational package and to preliminarily evaluate its effects on academic motivation, student satisfaction, and knowledge acquisition compared with conventional lecture-based instruction. Methods: This pilot, pretest\u2013posttest study involved 34 undergraduate speech therapy students at Arak University of Medical Sciences, Iran, randomly allocated within academic semesters. Three control-group participants discontinued participation and submitted incomplete questionnaires; thus, 31 students were included in the final analysis (intervention, n = 17; control, n = 14). The intervention group received a multimedia package incorporating verbal explanations, visual materials, and stepwise demonstrations of selected NDP3 components. The control group received conventional lecture-based instruction of matched duration. Academic motivation and knowledge were assessed before and after instruction, while satisfaction was assessed post-intervention. Content validity was evaluated by 14 experts using the scale-level content validity index (S-CVI/Ave). Outcomes were analyzed using ANCOVA and independent-samples t-tests. Results: The multimedia package demonstrated excellent content validity (S-CVI/Ave > 0.90). Both groups showed substantial gains in knowledge scores. After adjustment for baseline values, no statistically significant between-group differences were observed for post-intervention academic motivation (F (1,28) =2.32, p=0.139, partial \u03b7\u00b2=0.077) or knowledge (F (1,28) =1.00, p=0.325, partial \u03b7\u00b2=0.035). Student satisfaction scores were 67.12 \u00b1 12.22 in the intervention group and 68.71 \u00b1 7.75 in the control group, with no statistically significant between-group difference (mean difference = \u22121.59, 95% CI: \u22128.93 to 5.80; t(29) = \u22120.43, p = 0.675). Conclusions: The Persian multimedia package demonstrated excellent content validity. Although knowledge improved in both groups, the multimedia approach showed no significant advantage over conventional instruction. Larger studies are needed to confirm its educational value.",
+   "authors": [
+    "Sousan Salehi",
+    "Hadi Torabi",
+    "Zeinab Zamanikia",
+    "Raheleh Soltani",
+    "Azam Moslemi"
+   ],
+   "date": "2026-12-30",
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-11840336/v1",
+   "doi": "10.21203/rs.3.rs-11840336/v1",
+   "arxiv_id": "",
+   "pdf": "https://www.researchsquare.com/article/rs-11840336/v1.pdf?c=1798636311000",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "speech"
+   ],
+   "summary": "Childhood apraxia of speech (CAS) requires specialized intervention approaches, including motor-learning-based methods such as the Nuffield Dyspraxia Programme, Third Edition (NDP3).",
+   "why": "Touches on voice/speech, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Building Readiness for Single-Family Rooms in Neonatal and Paediatric Intensive Care Through Participatory Education: A Mixed Methods Study Protocol",
+   "abstract": "Introduction. The transition from open-bay neonatal and paediatric intensive care units to single-family rooms (SFRs) represents a substantial organisational, cultural and relational change for healthcare professionals. Although the benefits of SFRs for patients and families are increasingly documented, limited attention has been devoted to multidisciplinary staff preparation. Objectives. To develop and explore a participatory educational pathway supporting healthcare professionals preparing to move from open-bay neonatal and paediatric intensive care units to single-family rooms (SFRs). Trial Design. A single-centre mixed methods protocol combining secondary analysis of a cross-sectional institutional survey with participatory action research, educational co-design and qualitative evaluation. The study has no randomisation or control group. Participants and Settings. Nurses, physicians and nursing assistants working in two intensive care units at an Italian paediatric research hospital, with at least six months of unit experience, are eligible for the participatory component. The eligible workforce is up to 200 professionals. Interventions. Baseline organisational data and pre-training focus groups will inform workshops, low-fidelity simulation, peer learning and reflective debriefing. Psychologists will contribute to training and post-training focus groups. Primary/Secondary Outcomes. The main focus is the qualitative exploration of perceived preparedness and educational needs before and after education. Additional outputs include indicators of professional well-being, work environment and care quality. Conclusions. This protocol describes a context-sensitive approach to preparing multidisciplinary teams for SFR care. It will examine the perceived readiness and educational needs of healthcare professionals involved in the transition.",
+   "authors": [
+    "Silvia Rossi",
+    "Giulia Ottonello",
+    "Fulvia Esibiti",
+    "Simona Serveli",
+    "Roberta Da Rin Della Mora",
+    "Nicoletta Dasso",
+    "Ilaria Artuso",
+    "Simona Calza",
+    "Giuseppe Minniti Caracciolo",
+    "Silvia Scelsi"
+   ],
+   "date": "2026-12-29",
+   "venue": "Journal of Pediatric and Neonatal Clinical Practice",
+   "url": "https://doi.org/10.82051/jpncp-2026-1348",
+   "doi": "10.82051/jpncp-2026-1348",
+   "arxiv_id": "",
+   "pdf": "https://journals.ieditore.com/index.php/JPNCP/article/download/1348/979",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "cultural",
+    "evaluation",
+    "healthcare",
+    "participatory",
+    "sensitive"
+   ],
+   "summary": "The transition from open-bay neonatal and paediatric intensive care units to single-family rooms (SFRs) represents a substantial organisational, cultural and relational change for healthcare professionals.",
+   "why": "Touches on human/stakeholder eval, health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Participatory mapping to co-design hepatitis C risk communication strategies among key populations in Johannesburg, South Africa",
+   "abstract": "Introduction Hepatitis C virus (HCV) remains a major public health challenge globally and disproportionately affects key populations. Despite the availability of effective treatment, uptake of HCV testing remains low among key populations, partly due to gaps in risk communication. This study explored and collaboratively identified stakeholder-informed HCV risk communication strategies for key populations in Johannesburg, South Africa. Methods A qualitative study using a participatory mapping approach, guided by the Socio-Ecological Model (SEM) and the principles of Community-Based Participatory Research (CBPR), was conducted. 33 purposively selected stakeholders, including key populations, healthcare workers, communication experts, and community representatives, participated in a mapping workshop. Data from discussions, annotated maps, and field notes were analysed thematically. Findings Participants described a communication ecosystem comprising digital, traditional, and interpersonal channels. Five themes emerged: (1) structural and digital access barriers, (2) misinformation and limited trust in communication tools, (3) weak health system communication and outreach, (4) gaps in service linkage and health information, and (5) sociocultural and gender influences on communication. Recommended strategies included improving digital access, strengthening information credibility, expanding community-based outreach, integrating referral pathways, and promoting culturally responsive and gender-sensitive communication. Conclusion HCV risk communication is influenced by factors beyond information provision, including access, trust, and health system responsiveness. Strengthening communication requires integrated, community-driven, and actionable interventions to improve testing uptake among key populations.",
+   "authors": [
+    "Nyeleti Pretty Chauke",
+    "Tivani Phosa Mashamba-Thompson",
+    "Kuhlula Maluleke"
+   ],
+   "date": "2026-12-28",
+   "venue": "Critical Public Health",
+   "url": "https://doi.org/10.1080/09581596.2026.2755675",
+   "doi": "10.1080/09581596.2026.2755675",
+   "arxiv_id": "",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09581596.2026.2755675?needAccess=true",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "community-based",
+    "culturally",
+    "health information",
+    "healthcare",
+    "misinformation",
+    "participatory",
+    "public health",
+    "sensitive",
+    "stakeholder"
+   ],
+   "summary": "Hepatitis C virus (HCV) remains a major public health challenge globally and disproportionately affects key populations.",
+   "why": "Touches on human/stakeholder eval, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "MECGEC: A Multi-Reference and Explainable Benchmark for Chinese Grammatical Error Correction",
+   "abstract": "Driven by the rapid advancement of Large Language Models (LLMs), Chinese Grammatical Error Correction (CGEC) has made substantial progress in recent years. However, in Chinese as a Second Language (CSL) domain, existing CGEC datasets rarely incorporate learner-oriented design, i.e. providing correction rationales and more references, which hinders application of LLMs in Chinese language education. To address this gap, this paper introduces the MECGEC , a M ulti-Reference and E xplainable Benchmark for C hinese G rammatical E rror C orrection. MECGEC dataset contains 3,097 instances covering 4 major categories spanning character, word, sentence and punctuation amount to 14 fine-grained subcategories commonly found in authentic CSL learner compositions. In addition, each instance is equipped with multi references and explanation which are generated by LLMs and checked by Chinese language experts sufficiently. Besides, an extensive evaluation of state-of-the-art LLMs with strong Chinese understanding and reasoning capabilities are carried out based on the MECGEC dataset. With full and enough detailed information of authentic CSL learner errors, the MECGEC can be regarded as a comprehensive CGEC benchmark dataset in CSL domain.",
+   "authors": [
+    "Zeyu Hou",
+    "Jingbo Sun",
+    "Juan Xu"
+   ],
+   "date": "2026-12-30",
+   "venue": "Scientific Data",
+   "url": "https://doi.org/10.1038/s41597-026-08469-5",
+   "doi": "10.1038/s41597-026-08469-5",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41597-026-08469-5_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "correction",
+    "evaluation"
+   ],
+   "summary": "Driven by the rapid advancement of Large Language Models (LLMs), Chinese Grammatical Error Correction (CGEC) has made substantial progress in recent years. To address this gap, this paper introduces the MECGEC , a M ulti-Reference and E xplainable Benchmark for C hinese G rammatical E rror C orrection. MECGEC dataset contains 3,097 instances covering 4 major categories spanning character, word, sentence and punctuation amount to 14 fine-grained subcategories commonly found in authentic CSL learner compositions.",
+   "why": "Touches on benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Prospective deployment of multimodal AI grading for medical student OSCEs",
+   "abstract": "Objective Structured Clinical Examinations (OSCEs) are central to assessing medical student clinical competence, but human grading imposes substantial burden. We report, to our knowledge, the first prospective single-center deployment of an integrated multimodal artificial intelligence (AI) system for OSCE grading in undergraduate medical education, spanning notes, audio, and video. We present MAPLES (Multimodal Assessment Pipeline for Learning Encounter Scoring), a rubric-driven zero-shot multimodal LLM system deployed in Fall 2025 for 222 students (72,907 retained item-level scores). In the routed low-scoring review set, tolerant AI\u2013standardized patient evaluator (SPE) agreement was 85.7\u201392.4% by modality. In a selected set of 616 disagreements adjudicated with visible score provenance, physician scores matched AI on 76.0% of items and the SPE on 19.0%. Human scoring passes fell by 92.3% versus a modeled single-pass manual comparator. Together, these findings show that multimodal AI first-pass scoring can be embedded in routine OSCE operations, with human review on the low-scoring tail and physician adjudication of selected disagreements.",
+   "authors": [
+    "Huong-Tra Ngo",
+    "Ameer Hamza Shakur",
+    "Michael J. Holcomb",
+    "Shinyoung Kang",
+    "David Hein",
+    "Judah K Gruen",
+    "Hunter Schuler",
+    "Philip C. Jarrett",
+    "Thomas O. Dalton",
+    "Krystle K. Campbell",
+    "Daniel J. Scott",
+    "Andrew Raymond Jamieson"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03352-4",
+   "doi": "10.1038/s41746-026-03352-4",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03352-4_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "audio",
+    "clinical",
+    "evaluator",
+    "patient",
+    "rubric"
+   ],
+   "summary": "Structured Clinical Examinations (OSCEs) are central to assessing medical student clinical competence, but human grading imposes substantial burden. We present MAPLES (Multimodal Assessment Pipeline for Learning Encounter Scoring), a rubric-driven zero-shot multimodal LLM system deployed in Fall 2025 for 222 students (72,907 retained item-level scores). In the routed low-scoring review set, tolerant AI\u2013standardized patient evaluator (SPE) agreement was 85.7\u201392.4% by modality.",
+   "why": "Touches on voice/speech, LLM-as-a-judge, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "Neuro-symbolic LLM integration in clinical medicine: a systematic review and taxonomy",
+   "abstract": "Large language models (LLMs) are entering clinical use, but hallucinations and weak auditability limit deployment. Neuro-symbolic systems couple LLMs with explicit rules, ontologies, or knowledge graphs. We searched PubMed/MEDLINE, CENTRAL, Web of Science, and Scopus (January 1, 2022\u2013February 1, 2026; PROSPERO CRD420261296004). Of 2803 records, 21 studies were included and classified by primary integration pattern and a separate ordinal symbolic-authority level. Evidence was retrospective, benchmark, or proof-of-concept; none tested prospective care-affecting deployment. Median absolute gain over study-defined baselines was 20.1 percentage points in directly comparable studies and 12.0 in the broader pool, although metrics and baselines varied. At least one hard constraint appeared in 9/21 systems, runtime iterative symbolic checking in 6/21 (plus a further build-time consensus check in one additional study), proof-chain auditability in 2/21, and usability assessment in 5/21. Reported gains were descriptively larger across patterns ordered by symbolic authority, but neither association reached significance. These systems show technical promise, but clinical evidence remains immature, requiring prospective, workflow-level evaluation.",
+   "authors": [
+    "Alon Gorenshtein",
+    "Mahmud Omar",
+    "Yiftach Barash",
+    "Girish N. Nadkarni",
+    "Eyal Klang"
+   ],
+   "date": "2026-12-30",
+   "venue": "npj Digital Medicine",
+   "url": "https://doi.org/10.1038/s41746-026-03364-0",
+   "doi": "10.1038/s41746-026-03364-0",
+   "arxiv_id": "",
+   "pdf": "https://www.nature.com/articles/s41746-026-03364-0_reference.pdf",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "benchmark",
+    "clinical",
+    "evaluation"
+   ],
+   "summary": "Large language models (LLMs) are entering clinical use, but hallucinations and weak auditability limit deployment. Evidence was retrospective, benchmark, or proof-of-concept; none tested prospective care-affecting deployment.",
+   "why": "Touches on benchmark/dataset, health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "18 Wellness washing in consumer health applications: protecting migrant users from hidden clinical inferences and consent risks",
+   "abstract": "Background Some consumer wellness apps present themselves as lifestyle tools, while the data they collect may support sensitive health inferences, including about cognition and neurological state. When users decide whether to share such data, they rely on store descriptions and consent materials, and these sources can fall short. Store descriptions can diverge from the evidence behind them,1 privacy policies are often hard to read,2 and the design of consent interfaces shapes user choices.3 Users facing language and trust barriers, such as migrants,4 may have fewer ways to fill the gaps. This research defines wellness washing as a measurable divergence between what an app\u2019s public materials, including its privacy policy, indicate that it can do and what its store description discloses in softer, wellness-oriented terms. The divergence has two parts: how weakly the description communicates health-relevant function, and how much documented capability it leaves out. The definition makes no claim about intent, legal compliance, or medical-device status, and it allows such gaps to be compared across apps and prioritized for review. Methods We developed the Clinical Risk Substitution Index (CRSI), which averages disclosure deficiency and capability omission on a 0 to 1 scale, and applied it to 214 cognitive-health and related apps on the English-language Google Play store. No app was installed, and no human participants took part. We validated CRSI with four controlled rewrites of each description (explicit, partial, attenuated, and wellness), generated by GPT-5.6 Luna and scored by two large language model (LLM) judges, GPT-5.6 Sol and GPT-5.6 Terra.5 We then sampled 24 apps across low, mid, and high CRSI bands and tested original and clarity-refactored consent materials in a consent stress test with synthetic LLM agents (Luna and Terra).5 The agents processed the materials under four migrant-relevant conditions drawn from barriers reported in migrant and refugee digital-health research4: language proficiency, digital literacy, processing load, and institutional trust. These agents are illustrative evaluation instruments, not migrant proxies, because LLMs can misrepresent human groups.6 Results CRSI was low on average (mean 0.27, SD 0.15), with both deficiency and omission contributing, and highest for six brain-training apps (mean 0.47). CRSI rose as disclosure was attenuated (Spearman correlation 0.45 and 0.47 for the two judges), although the ordering was not strictly monotone and deficiency alone performed similarly. Across the 24 apps, higher CRSI was associated with lower comprehension (negative correlations of 0.43 and 0.52 for the two agent models) and weaker recognition of cognitive or neurological inference (negative correlations of 0.47 and 0.44). The association with comprehension was similar across all levels of the migrant-relevant conditions and was not confined to the most demanding ones. Estimates were moderate, with wide intervals that approached zero, and secondary outcomes showed no clear association. Clarity-refactored materials did not improve comprehension. Conclusions CRSI offers a transparent and reproducible way for reviewers and regulators to prioritize apps for scrutiny, and the stress test gives designers a way to check consent materials before they reach migrants and other users who face language and trust barriers. Because clearer wording did not improve simulated comprehension, supporting these users may require attention to what apps disclose and not only how it is worded. CRSI supports comparative auditing, not legal or clinical classification, and its findings need confirmation in studies with migrant communities before use in real-world auditing. References Mark Erik Larsen, Kit Huckvale, Jennifer Nicholas, John Torous, Louise Birrell, Emily Li, Bill Reda. Using science to sell apps: evaluation of mental health app store quality claims. npj Digital Medicine. 2019;2:18. doi:10.1038/s41746-019-0093-1 Julie M. Robillard, Tanya L. Feng, Arlo B. Sporn, Jen-Ai Lai, Cody Lo, Monica Ta, Roland Nadler. Availability, readability, and content of privacy policies and terms of agreements of mental health apps. Internet Interventions. 2019;17:100243. doi:10.1016/j.invent.2019.100243 Midas Nouwens, Ilaria Liccardi, Michael Veale, David Karger, Lalana Kagal. Dark patterns after the GDPR: scraping consent pop-ups and demonstrating their influence. In: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems. ACM, New York, 2020. doi:10.1145/3313831.3376321 Achille Roghemrazangba Yameogo, Carole Deletroz, Maxime Sasseville, Samira Amil, Sie Mathieu Aymar Romaric Da, James Plaisimond, Frederic Bergeron, Sofia Tadlaoui, Patrick Bodenmann, Marie-Pierre Gagnon. Effectiveness of interventions to improve digital health literacy in forced migrant populations: mixed methods systematic review. Journal of Medical Internet Research. 2025;27:e69880. doi:10.2196/69880 OpenAI. GPT-5.6 preview system card. OpenAI Deployment Safety Hub, 26 June 2026 (accessed 19 October 2026). https://deploymentsafety.openai.com/gpt-5-6-preview William Agnew, A. Stevie Bergman, Jennifer Chien, Mark Diaz, Seliem El-Sayed, Jaylen Pittman, Shakir Mohamed, Kevin R. McKee. The illusion of artificial inclusion. In: Proceedings of the CHI Conference on Human Factors in Computing Systems. ACM, New York, 2024. doi:10.1145/3613904.3642703",
+   "authors": [
+    "Toan Quoc Nguyen",
+    "Josephine Pui\u2010Hing Wong"
+   ],
+   "date": "2026-12-30",
+   "venue": "",
+   "url": "https://doi.org/10.1136/innovations-2026-fhas.18",
+   "doi": "10.1136/innovations-2026-fhas.18",
+   "arxiv_id": "",
+   "pdf": "",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "mental health",
+    "privacy",
+    "safety",
+    "sensitive"
+   ],
+   "summary": "Some consumer wellness apps present themselves as lifestyle tools, while the data they collect may support sensitive health inferences, including about cognition and neurological state.",
+   "why": "Touches on health, Indic/code-mixed.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "DIGITAL SYMPTOM CHECKERS IN PRIMARY CARE: CLINICAL SAFETY, PATIENT TRUST, AND EQUITY IN DIGITAL TRIAGE",
+   "abstract": "Background: Symptom checkers may guide care-seeking, but their advice can also affect patient decisions and clinical care. Aim: To review evidence on their accuracy, use, safety, trust, and equity. Methods: This critical narrative review used a targeted Semantic Scholar search and citation tracing on 29 November 2026. The 50 highest-ranked records from 203 candidates were screened; relevant full texts were synthesized. Results: Accuracy varied by tool, condition, and study design. Vignette results did not show how users act on advice. Observational studies found changes in care pathways, but causal effects remain unclear. A randomized trial found no improvement in interaction satisfaction; a review found few prospective primary-care safety studies and no equity-stratified analyses. Studies also raised concerns about workflow, comprehension, access, and privacy; evidence across settings and patient groups remains limited. Conclusions: Symptom checkers may aid navigation but should not replace clinical assessment. Evaluation should follow the pathway from symptom entry to care and preserve access to human support.",
+   "authors": [
+    "Justyna STANEK",
+    "Aleksandra Per\u0142owska",
+    "Magdalena Sukar",
+    "Katarzyna Marsza\u0142ek",
+    "Justyna P\u00f3\u0142ch\u0142opek",
+    "Karolina Weremczuk",
+    "Klaudia Wojciechowska",
+    "Natalia Rad\u0142owska",
+    "Katharina-Sophia Sty\u015b",
+    "Tomasz Osenkowski"
+   ],
+   "date": "2026-12-29",
+   "venue": "International Journal of Innovative Technologies in Social Science",
+   "url": "https://doi.org/10.31435/ijitss.4(52).2026.7101",
+   "doi": "10.31435/ijitss.4(52).2026.7101",
+   "arxiv_id": "",
+   "pdf": "https://rspublisher.org/index.php/ijitss/article/download/7101/5482",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "clinical",
+    "evaluation",
+    "patient",
+    "privacy",
+    "safety"
+   ],
+   "summary": "Symptom checkers may guide care-seeking, but their advice can also affect patient decisions and clinical care. Aim: To review evidence on their accuracy, use, safety, trust, and equity. Results: Accuracy varied by tool, condition, and study design.",
+   "why": "Touches on health.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+   "abstract": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. We investigate this trade-off by truncating a frozen WavLM Large encoder at different depths and training a separate attentive statistics pooling head for each. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s. Doubling the EnCodec bitrate reverses the EER ranking between the two depths, while the deeper detector consistently produces fewer false alarms at the original decision thresholds.",
+   "authors": [
+    "Yuheng Zhang",
+    "Yuxuan Zhou",
+    "Xinshuai Guo",
+    "Tianchi Xu",
+    "Fan Mo",
+    "Shu-Tao Xia"
+   ],
+   "date": "2026-12-29",
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2612.46938",
+   "doi": "10.48550/arxiv.2612.46938",
+   "arxiv_id": "",
+   "pdf": "https://arxiv.org/pdf/2612.46938",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "audio",
+    "benchmark",
+    "speech"
+   ],
+   "summary": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  },
+  {
+   "title": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
+   "abstract": "Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, this paper proposes VocAxis, a lightweight detection framework built on a frozen SSL encoder that isolates neural vocoding cues in a whitened representation space. Specifically, we first whiten the layerwise representations using bona fide reference utterances from four corpora to equalize normal speech variability. At each layer, we then estimate a vocoder axis as the dominant direction of the paired differences between whitened reference utterances and their copies resynthesized by two neural vocoders, without using existing spoofing datasets or target-domain labels. Based on these fixed axes, we derive a training-free axis score (zero trainable parameters) by averaging standardized axial projections across layers, and formulate VocAxis as a linear classifier (24,601 trainable parameters for XLS-R 300M) combining weighted axial projections with a single learned direction in the orthogonal residual subspace. Experimental results across seven out-of-domain test sets demonstrate that the training-free score alone achieves a mean equal error rate (EER) of 10.50%, surpassing the best of seven released ASVspoof 2019 LA systems (13.36%). VocAxis further lowers the mean EER to 7.95%, versus 13.99%-15.31% for three detectors fine-tuned on the same data, and retains 8.96% under leave-one-corpus-out evaluation. Finally, channel analysis confirms that narrowband transmission and lossy compression shift bona fide speech along the vocoder axes, and that RawBoost mitigates the resulting false alarms without updating the encoder.",
+   "authors": [
+    "Ruikang Zhan",
+    "Yuanjun Zhao",
+    "Pengcheng Gong",
+    "Yuntao Wu"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47688",
+   "doi": "",
+   "arxiv_id": "",
+   "pdf": "https://arxiv.org/pdf/2612.47688",
+   "source": "OpenAlex",
+   "sources": [
+    "OpenAlex"
+   ],
+   "score": 30.0,
+   "matched": [
+    "evaluation",
+    "representation space",
+    "speech",
+    "subspace"
+   ],
+   "summary": "Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations.",
+   "why": "Touches on voice/speech, benchmark/dataset.",
+   "summary_by": "abstract"
+  }
+ ]
+}
