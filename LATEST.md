@@ -1,484 +1,484 @@
-# Research Radar: 2026-12-31
+# Research Radar: 2027-01-01
 
 60 new papers, most relevant first.
 
-### 1. [Medium] [Understanding clinical reasoning variability in medical large language models: a mechanistic interpretability study](https://doi.org/10.1038/s41746-026-03423-6)
-Mirage Modi, Jordan Edward Krull, Timothy D. Gauntner, Mingjia Li et al. · npj Digital Medicine · 2026-12-30  
-Score 59.0 · matched: benchmark, clinical, evaluation, harm, internal representation, interpretability, mechanistic, mechanistic interpretability · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03423-6_reference.pdf)
+### 1. [High] [LARA-MAPE: Layer-Wise Asymmetric Rank Allocation and Multi-Turn Post-Editing for Low-Resource Neural Machine Translation](https://doi.org/10.32604/cmc.2026.090650)
+Yan Huang, Aobo Li, Huidong Zhu, Meimei Zhang et al. · Computers, Materials & Continua · 2027-01-01  
+Score 54.0 · matched: ablation, benchmark, evaluation, indic, layer-wise, low-resource · via OpenAlex · [PDF](https://www.techscience.com/cmc/online/detail/29151/TSP_CMC_90650.pdf)
 
-**Summary:** Medical large language models achieving high benchmark accuracy exhibit unexplained variability in clinical tasks, producing errors that clinicians cannot safeguard against. We find models exhibit dramatic reasoning instability, shifting staging accuracy by over 50% based solely on prompt format, or generating definitive staging in clinically insufficient scenarios.
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, interpretability.
-
-### 2. [Medium] [SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala](https://arxiv.org/abs/2612.48917)
-K. M. S. S. Kumarasingha, W. B. S. Sameepa, B. C. Palliyaguru, M. M. S. M. Hansana et al. · arXiv · 2026-12-30  
-Score 58.0 · matched: benchmark, llm judge, low-resource, low-resource languages, romanized, safety · via arXiv · [PDF](https://arxiv.org/pdf/2612.48917)
-
-**Summary:** Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $κ$ = 0.84 in English to 0.52 in formal Sinhala.
-
-**Why it matters for your benchmarking:** Touches on multilingual, LLM-as-a-judge, benchmark/dataset, human/stakeholder eval, Indic/code-mixed, multilingual safety.
-
-### 3. [High] [MULTIMODAL EXPLAINABLE FAKE NEWS DETECTION IN HAUSA LANGUAGE USING A MODIFIED CROSS-LINGUAL CONTRASTIVE LEARNING AND FEW-SHOT ADAPTATION](https://doi.org/10.64643/ijirt211216)
-AFODIA AYUBA, Bala Modi, Rufai Bello, AYUBA ATUMANSON · International Journal of Innovative Research in Technology · 2026-12-29  
-Score 54.0 · matched: african languages, code-switching, cross-lingual, cross-lingual representation, cultural, low-resource, low-resource language, misinformation · via OpenAlex · [PDF](https://ijirt.org/publishedpaper/IJIRT211216_PAPER.pdf)
-
-**Summary:** Digital misinformation continues to threaten democratic processes, public health, and social cohesion, particularly in low-resource language communities where limited linguistic resources and the absence of specialized detection systems hinder effective mitigation. The study will develop and evaluate a curated Hausa multimodal misinformation dataset consisting of textual and visual content collected from relevant digital platforms.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset, health.
-
-### 4. [Medium] [Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?](https://arxiv.org/abs/2612.47707)
-Anu Adesina, Aviram Berg, Ayesha Imran, Janhavi Mohan Khindkar et al. · arXiv · 2026-12-30  
-Score 53.0 · matched: benchmark, evaluation, evaluation framework, multilingual, rubric · via arXiv, OpenAlex · [PDF](https://arxiv.org/pdf/2612.47707)
-
-**Summary:** Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We contribute a factorial multilingual benchmark and an evaluation framework that separates three questions normally collapsed by pass rates: whether rule information is detectable, whether adding the rule changes behavior, and whether the response meets its requirements.
-
-**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, multilingual safety.
-
-### 5. [High] [DreamSplit: Zero-Data Dual-Precision 2-Bit Compression via Shared Subspace Core Absorption Across Dense LLMs, Sparse MoEs, and Multilingual Speech Models](https://doi.org/10.5281/zenodo.25810092)
-Pornsiri Thabunsri · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
-Score 53.0 · matched: audio, multilingual, speech, subspace · via OpenAlex
-
-**Summary:** Compressing pretrained neural networks to 2 bits per parameter (W2G64) causes severe multi-domain collapse in standard post-training quantization. We introduce DreamSplit, a zero-external-data dual-precision compression framework that splits linear projections into a shared INT8 core anchored to the model's self-excavated <BOS> principal subspace and a 2-bit residual quantized via ridge-floored deflated nullspace OBS with closed-form Exact Core Absorption.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual.
-
-### 6. [High] [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643)
-Saughmon Boujkian, Mehrdad Oveisi · arXiv · 2026-12-30  
-Score 52.0 · matched: centered kernel alignment, cka, cross-lingual, evaluating, evaluation, multilingual · via arXiv, OpenAlex · [PDF](https://arxiv.org/pdf/2612.47643)
-
-**Summary:** Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations.
-
-**Why it matters for your benchmarking:** Touches on multilingual.
-
-### 7. [Low] [Developing National Communication Strategies for STI/AIDS in Sri Lanka: A Qualitative Study of Stakeholder Perspectives](https://doi.org/10.4038/joshhm.v8i1.144)
-V. S. Dharmakulasinghe, Vitharanage P. Eranga · Sri Lanka Journal of Sexual Health and HIV Medicine · 2026-12-30  
-Score 51.0 · matched: cultural, healthcare, hiv, multilingual, participatory, stakeholder, sti, stigma · via OpenAlex · [PDF](https://joshhm.sljol.info/articles/144/files/6b34a238dbf90.pdf)
-
-**Summary:** & Objective: National STI/HIV Communication Strategy for 2026-2030 is critical in achieving the goal of Ending AIDS by 2030.
-
-**Why it matters for your benchmarking:** Touches on multilingual, human/stakeholder eval, health.
-
-### 8. [Medium] [A Comparative Review on: Al-Powered Real-Time Multilingual Internet Voice-Calling System](https://doi.org/10.22214/ijraset.2026.85858)
-Archana Ugale, Mukund Thorat, Rohit Mali, Sayali Shinde et al. · International Journal for Research in Applied Science and Engineering Technology · 2026-12-31  
-Score 48.0 · matched: asr, evaluation, multilingual, privacy, speech, spoken, text-to-speech, voice · via OpenAlex · [PDF](https://doi.org/10.22214/ijraset.2026.85858)
-
-**Summary:** Internet voice calling connects people across the world, but it does not remove the language barrier between them. The review highlights open challenges in latency accumulation, accuracy under real conditions, turn-taking and privacy, and outlines future directions.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual.
-
-### 9. [Low] [Culturally Aware Entity Matching System for Multilingual Malaysian Data](https://doi.org/10.3390/engproc2026173010)
-Qiao Wen Low, Chi Wee Tan, Ching Pang Goh · 2026-12-28  
-Score 48.0 · matched: culturally, evaluation, multilingual · via OpenAlex · [PDF](https://www.mdpi.com/2673-4591/173/1/10/pdf)
-
-**Summary:** Entity matching (EM) is used for data integration by linking records that represent the same real-world entity across heterogeneous datasets. This necessitates the evaluation of the system to assess accuracy, efficiency, candidate reduction, and multilingual robustness using labeled datasets.
-
-**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset.
-
-### 10. [High] [Academic Article Summarization for the Low-Resource Kurdish Language (Sorani Dialect)](https://doi.org/10.24996/ijs.2026.67.12.25)
-Abubakar Muhammad Ashir, Narmin Noori · Iraqi Journal of Science · 2026-12-30  
-Score 47.0 · matched: cross-lingual, evaluation, human evaluation, low-resource, multilingual · via OpenAlex
-
-**Summary:** Academic writing in the Sorani dialect of the Kurdish language remains poorly served by automatic summarization tools due to the language’s low-resource nature, inadequate dataset, and lack of integration into the mainstream multilingual Large Language Models (LLM). This article attempts to address one of these challenges by creating a pilot dataset of Sorani Kurdish research articles and developing a cross-lingual abstractive language model summarizer. Experimental results show that our best model significantly outperforms baseline approaches on automatic metrics.
-
-**Why it matters for your benchmarking:** Touches on multilingual, LLM-as-a-judge, benchmark/dataset, human/stakeholder eval, Indic/code-mixed.
-
-### 11. [Low] [A Digital Philology-Based Translanguaging Framework for Heritage Language Learning and Multilingual Literary Instruction](https://doi.org/10.71086/iajse/v13i4/iajse13144)
-Dildora TOSHEVA, Navruza Xabibullayevna Aliyeva, Dilnavoz Nishonova, Shohidaxon Saidxonova et al. · International Academic Journal of Science and Engineering · 2026-12-31  
-Score 47.0 · matched: hindi, multilingual, rubric · via OpenAlex · [PDF](https://iaiest.com/iaj/index.php/IAJSE/article/download/IAJSE13144/3543)
-
-**Summary:** These heritage language learners come into classrooms that are often based on monolingual principles with a repertoire of languages that is very rich but unevenly developed, and literary education does not typically tap into the entire linguistic repertoire of these learners.
-
-**Why it matters for your benchmarking:** Touches on multilingual, Indic/code-mixed.
-
-### 12. [Medium] [VOICE-AE: automated CTCAE scoring from ambient clinical audio using speech recognition and large language models](https://doi.org/10.1038/s41746-026-03373-z)
-Federico Mastroleo, Mariana Borras-Osorio, Jonathan E. Moonen, Jake A. Jordan et al. · npj Digital Medicine · 2026-12-30  
-Score 44.0 · matched: audio, clinical, patient, speech, voice · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03373-z_reference.pdf)
-
-**Summary:** Treatment-related adverse event documentation is labor-intensive and subject to inter-observer variability. Exact CTCAE grade match was 82.6% and within-one-grade accuracy 99.2%; because grade 0 predominated, a trivial classifier always predicting grade 0 would achieve 76.9% and 93.6% respectively. In a like-for-like comparison restricted to the three expert-cluster raters, mean weighted kappa between VOICE-AE and those experts (0.666) fell just below agreement among the experts themselves (0.681).
-
-**Why it matters for your benchmarking:** Touches on voice/speech, health.
-
-### 13. [Medium] [An AI-Driven framework for Real-Time Multilingual News Aggregation, Transformer-Based Summarization, and Intelligent Information Retrieval](https://doi.org/10.35784/jcsi.10116)
-Syed Azeem Inam, Khawaja Fahad Jawed, Syeda Wajiha Naim · Journal of Computer Sciences Institute · 2026-12-30  
-Score 44.0 · matched: evaluation, hindi, multilingual, speech, text-to-speech · via OpenAlex · [PDF](https://ph.pollub.pl/index.php/jcsi/article/download/10116/5703)
-
-**Summary:** In recent years, the emergence of online news has created an urgent demand for automated systems that can efficiently summarize, retrieve, and present information in an accessible manner.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, Indic/code-mixed.
-
-### 14. [Medium] [Tool Calling and Abstention in Bangla, English, and Banglish: Prompting and Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.47968)
-Hussain Billah, Md Murad Hossain Sarker, Nasrullah Masud, Md Khairul Bashar Bhuiyan et al. · arXiv · 2026-12-30  
-Score 44.0 · matched: bangla, code-mixed, leaderboard, multilingual · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.47968)
-
-**Summary:** When should a language model call a tool, and when should it abstain? We introduce RWB-500, which contains 250 template-generated scenarios, each in all three registers.
+**Summary:** Large language models (LLMs) have shown strong potential in machine translation, yet their performance remains limited in extremely low-resource settings, where omissions, mistranslations, and unsupported generation may occur. We propose LARA-MAPE, a two-stage framework combining Layer-wise Asymmetric Rank Allocation (LARA) with Multi-turn Automated Post-Editing (MAPE). We fine-tune LLaMA-3.1-8B-Instruct using the 2025 Conference on Machine Translation (WMT25) low-resource Indic training data and evaluate it on the FLORES-200 benchmark across six translation directions involving Assamese, …
 
 **Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, Indic/code-mixed.
 
-### 15. [Medium] [Trustworthy Artificial Intelligence in Healthcare: A Comprehensive Review of Ethical Challenges, Clinical Applications, and Responsible Deployment Frameworks](https://doi.org/10.68212/3005-365x.1077)
-Sam Ansari, Dhafar Hamed Abd, Mohammed Alalwan, Wasiq Khan et al. · Mesopotamian Journal of Artificial Intelligence in Healthcare · 2026-12-28  
-Score 41.0 · matched: bias, clinical, evaluation, fairness, healthcare, interpretability, privacy, trustworthy · via OpenAlex · [PDF](https://map.researchcommons.org/cgi/viewcontent.cgi?article=1077&context=mjaih)
-
-**Summary:** The increasing integration of artificial intelligence (AI) into healthcare has created substantial opportunities for improving diagnostic accuracy, clinical risk prediction, medical data generation, and healthcare service delivery.
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, interpretability.
-
-### 16. [High] [Large language models as judges for clinical generative AI evaluation](https://doi.org/10.1038/s41746-026-03248-3)
-Rotem Gershon, Yatir Ben‐Shlomo, Shai Yitzhaki, Amiel Sberro et al. · npj Digital Medicine · 2026-12-30  
-Score 40.0 · matched: clinical, evaluation, llm-as-a-judge, rubric, safety · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03248-3_reference.pdf)
-
-**Summary:** Scalable evaluation of free-form clinical generative AI outputs remains a major barrier to safe deployment. We evaluated agreement between clinicians and LLM judges using 118 clinician-authored, protocol-grounded clinical queries answered by PANDA, a retrieval-augmented clinical decision-support AI system deployed in a tertiary pediatric hospital. LLM judges showed high concordance on text-comparison rubrics such as faithfulness and completeness, but weaker agreement for interpretive dimensions like reasoning and safety.
-
-**Why it matters for your benchmarking:** Touches on LLM-as-a-judge, benchmark/dataset, health.
-
-### 17. [Medium] [Blind spots in AI-assisted healthcare evidence search: multiplatform evaluation of clinical retrieval gaps and risk-of-bias](https://doi.org/10.1038/s41746-026-03277-y)
-Ahmed N. Farrag, Ahmed S. A. Soliman, Chidimma Doris Azubuike, Kimia Zandbiglari et al. · npj Digital Medicine · 2026-12-30  
-Score 39.0 · matched: benchmark, bias, clinical, evaluation, healthcare · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03277-y_reference.pdf)
-
-**Summary:** Retrieval-augmented and LLM-based (RAG-LLM) evidence-search tools, including Consensus, Ai2 Paper Finder, ChatGPT, Gemini, and Claude, are increasingly used by clinicians and researchers. Using a prospectively assembled, non-public gold-standard corpus to avoid benchmark contamination, we assessed five platforms across 15 query formulations. Primary outcomes were formulation-level recall (evidence retrieved per query formulation) and single-query zero-retrieval probability (formulations returning no relevant evidence from a domain); pooled platform recall (evidence retrieved at least once …
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health.
-
-### 18. [Medium] [A Review of Patient-Centered AI Healthcare Service Models: Service Types, Clinical Effectiveness, and an Evaluation Framework](https://doi.org/10.29056/jdmct.2026.12.04)
-Siyeon Yoon, 김용성 · Journal of Digital Media & Culture Technology · 2026-12-31  
-Score 38.0 · matched: clinical, evaluating, evaluation, evaluation framework, healthcare, patient, safety · via OpenAlex · [PDF](http://www.nciss.or.kr/journal/file_down.asp?file_idx=1854)
-
-**Summary:** Advances in generative artificial intelligence (AI), the Internet of Medical Things (IoMT), and wearable technologies are extending healthcare beyond clinical encounters into patients' daily lives and continuous health management.
-
-**Why it matters for your benchmarking:** Touches on health.
-
-### 19. [Medium] [TrajOnco: a multi-agent framework for temporal reasoning over longitudinal EHR for multi-cancer early detection](https://doi.org/10.1038/s41746-026-03377-9)
-Sihang Zeng, Young Won Kim, Wilson Lau, Ehsan Alipour et al. · npj Digital Medicine · 2026-12-30  
-Score 38.0 · matched: benchmark, clinical, evaluation, human evaluation, patient · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03377-9_reference.pdf)
-
-**Summary:** Accurate estimation of cancer risk from longitudinal electronic health records (EHRs) could support earlier detection and improved care, but modeling such complex patient trajectories remains challenging. We present TrajOnco, a training-free, multi-agent large language model (LLM) framework designed for scalable multi-cancer early detection. In zero-shot evaluation, TrajOnco achieved AUROCs of 0.64–0.80, performing comparably to supervised machine learning in a lung cancer benchmark while demonstrating better temporal reasoning than single-agent LLMs.
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, human/stakeholder eval, health.
-
-### 20. [High] [Who Said What in a Shared Room: Constant-State Multi-Speaker Attribution, Room-Presence Privacy, and Paired Evaluation Against Frontier Speech Models](https://doi.org/10.5281/zenodo.25777147)
-Jeno Joseph Giordano · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-29  
-Score 38.0 · matched: asr, audio, benchmark, evaluation, privacy, speech, trustworthy, voice · via OpenAlex
-
-**Summary:** Conversational assistants deployed in shared physical spaces (such as family kitchens, living rooms, and multi-person offices) must track 3 to 6 speakers across 60 to 120 minute conversations as people enter and leave the room, correct themselves mid-sentence, refer to one another, and share private details while others are out of earshot. B6 matches accuracy (Agresti-Min 95% CI [-0.7%, +0.7%]) while running 35.2x faster median TTFT (74.9x at p95) and ~165x lower cost. B6-ARXIV-2026-1229-WHOSAID-ONEPAGER-LATEX.pdf: 1-page academic extended abstract summarizing the benchmark and frontier …
-
-**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
-
-### 21. [Low] [Comparative Analysis of Multilingual Sentiment Analysis Models on Zakat-Related Texts](https://doi.org/10.15405/epct.26121.8)
-Azhar Hamid, Wan Azlan Wan Hassan, Latifah Abd Latib, Raja Mohd Tariqi Raja Lope Ahmad · European Proceedings of Computers and Technology · 2026-12-30  
-Score 38.0 · matched: language-specific, multilingual, tokenization · via OpenAlex · [PDF](https://doi.org/10.15405/epct.26121.8)
-
-**Summary:** Sentiment analysis is crucial for understanding public perception of Zakat institutions, influencing decision-making and service improvement. The objective is to identify the most effective model for sentiment classification and examine the impact of language-specific characteristics on model accuracy. A dataset of Zakat-related texts was collected from social media, forums, and news articles in both languages.
-
-**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, Indic/code-mixed.
-
-### 22. [High] [Detection of Misinformation and Online Abuse with Sentiment Analysis, Deep Learning, Federated Learning, and Blockchain: A Cross-Domain Survey](https://doi.org/10.47836/pjai.1.1.15)
-Anto Arockia Rosaline R, Sharifah Md Yasin, Vijaya Kalavakonda · Pertanika Journal of Artificial Intelligence · 2026-12-31  
-Score 38.0 · matched: evaluation, misinformation, multilingual, privacy, public health · via OpenAlex · [PDF](https://pjai.upm.edu.my/DownloadPdf.ashx?id=15&action=view)
-
-**Summary:** Social media has become a major channel for the spread of misinformation, fake news and cyberbullying, with serious consequences for public health, politics, financial markets and mental well-being. The reviewed results indicate that transformer-based representations and hybrid deep learning architectures generally outperform conventional methods, but comparisons are limited by differing datasets, evaluation protocols and possible data leakage.
-
-**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, health, Indic/code-mixed.
-
-### 23. [Low] [Exploring the influence of domestic violence on adolescent learners’ mental health issues in rural schools](https://doi.org/10.66434/ijssr.v1i2.725)
-Gwanele Clement Tenyane · International Journal of Studies in Systematic Reviews · 2026-12-30  
-Score 36.0 · matched: cultural, domestic violence, mental health · via OpenAlex · [PDF](https://gaerpsy.com/index.php/ijssr/article/download/725/645)
-
-**Summary:** While schools should be places where adolescent learners feel safe and enjoy being, it has become environments where adolescent learners experience so much domestic violence, especially in rural schools.
-
-**Why it matters for your benchmarking:** Touches on health, SRH/IPV.
-
-### 24. [Medium] [Evaluating large language model responses to unsafe clinical instructions](https://doi.org/10.1038/s43856-026-01933-8)
-Mahmud Omar, Reem Agbareia, Jolion McGreevy, Alon Gorenshtein et al. · Communications Medicine · 2026-12-30  
-Score 36.0 · matched: clinical, evaluating, evaluation, evaluation framework, harm, safety · via OpenAlex · [PDF](https://www.nature.com/articles/s43856-026-01933-8_reference.pdf)
-
-**Summary:** Large language models (LLMs) are being integrated into clinical environments where deference to authority can cause harm. Here we show that 1.18 million of 10.1 million outputs (11.7%) select a potentially harmful option.
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health.
-
-### 25. [Medium] [A multi-stage validation framework for trustworthy large-scale clinical information extraction using large language models](https://doi.org/10.1038/s41746-026-03341-7)
-Maria Mahbub, Gregory M. Dams, Josh Arnold, Caitlin Rizy et al. · npj Digital Medicine · 2026-12-30  
-Score 36.0 · matched: annotation, clinical, evaluation, human-in-the-loop, trustworthy · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03341-7_reference.pdf)
-
-**Summary:** Large language models (LLMs) show promise for extracting clinically meaningful information from unstructured health records, yet real-world deployment is constrained by limited scalable, trustworthy validation approaches. We propose a multi-stage validation framework for LLM-based clinical information extraction that enables rigorous assessment under weak supervision by integrating complementary validation strategies. For high-uncertainty cases, the judge LLM showed substantial agreement with subject matter expert.
-
-**Why it matters for your benchmarking:** Touches on health.
-
-### 26. [Low] [Naming and Non-Target Response Patterns in the Dominant Language Among Children with Multilingual Experiences in Kazakhstan](https://doi.org/10.3390/languages0004601075)
-Aliya Zhakupova, Bella Gazdiyeva, И.М. Абишева, Iliyas Alimzhanov et al. · Languages · 2026-12-29  
-Score 36.0 · matched: correction, multilingual · via OpenAlex · [PDF](https://www.mdpi.com/2226-471X/12/1/4/pdf)
-
-**Summary:** Under conditions of multilingual development, distributed language input creates an inherent asymmetry: conceptual knowledge is assumed to develop across languages, whereas access to specific lexical forms may remain uneven. The present study compared noun and verb naming accuracy, as well as the distribution of non-target response types (semantic substitutions, morpho-phonological approximations, lexical innovations, unrelated responses and refusals), among 96 children aged 5–10: monolingual Russian speakers and three groups of Kazakhstani children with different bilingual and multilingual …
-
-**Why it matters for your benchmarking:** Touches on multilingual, multilingual safety.
-
-### 27. [Low] [Multimodal digital biomarker for asthma: complementary roles of vocal, clinical and demographic factors](https://doi.org/10.1038/s41746-026-03465-w)
-Vladimir Despotović, Milena Despotović, Abir Elbéji, Petr V. Nazarov et al. · npj Digital Medicine · 2026-12-30  
-Score 36.0 · matched: clinical, low-resource, voice · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03465-w_reference.pdf)
-
-**Summary:** Asthma affects over 260 million people worldwide, yet diagnosis remains dependent on spirometry and specialist assessment, limiting accessibility in primary care and low-resource settings. We present a multimodal Mixture-of-Experts framework for asthma identification that adaptively combines acoustic embeddings from sustained vowel phonation and reading passage tasks with structured clinical and demographic data.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, health.
-
-### 28. [Low] [Adolescent pregnancy in rural Indigenous communities in Guatemala: a qualitative study](https://doi.org/10.20935/acadphealth8743)
-Diana Carolina Chaparro Buitrago, Olive Wahoush, Andrea Baumann · Academia Global and Public Health · 2026-12-29  
-Score 35.0 · matched: abortion, cultural, culturally, mental health, participatory, reproductive health, sexual and reproductive, sexual violence · via OpenAlex · [PDF](https://www.academia.edu/3071-0324/2/4/10.20935/AcadPHealth8743.pdf)
-
-**Summary:** In Guatemala, Indigenous adolescents experience heightened vulnerability to sexual and reproductive health and rights (SRHR).
-
-**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health, SRH/IPV.
-
-### 29. [Low] [Geometry supports aligned language representations for speaking and listening in hippocampal neurons](https://doi.org/10.1038/s41467-026-79792-z)
-Ana G. Chavez, Xinyuan Yan, Tarana Nigam, Melissa C. Franch et al. · Nature Communications · 2026-12-30  
-Score 35.0 · matched: internal representations, neurons, speech, spoken · via OpenAlex · [PDF](https://www.nature.com/articles/s41467-026-79792-z_reference.pdf)
-
-**Summary:** Internal representations of word meaning support both language understanding in listening and word generation in speaking.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, interpretability.
-
-### 30. [Medium] [A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI](https://doi.org/10.48550/arxiv.2612.46926)
-Bilal Ahmad, Moeen Sandhub, Muhammad Awais · arXiv · 2026-12-28  
-Score 35.0 · matched: benchmark, clinical, evaluating, evaluation, sensitive, test set · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.46926)
-
-**Summary:** Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, …
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health.
-
-### 31. [Low] [Psychology, Mental Well-Being and Public Health: Translating Depth-Psychological Questions and Culturally Informed Perspectives into Measurable Mental Health Service Quality and Safety](https://doi.org/10.84210/jhqs-26000104)
-Mohammad Tayab · 2026-12-30  
-Score 35.0 · matched: culturally, mental health, public health, safety · via OpenAlex · [PDF](https://doi.org/10.84210/jhqs-26000104)
-
-**Summary:** Mental health services are increasingly judged by whether they are safe, effective, person-centred, timely and equitable.
-
-**Why it matters for your benchmarking:** Touches on health, Indic/code-mixed.
-
-### 32. [Medium] [Deterministic Token-Boundary Character-Offset Alignment for Multilingual LLM Extraction via Bit-Parallel Pre-Filtering](https://doi.org/10.5281/zenodo.25780869)
-Ahmed Mustafa · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
-Score 34.0 · matched: multilingual · via OpenAlex
-
-**Summary:** Zero-unsafe Rust core (v0.3.0, Apache-2.0) with PyO3 ABI3 bindings and CLI for deterministic token-boundary character-offset alignment in multilingual LLM extraction.
-
-**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset.
-
-### 33. [Medium] [LexiPulse: A Hybrid Transformer -LLM Framework for Multilingual Legal Complaint Emotion and Urgency Classification with Explainable Routing](https://doi.org/10.5281/zenodo.25750160)
-R. Swarna Teja, K. Subba Reddy, P. Saket Tanav, R. Praveen et al. · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-29  
-Score 34.0 · matched: multilingual · via OpenAlex · [PDF](https://zenodo.org/records/25750161/files/lexipulse-a-hybrid-transformer-llm-framework-for-multilingual-legal-complaint-emotion-and-urgency-cl-IJERTV15IS121287.pdf)
-
-**Summary:** Organisations that receive legal and consumer complaints in bulk still triage most by reading them in arrival order, delaying urgent cases and disadvantaging regional-language complaints. On a 65-item held-out fold and an independent 50-item set, the few-shot LLM gives the strongest urgency agreement (quadratic weighted kappa 0.909 and 0.781), while the fine-tuned transformer (category macro-F1 0.282-0.303) does not outperform a TF-IDF+Naive Bayes baseline (0.301-0.307), a result we report as measured rather than adjusted to expectations.
-
-**Why it matters for your benchmarking:** Touches on multilingual.
-
-### 34. [Low] [Teaching in multilingual classrooms: a metaphor analysis of Czech pedagogical materials for teachers](https://doi.org/10.1080/2331186x.2026.2772189)
-Ekaterina Rycheva · Cogent Education · 2026-12-29  
-Score 34.0 · matched: multilingual · via OpenAlex · [PDF](https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2772189?needAccess=true)
-
-**Summary:** This study examines how multilingual education is conceptualised through metaphor in Czech methodological and instructional materials for teachers working with pupils who learn Czech as an additional language.
-
-**Why it matters for your benchmarking:** Touches on multilingual.
-
-### 35. [High] [Closer Than Ever: Integrating a Lightweight Associative Memory Engine into an LLM's Sparse Layers Yields Unexpected Native Long-Term Memory](https://doi.org/10.5281/zenodo.25749329)
-Sherris (艾浩喆) Isalah · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-29  
-Score 34.0 · matched: audio, benchmark, bias, cross-lingual, subspace, tokenization · via OpenAlex · [PDF](https://zenodo.org/records/25749330/files/Closer_Than_Ever_v1.0_Bilingual.pdf)
-
-**Summary:** Contemporary large language models (LLMs) treat long-term memory as an ever-widening whiteboard: extending context windows to 1M+ tokens, or bolting on dense vector RAG and LLM-summarized memory middleware. In this two-act technical report, we present both an upgraded discrete biomimetic memory kernel and its native architectural fusion inside an open multimodal Transformer—without embeddings, without vector databases, without KV-cache splicing, and without prompt memory injection. On the full 500-question ICLR 2025 LongMemEval-S benchmark (~57.5M raw tokens across 500 x 115K haystacks), …
-
-**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
-
-### 36. [Low] [Clinical Translation of Three-Dimensional Printing in Otolaryngology–Head and Neck Surgery and Ophthalmology Evidence, Barriers, and Opportunities for Resource-Limited Settings a Critical Narrative Review](https://doi.org/10.51244/ijrsi.2026.1312000278)
-Aws Adel Jasim AL HUSSONA, Sana Abdalaziz Alasadi, Shahad Adil Algazaaree, Meena Adel AL HUSSONA · International journal of research and scientific innovation · 2026-12-30  
-Score 34.0 · matched: bias, clinical, evaluation, low-resource, patient, safety · via OpenAlex · [PDF](https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss12-pg3776-3789-202612_pdf.pdf)
-
-**Summary:** Three-dimensional (3D) printing, or additive manufacturing, converts digital models into physical objects and is increasingly used in otolaryngology–head and neck surgery and ophthalmology.
-
-**Why it matters for your benchmarking:** Touches on multilingual, health, Indic/code-mixed.
-
-### 37. [Medium] [Large language model generated patient education materials for antiseizure medications: A blinded cross-sectional comparison of readability, quality, safety-warning coverage and temporal consistency](https://doi.org/10.1016/j.rcsop.2026.100896)
-Maazuddin Mohammed, Mohammed Amer Khan, Syeda Bushra Fatima, Krishana Kumar Sharma et al. · Exploratory Research in Clinical and Social Pharmacy · 2026-12-30  
-Score 33.0 · matched: patient, rubric, safety · via OpenAlex · [PDF](https://www.sciencedirect.com/science/article/pii/S2667276626001940/pdf)
-
-**Summary:** Patients increasingly use large language models (LLMs) for medication information, but the adequacy and stability of their antiseizure medication education are unclear.
-
-**Why it matters for your benchmarking:** Touches on health, Indic/code-mixed.
-
-### 38. [Low] [User perception of AI-generated visual symbols in reproductive health education: Human-computer interaction evidence from China](https://doi.org/10.29063/ajrh2026/v30i23.8)
-Yao Yichen, Abd Jamil · African Journal of Reproductive Health · 2026-12-31  
-Score 32.0 · matched: cultural, culturally, reproductive health, sensitive · via OpenAlex · [PDF](https://www.ajrh.info/index.php/ajrh/article/download/7527/3089)
-
-**Summary:** This study examines user perception of AI-generated visual symbols in reproductive health education from a Human-Computer Interaction (HCI) perspective within the Chinese context.
-
-**Why it matters for your benchmarking:** Touches on health, Indic/code-mixed, SRH/IPV.
-
-### 39. [Medium] [Language-Dependent Artificial Intelligence in Adult Delirium Care: A Scoping Review](https://doi.org/10.70422/612sq368)
-Anais Kolesnikov, Vishnu Mohan · The Pacific Northwest Journal of Surgery · 2026-12-30  
-Score 32.0 · matched: clinical, evaluating, evaluation, non-english, patient, speech · via OpenAlex
-
-**Summary:** Artificial intelligence (AI) approaches increasingly use clinical text, speech, verbal responses, and large language models to support delirium care.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, health.
-
-### 40. [Low] [Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French](https://arxiv.org/abs/2612.48413)
-Yanzhang Wang, Junchi Yao, Yi Xu, Lijie Hu · arXiv · 2026-12-30  
-Score 31.0 · matched: audio, benchmark, correction, evaluating, evaluation, spoken · via arXiv · [PDF](https://arxiv.org/pdf/2612.48413)
-
-**Summary:** Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. To explain this discrepancy, we propose Verdict-Span-Replacement (VSR), a framework that decomposes corrective feedback into error detection, span selection, and replacement generation.
-
-**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
-
-### 41. [Medium] [FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents with memory-augmented configurations](https://doi.org/10.1038/s41746-026-03348-0)
-Youssef Mokssit, Kamalakkannan Ravi, Mengshu Nie, J. Kim et al. · npj Digital Medicine · 2026-12-30  
-Score 31.0 · matched: ablation, benchmarking, clinical, evaluation, healthcare · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03348-0_reference.pdf)
-
-**Summary:** Healthcare data exchange increasingly relies on HL7 FHIR, but FHIR’s implementation complexity creates barriers for clinical workflows. We present FHIR-AgentEval, an extensible evaluation sandbox comprising 43 modular tasks for benchmarking LLM agents on realistic appointment management and genetic testing workflows.
-
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health.
-
-### 42. [Low] [“It’s a bit outside one’s comfort zone” - speech-language pathologists’ experiences of working with people with aphasia and mental ill-health](https://doi.org/10.1080/02687038.2026.2784131)
-Camilla Olsson, Anton Dalström, Ellika Schalling · Aphasiology · 2026-12-28  
-Score 31.0 · matched: clinical, healthcare, mental health, patient, speech · via OpenAlex · [PDF](https://www.tandfonline.com/doi/pdf/10.1080/02687038.2026.2784131?needAccess=true)
-
-**Summary:** International research indicates that people with aphasia experience inadequate support for mental health.
+### 2. [Low] [Cross-cultural adaptation, translation and validation of the Hindi and Marathi versions of the Toronto Extremity Salvage Score (TESS) for patients with extremity tumors](https://doi.org/10.21203/rs.3.rs-11744178/v1)
+Prakash R. Nayak, Prateek Hegde, Ruchi Rao, Hetakshi Shah et al. · Research Square · 2026-12-30  
+Score 54.0 · matched: clinical, cultural, culturally, hindi, marathi, spoken · via OpenAlex · [PDF](https://www.researchsquare.com/article/rs-11744178/v1.pdf)
+
+**Summary:** The Toronto Extremity Salvage Score (TESS) has not been validated in Hindi or Marathi, languages spoken by 600 million and 100 million people worldwide, respectively. Test–retest ICCs ranged from 0.76–0.97, with strong Bland-Altman agreement.
 
 **Why it matters for your benchmarking:** Touches on voice/speech, health, Indic/code-mixed.
 
-### 43. [Low] [ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition](https://doi.org/10.48550/arxiv.2612.46020)
-Mikaël A. Mousse · arXiv · 2026-12-29  
-Score 31.0 · matched: annotation, correction, speech · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.46020)
+### 3. [Low] [Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense](https://doi.org/10.48550/arxiv.2612.48416)
+Arka Dutta, Sivaji Bandyopadhyay · arXiv · 2026-12-30  
+Score 53.0 · matched: benchmark, bengali, cross-lingual, harm, hindi, indic, marathi, multilingual · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.48416)
 
-**Summary:** Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten. We propose ToNiC (Tone-Noise Correction), a forward loss correction applied to the tonal tier of a CTC recogniser, whose noise channel is estimated before training from repeated transcriptions with a directional estimator and kept fixed, without clean labels or the true noise rate.
+**Summary:** Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss over persuasion strategies) yielding script-invariant geometry and a continuous risk score; (ii) a variance-matched SafetyProjection MLP emitting four soft prefix tokens alongside a gated hybrid FAISS retriever …
 
-**Why it matters for your benchmarking:** Touches on voice/speech.
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, Indic/code-mixed, multilingual safety.
 
-### 44. [Low] [In-Situ Simulation for Evaluating New Clinical Spaces: A Comprehensive Framework for Readiness Assessment](https://doi.org/10.5281/zenodo.25754565)
-Indunil Karunarathna, Asoka Karunarathna · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-29  
-Score 31.0 · matched: clinical, evaluating, evaluation, healthcare, patient, safety · via OpenAlex · [PDF](https://zenodo.org/records/25754566/files/In-Situ%20Simulation%20for%20Evaluating%20New%20Clinical%20Spaces.pdf)
+### 4. [High] [SentimentLens: An Explainable Framework Using BERT Transformer for Review Insights in Low-Resource Languages](https://doi.org/10.51846/vol9iss4pp34-44)
+Syed Arham Abbas, Amirita Dewani, Hira Noman, Mariam Memon et al. · Pakistan Journal of Engineering and Technology · 2026-12-30  
+Score 53.0 · matched: code-mixing, interpretability, low-resource, low-resource language, low-resource languages, test set · via OpenAlex · [PDF](https://journals.uol.edu.pk/pakjet/article/download/5687/2620)
 
-**Summary:** Healthcare systems continually evolve, necessitating the creation of new clinical spaces to accommodate changes in care delivery.
+**Summary:** This study provides an Explainable Artificial Intelligence framework, named SentimentLens, for sentiment analysis of Roman Urdu customer evaluations collected from the Daraz e-commerce platform. On the test set, the fine-tuned model achieved an accuracy of 89%, compared with 84% for the best baseline model.
 
-**Why it matters for your benchmarking:** Touches on health.
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, human/stakeholder eval, interpretability.
 
-### 45. [Medium] [Application of Artificial Intelligence for Oral Squamous Cell Carcinoma Management from Diagnosis to Functional Rehabilitation](https://doi.org/10.3390/curroncol0004666908)
-Ruijun Song, Jing Huang, Xinyu Wang, Yuyang Qin et al. · Current Oncology · 2026-12-28  
-Score 31.0 · matched: clinical, evaluation, interpretability, privacy, safety · via OpenAlex · [PDF](https://www.mdpi.com/1718-7729/34/1/14/pdf)
+### 5. [High] [Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study](https://doi.org/10.2196/99797)
+Sina Warmer, Ahmad Idrissi-Yaghir, Kamyar Arzideh, Henning Schäfer et al. · JMIR Medical Informatics · 2026-12-31  
+Score 52.0 · matched: asr, audio, benchmarking, clinical, evaluation, patient, privacy, sensitive · via OpenAlex, PubMed · [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6203313/pdf/)
 
-**Summary:** Oral squamous cell carcinoma (OSCC) remains challenging to manage because of delayed diagnosis, difficulties in assessing surgical margins and postoperative recurrence.
+**Summary:** Medical speech is integral to modern health care workflows, including clinical documentation and report generation. Methods We present MumbleMED, a privacy-by-design framework for scalable fine-tuning of ASR models. Performance was evaluated on 2 TTS datasets (Terminology and Clinical) and the Clinical Speech Benchmarking Dataset comprising 175 professionally recorded reports across 5 document types: discharge letters, radiology reports, pathology reports, surgical reports, and progress notes.
 
-**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, interpretability.
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, health.
 
-### 46. [Medium] [T-Audio: An Audio Large Language Model with Enhanced Tool Use](https://arxiv.org/abs/2612.47781)
-Yilin Chen, Mingan Lin, Xiaoyi Wang, Kaiquan Chen et al. · arXiv · 2026-12-30  
-Score 30.0 · matched: asr, audio, benchmark, speech, spoken, voice · via arXiv, OpenAlex · [PDF](https://arxiv.org/pdf/2612.47781)
+### 6. [Medium] [Development of a hybrid method for multilingual claim decomposition in automated fact-checking systems](https://doi.org/10.15587/2706-5448.2026.370350)
+Карлаш Богдан, Yu. V. Boyko · Technology audit and production reserves · 2026-12-31  
+Score 51.0 · matched: ablation, cross-lingual, evaluation, llm-as-a-judge, low-resource, low-resource languages, multilingual · via OpenAlex
 
-**Summary:** Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. On an internal benchmark of 12,062 spoken requests spanning smart homes, in-vehicle assistants, and mobile applications, T-Audio achieves 93.75% overall accuracy, outperforming the strongest commercial speech baseline by 5.25 percentage points, with particularly large …
+**Summary:** The object of research is the process of automatic decomposition of multilingual compound statements into atomic factual units in automated fact-checking (AFC) systems.
 
-**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
+**Why it matters for your benchmarking:** Touches on multilingual, LLM-as-a-judge.
 
-### 47. [Medium] [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374)
-Zixuan Zhang, Jinxin Zuo, Jinxiang Pang, Yueming Lu et al. · arXiv · 2026-12-30  
-Score 30.0 · matched: annotation, clinical, multilingual, privacy, sensitive · via arXiv · [PDF](https://arxiv.org/pdf/2612.48374)
+### 7. [Medium] [Reimagining Multilingual AI: Generative Models, Linguistic Diversity, and Cultural Preservation](https://doi.org/10.4995/eurocall.2026.25361)
+Ana Niño · The EuroCALL Review · 2026-12-31  
+Score 51.0 · matched: cultural, low-resource, multilingual, participatory · via OpenAlex · [PDF](https://polipapers.upv.es/index.php/eurocall/article/download/25361/19072)
 
-**Summary:** As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background …
+**Summary:** Generative Artificial Intelligence (GenAI) and Neural Machine Translation (NMT) are transforming multilingual communication by merging translation, content creation, and cross-cultural reasoning within shared neural architectures.
 
-**Why it matters for your benchmarking:** Touches on multilingual, LLM-as-a-judge, benchmark/dataset, health, interpretability.
+**Why it matters for your benchmarking:** Touches on multilingual, human/stakeholder eval.
 
-### 48. [Medium] [32 The trust layer: deterministic safety boundaries for AI-led health empowerment](https://doi.org/10.1136/innovations-2026-fhas.32)
-James Siddle, Alistair Connell · 2026-12-30  
-Score 30.0 · matched: chatbot, clinical, evaluation, health advice, healthcare, mental health, patient, safety · via OpenAlex · [PDF](https://innovations.bmj.com/content/bmjinnov/12/Suppl_1/A34.full.pdf)
+### 8. [Low] [Multilingual Hate Speech Detection and Counterspeech Generation: A Comprehensive Survey and Practical Guide](https://doi.org/10.1145/3875013)
+Zahra Safdari Fesaghandis, Suman Kalyan Maity · ACM Computing Surveys · 2026-12-31  
+Score 50.0 · matched: cultural, evaluation, human evaluation, multilingual, speech · via OpenAlex
 
-**Summary:** Problem The NHS must shift care into the community and support people to manage their own health.1 General-purpose large language models (LLMs) could help, and are already widely used: one in seven UK adults has used an AI chatbot for health advice instead of contacting a GP or NHS service.2 However, these tools operate without agreed clinical boundaries. Proposed Solution We propose a vendor-agnostic, deterministic Trust Layer that sits between clinically consequential AI systems and patients.
+**Summary:** Multilingual hate speech detection and counterspeech generation require models and evaluation practices that account for linguistic variation, cultural context, and uneven data availability. We distinguish matched experimental contrasts from cross-study convergence and dataset-specific observations. Dataset-size effects cannot be inferred from cross-language scores alone.
 
-**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health.
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset, human/stakeholder eval.
 
-### 49. [Medium] [An agentic AI system for multi-framework communication coding](https://doi.org/10.1038/s41746-026-03314-w)
-Bohao Yang, Rui Yang, Joshua Biro, Haoyuan Wang et al. · npj Digital Medicine · 2026-12-30  
-Score 30.0 · matched: annotation, bias, clinical, evaluation, patient · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03314-w_reference.pdf)
+### 9. [Medium] [Decoupled Span Detection and Quantization-Robust Model Soups for Multilingual ASR Post-Correction](https://doi.org/10.5281/zenodo.25820132)
+VOMO AI Research Team · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
+Score 49.0 · matched: asr, correction, multilingual, speech · via OpenAlex
 
-**Summary:** Clinical communication is central to patient outcomes, yet large-scale annotation of patient–provider conversations remains labor-intensive, inconsistent, and difficult to scale.
+**Summary:** Large Language Model (LLM) post-correction of Automatic Speech Recognition (ASR) transcripts faces an extreme cost asymmetry: leaving an acoustic typo unfixed is mildly annoying, whereas mutating a correct name, technical term, or negation destroys user trust.
 
-**Why it matters for your benchmarking:** Touches on health.
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual.
 
-### 50. [Low] [Dynamic Evaluation Method for Voice Interaction with an On-Device Large Speech Model in Intelligent Cockpits Under Variable Noise Conditions](https://doi.org/10.3390/vehicles0004732797)
-Zhen Wang, Zehong Yan, Yunfeng Zhu, Xinyu Bo et al. · Vehicles · 2026-12-28  
-Score 30.0 · matched: asr, audio, evaluation, evaluation framework, speech, voice · via OpenAlex · [PDF](https://www.mdpi.com/2624-8921/9/1/10/pdf)
+### 10. [Medium] [A Machine Learning Model for Predicting Political Misinformation on X: Insights from Kenya](https://doi.org/10.59645/5y76q181)
+Patrick Kanyi Wamuyu, Doreen Nkirote Bundi, Gabriel Otieno Okello · The Journal of Informatics · 2026-12-31  
+Score 48.0 · matched: benchmark, culturally, evaluation, human-in-the-loop, misinformation, multilingual · via OpenAlex
 
-**Summary:** Accurately quantifying the performance of on-device large speech models for voice interaction in intelligent cockpits under variable-noise driving conditions remains challenging. At a signal-to-noise ratio (SNR) of 10 dB, sentence-level exact-match accuracy decreased from 96.25% under the clean condition to 89.17%, while intent accuracy decreased from 98.33% to 92.08%. Measuring these outcomes together distinguishes changes in transcription and command accuracy from variation in processing time under the tested conditions.
+**Summary:** Political misinformation on social media threatens democratic accountability, particularly in multilingual, politically polarised environments such as Kenya. Among standalone models, Random Forest (peak CV F1 = 0.911) and XGBoost (0.901) achieved the highest individual scores; a logistic-regression stacking ensemble attained a stable CV F1 of 0.8965 ± 0.0094, outperforming soft voting (0.8441 ± 0.0080) and a zero-shot BART-large-MNLI benchmark (F1 = 0.404). On the unresampled deployment-pipeline evaluation (N = 23,667; 1,144 active non-corrupted features), Platt calibration yielded ROC-AUC = …
 
-**Why it matters for your benchmarking:** Touches on voice/speech.
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, Indic/code-mixed.
 
-### 51. [Low] [Development and Preliminary Evaluation of Persian Multimedia Educational Package Based on Selected NDP3 Components for Teaching Childhood Apraxia of Speech Intervention Principles to Undergraduate Speech Therapy Students: A Pilot Study](https://doi.org/10.21203/rs.3.rs-11840336/v1)
-Sousan Salehi, Hadi Torabi, Zeinab Zamanikia, Raheleh Soltani et al. · Research Square · 2026-12-30  
-Score 30.0 · matched: clinical, evaluation, speech · via OpenAlex · [PDF](https://www.researchsquare.com/article/rs-11840336/v1.pdf?c=1798636311000)
+### 11. [Medium] [A Representation-Level Analysis of Why Simple-Transformation Jailbreaks Bypass the Safety Boundary in the Reasoning Core of LLM Agents](https://doi.org/10.32604/cmes.2027.091592)
+Chanbin Moon, Changhoon Lim, Minyeong Choe, Seunghan Kim et al. · Computer Modeling in Engineering & Sciences · 2027-01-01  
+Score 46.0 · matched: asr, benchmark, evaluating, evaluation, internal representations, refusal direction, safety, voice · via OpenAlex · [PDF](https://www.techscience.com/CMES/online/detail/29482/TSP_CMES_91592.pdf)
 
-**Summary:** Childhood apraxia of speech (CAS) requires specialized intervention approaches, including motor-learning-based methods such as the Nuffield Dyspraxia Programme, Third Edition (NDP3).
+**Summary:** In agentic AI systems built on large language models (LLMs), the safety alignment of the reasoning core serves as a critical security boundary and a key consideration for security-by-design in agent modeling. We confirm that a simple active-to-passive transformation, without any iterative optimization, can bypass refusal: under a stricter controlled setting (single query, T = 0 ), passive transformation yields consistently higher ASR than past-tense rewriting across six instruction-tuned models, and reaches up to 90% ASR for LLaMA 3.1-70B-Instruct on the JailbreakBench (JBB) benchmark (20 …
 
-**Why it matters for your benchmarking:** Touches on voice/speech, health.
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, interpretability, multilingual safety.
 
-### 52. [Low] [Building Readiness for Single-Family Rooms in Neonatal and Paediatric Intensive Care Through Participatory Education: A Mixed Methods Study Protocol](https://doi.org/10.82051/jpncp-2026-1348)
-Silvia Rossi, Giulia Ottonello, Fulvia Esibiti, Simona Serveli et al. · Journal of Pediatric and Neonatal Clinical Practice · 2026-12-29  
-Score 30.0 · matched: cultural, evaluation, healthcare, participatory, sensitive · via OpenAlex · [PDF](https://journals.ieditore.com/index.php/JPNCP/article/download/1348/979)
+### 12. [High] [A First Aid Chatbot for Cholera Infection](https://doi.org/10.5281/zenodo.25833791)
+Adesina Simon Sodiya, Olorunjube James Falana, Joshua Ibukunoluwa Agbaoye · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 45.0 · matched: chatbot, clinical, evaluation, hallucination, low-resource, multilingual, public health, safety · via OpenAlex
 
-**Summary:** The transition from open-bay neonatal and paediatric intensive care units to single-family rooms (SFRs) represents a substantial organisational, cultural and relational change for healthcare professionals.
+**Summary:** Cholera outbreaks remain a serious public health challenge in low-resource areas. Results of evaluation on 30 synthetic clinical profiles indicated 100% accuracy of the triage and no under-triage.
 
-**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health, Indic/code-mixed.
+**Why it matters for your benchmarking:** Touches on multilingual, human/stakeholder eval, health, Indic/code-mixed.
 
-### 53. [Low] [Participatory mapping to co-design hepatitis C risk communication strategies among key populations in Johannesburg, South Africa](https://doi.org/10.1080/09581596.2026.2755675)
-Nyeleti Pretty Chauke, Tivani Phosa Mashamba-Thompson, Kuhlula Maluleke · Critical Public Health · 2026-12-28  
-Score 30.0 · matched: community-based, culturally, health information, healthcare, misinformation, participatory, public health, sensitive · via OpenAlex · [PDF](https://www.tandfonline.com/doi/pdf/10.1080/09581596.2026.2755675?needAccess=true)
+### 13. [Low] [Teacher Choice Matters as Much as Data Volume: Licence-Clean Distillation, Provenance Auditing, and a Wild Benchmark for Lao ASR](https://doi.org/10.5281/zenodo.25816812)
+Outhigone Labounthanh · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 44.0 · matched: asr, audio, benchmark, code-switching, evaluation, low-resource, multilingual, speech · via OpenAlex · [PDF](https://zenodo.org/records/25816813/files/Labounthanh_2026_Lao_ASR.pdf)
 
-**Summary:** Hepatitis C virus (HCV) remains a major public health challenge globally and disproportionately affects key populations.
+**Summary:** Low-resource ASR is usually built by distilling whichever multilingual teacher is available and evaluated on whichever public read-speech set exists. We show that both choices matter for Lao, and that avoiding labels from a non-commercially licensed model need not cost accuracy. On a private wild benchmark of 790 human-transcribed segments, with audio, segmentation, normalization and hyperparameters held fixed, switching the teacher and its label filter from MMS-1B to omnilingual-ASR-1B moves a 244M Whisper student from 0.213 to 0.173 CER, about as much as growing the corpus from 17 to 376 …
 
-**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health.
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
 
-### 54. [Low] [MECGEC: A Multi-Reference and Explainable Benchmark for Chinese Grammatical Error Correction](https://doi.org/10.1038/s41597-026-08469-5)
-Zeyu Hou, Jingbo Sun, Juan Xu · Scientific Data · 2026-12-30  
-Score 30.0 · matched: benchmark, correction, evaluation · via OpenAlex · [PDF](https://www.nature.com/articles/s41597-026-08469-5_reference.pdf)
+### 14. [Medium] [VoiceGuard AI: Dual-Engine Deepfake Voice Detection for Hindi and Kannada](https://doi.org/10.83881/aces.v1-i4-13)
+Kavitha K S, Lishanth N, Chaithanya C Gowda, D S Yashwanth et al. · Advances in Computer Engineering and Science · 2026-12-30  
+Score 44.0 · matched: benchmark, hindi, speech, text-to-speech, voice · via OpenAlex · [PDF](https://revaapublications.org/aces/papers/file/V1-I4-13.pdf)
 
-**Summary:** Driven by the rapid advancement of Large Language Models (LLMs), Chinese Grammatical Error Correction (CGEC) has made substantial progress in recent years. To address this gap, this paper introduces the MECGEC , a M ulti-Reference and E xplainable Benchmark for C hinese G rammatical E rror C orrection. MECGEC dataset contains 3,097 instances covering 4 major categories spanning character, word, sentence and punctuation amount to 14 fine-grained subcategories commonly found in authentic CSL learner compositions.
+**Summary:** Synthetic speech that sounds convincingly human is increasingly used in voice-based fraud, yet most public detectors are built around English data. On a generator-balanced benchmark of 1,732 clips the fused system reached 94.23% accuracy, with a 1.18% false acceptance rate, a 13.85% false rejection rate and an equal error rate of 6.95%, and fusion gave higher accuracy and AUC than either engine alone.
 
-**Why it matters for your benchmarking:** Touches on benchmark/dataset.
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, Indic/code-mixed.
 
-### 55. [Medium] [Prospective deployment of multimodal AI grading for medical student OSCEs](https://doi.org/10.1038/s41746-026-03352-4)
-Huong-Tra Ngo, Ameer Hamza Shakur, Michael J. Holcomb, Shinyoung Kang et al. · npj Digital Medicine · 2026-12-30  
-Score 30.0 · matched: audio, clinical, evaluator, patient, rubric · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03352-4_reference.pdf)
+### 15. [Medium] [Artificial intelligence for medication safety: a practical framework for clinical decision support](https://doi.org/10.3897/pharmacia.73.e207610)
+Muna M. Barakat, Rajaa Alqudah, Lujain F. Alzaghari, Amal A. Akour et al. · Pharmacia · 2026-12-31  
+Score 44.0 · matched: bias, clinical, healthcare, human-in-the-loop, multilingual, patient, safety · via OpenAlex · [PDF](https://pharmacia.pensoft.net/article/207610/download/pdf/)
 
-**Summary:** Structured Clinical Examinations (OSCEs) are central to assessing medical student clinical competence, but human grading imposes substantial burden. We present MAPLES (Multimodal Assessment Pipeline for Learning Encounter Scoring), a rubric-driven zero-shot multimodal LLM system deployed in Fall 2025 for 222 students (72,907 retained item-level scores). In the routed low-scoring review set, tolerant AI–standardized patient evaluator (SPE) agreement was 85.7–92.4% by modality.
+**Summary:** Artificial intelligence (AI) is increasingly being explored for medication safety decision support, including medication prescription screening, medication error detection, adverse drug event prevention, dosing and medication management decision support, clinical pharmacist triage, and, most recently, emerging applications of generative AI.
 
-**Why it matters for your benchmarking:** Touches on voice/speech, LLM-as-a-judge, health.
+**Why it matters for your benchmarking:** Touches on multilingual, health.
 
-### 56. [Medium] [Neuro-symbolic LLM integration in clinical medicine: a systematic review and taxonomy](https://doi.org/10.1038/s41746-026-03364-0)
-Alon Gorenshtein, Mahmud Omar, Yiftach Barash, Girish N. Nadkarni et al. · npj Digital Medicine · 2026-12-30  
-Score 30.0 · matched: benchmark, clinical, evaluation · via OpenAlex · [PDF](https://www.nature.com/articles/s41746-026-03364-0_reference.pdf)
+### 16. [Medium] [Topic Evolution of Indonesian Tweets on MotoGP Mandalika Using BERTopic with Multilingual and Indonesian Embeddings](https://doi.org/10.29303/jcosine.v10i2.807)
+Nurul Anzila Wahyana, Ramaditia Dwiyansaputra · Journal of Computer Science and Informatics Engineering (J-Cosine) · 2026-12-31  
+Score 43.0 · matched: evaluation, multilingual, tokenization · via OpenAlex · [PDF](https://jcosine.if.unram.ac.id/index.php/jcosine/article/download/807/189)
 
-**Summary:** Large language models (LLMs) are entering clinical use, but hallucinations and weak auditability limit deployment. Evidence was retrospective, benchmark, or proof-of-concept; none tested prospective care-affecting deployment.
+**Summary:** MotoGP has been held at the Pertamina Mandalika International Circuit for three consecutive editions (2022–2024). These results suggest that, on normalized Indonesian tweets, a general Indonesian embedding can perform as well as a Twitter-specific one, and that multi-year topic analysis can support the evaluation of recurring sporting events.
+
+**Why it matters for your benchmarking:** Touches on multilingual.
+
+### 17. [Medium] [Evaluating Synthetic Voice Detection in High-Resource and Low-Resource Languages: A Study of Audio Features †](https://doi.org/10.53941/pc.2026.100022)
+Samuel Ebimobowei Johnny, Triphonia Shangwe Kilasara, Assane Gueye, Jema David Ndibwile · Pragmatic Cybersecurity · 2026-12-31  
+Score 41.0 · matched: audio, evaluating, low-resource, low-resource languages, speech, swahili, voice · via OpenAlex · [PDF](https://media.sciltp.com/articles/2612005931/2612005931.pdf)
+
+**Summary:** Voice authentication is an essential authentication method in digital systems. This study evaluated detection accuracy by analyzing complete voice recordings and environmental noise signatures, providing novel insights into the significance of features for synthetic voice detection. Our findings indicate that models trained in Swahili achieved slightly higher detection accuracy on average than those trained in English, though this difference may reflect dataset characteristics such as content, size, or recording conditions rather than an inherent language effect. though this difference may …
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset, Indic/code-mixed.
+
+### 18. [Low] [Language, Ethnicity, and Cultural Identity: A Conceptual Review of Javanese Language](https://doi.org/10.63762/ijolac.v4i2.93)
+Abdul Hafidz Zaid, Mudjia Rahardjo, Ailsa Fionna Nariswari, Neneng Uswatun Khasanah · International Journal of Language and Culture · 2026-12-29  
+Score 41.0 · matched: community-based, cultural, culturally, multilingual, sensitive, speech · via OpenAlex · [PDF](https://ijolac.com/index.php/ojs-ijolac/article/download/93/79)
+
+**Summary:** – Language plays a fundamental role in shaping social reality, maintaining ethnic boundaries, and constructing cultural identity.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, human/stakeholder eval.
+
+### 19. [Low] [SmartSaathi: A Multilingual Android Companion for Senior Citizens](https://doi.org/10.48175/ijarsct-42172)
+Abhijith N Simhadri, Chinmay M, Dhanush N Talanki · International Journal of Advanced Research in Science, Communication and Technology · 2026-12-31  
+Score 41.0 · matched: hindi, multilingual, speech, voice · via OpenAlex · [PDF](https://doi.org/10.48175/ijarsct-42172)
+
+**Summary:** Older adults find it difficult to use mobile applications with complex multi-step user interfaces, small touch targets and screen layouts.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, Indic/code-mixed.
+
+### 20. [Low] [Three Counter-Intuitive Failures in Production Multilingual Speech-to-Text: Hotword Prompt Echo, Local Gain Amplification, and Short-Gap Re-Transcription](https://doi.org/10.5281/zenodo.25820161)
+VOMO AI Research Team · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
+Score 41.0 · matched: asr, audio, multilingual, speech, spoken · via OpenAlex
+
+**Summary:** Production Speech-to-Text (STT) pipelines routinely layer three well-intentioned heuristics onto modern neural ASR models: injecting user custom vocabularies into decoding prompts, applying aggressive local RMS audio gain to rescue faint speech, and triggering diarization-guided sub-second gap re-transcription. Through controlled, zero-user-data ablations strictly on public benchmarks (Earnings22, Earnings22-Cleaned-AA, and synthetic ambient-noise suites) across Whisper-large-v3-turbo and Qwen3-ASR-1.7B, we show all three backfire: (1) attaching a 60-term multi-project user glossary alters …
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
+
+### 21. [Medium] [LittleBloom: A Computer Based Learning Tool For Mentally Challenged Students](https://doi.org/10.56726/irjmets107164)
+International Research Journal of Modernization in Engineering Technology and Science · 2026-12-31  
+Score 40.0 · matched: evaluation, multilingual, privacy, speech, text-to-speech, voice · via OpenAlex · [PDF](https://doi.org/10.56726/irjmets107164)
+
+**Summary:** This paper presents LittleBloom, an inclusive multilingual computer-based learning tool developed to provide structured, visual and interactive learning activities for children who may require additional learning and developmental support.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, health.
+
+### 22. [High] [A Contextualised Systematic Review of Natural Language Processing Approaches for Sentiment and Relationship-Vulnerability Analysis in Ibibio Marital Discourse](https://doi.org/10.51244/ijrsi.2026.1312000262)
+Gabriel Gregory James, Tope Godwin Jimoh, Idara Ndarake Essien, Emenike Gabriel Chukwu et al. · International journal of research and scientific innovation · 2026-12-31  
+Score 39.0 · matched: annotation, benchmark, intimate partner violence, ipv, multilingual · via OpenAlex · [PDF](https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss12-pg3558-3578-202612_pdf.pdf)
+
+**Summary:** Research on African-language sentiment analysis and computational identification of intimate partner violence (IPV) offers methods relevant to the study of marital discourse. The sources inspected did not identify a task-matched, publicly documented Ibibio marital sentiment and vulnerability benchmark; this does not establish its absence.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, SRH/IPV.
+
+### 23. [Low] [How much of an apparent preprocessing gain is benchmark construction? A controlled multi-site evaluation of code-namespace alignment and duplicate handling in patient-level EHR classification](https://doi.org/10.21203/rs.3.rs-11789905/v1)
+Kexiong Dong · Research Square · 2026-12-30  
+Score 39.0 · matched: benchmark, clinical, evaluation, patient · via OpenAlex · [PDF](https://www.researchsquare.com/article/rs-11789905/v1.pdf?c=1798668740000)
+
+**Summary:** Preprocessing choices in multi-site clinical prediction are usually reported as aggregate performance gains. A gain, however, may come from repairing an artifact of the benchmark rather than from the preprocessing step being credited. At 10% missingness, the area under the receiver-operating-characteristic curve (AUROC) rose from 0.8374 to 0.8800; +0.0404 was removal of a benchmark-injected site prefix and +0.0022 was formatting, unit and fingerprint processing.
 
 **Why it matters for your benchmarking:** Touches on benchmark/dataset, health.
 
-### 57. [Medium] [18 Wellness washing in consumer health applications: protecting migrant users from hidden clinical inferences and consent risks](https://doi.org/10.1136/innovations-2026-fhas.18)
-Toan Quoc Nguyen, Josephine Pui‐Hing Wong · 2026-12-30  
-Score 30.0 · matched: clinical, evaluation, mental health, privacy, safety, sensitive · via OpenAlex
+### 24. [Medium] [CiviPilot X Pro: Checked Natural-Language House Planning in Marathi, Hindi and English with Consistent 2D, 3D and CAD Output](https://doi.org/10.48175/ijarsct-42181)
+Siddhi Sharad Shinde, Riya Kamlakar Shinde, Chetana Bharat Pawar, Ritu Pundalik Pawar et al. · International Journal of Advanced Research in Science, Communication and Technology · 2026-12-31  
+Score 39.0 · matched: hindi, marathi, voice · via OpenAlex · [PDF](https://doi.org/10.48175/ijarsct-42181)
 
-**Summary:** Some consumer wellness apps present themselves as lifestyle tools, while the data they collect may support sensitive health inferences, including about cognition and neurological state.
+**Summary:** A family can describe the house it wants in one sentence, but turning that sentence into a correct floor plan needs drawing skill and usually English.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, Indic/code-mixed.
+
+### 25. [Medium] [Artificial Intelligence in Healthcare: Promise, Pitfalls, and the Primacy of Ethics](https://doi.org/10.5281/zenodo.25563259)
+Md. Abdus Salam · Zenodo (CERN European Organization for Nuclear Research) · 2027-01-01  
+Score 39.0 · matched: bangla, bias, clinical, fairness, health information, healthcare, low-resource, patient · via OpenAlex
+
+**Summary:** EDITORIAL Artificial Intelligence in Healthcare: Promise, Pitfalls, and the Primacy of Ethics Artificial intelligence (AI) is no longer a distant prospect in medicine. A scoping review of randomized trials found that most included studies reported improvement in their primary endpoints, often diagnostic or process measures; however, many were single-centre studies with limited reporting of population diversity and real-world implementation.2 A 2026 randomized study involving physicians in Pakistan reported improved diagnostic-reasoning scores when trained physicians had access to a large …
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, health.
+
+### 26. [Medium] [Hybrid Lexical-Semantic Safety Gating for Relationship Coaching Dialogues: Crisis Triage, High-Risk Intent Refusal, and Non-Clinical Boundary Enforcement](https://doi.org/10.5281/zenodo.25788610)
+Shiwen Yu, Chi Fai Chung · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
+Score 38.0 · matched: benchmark, clinical, intimate partner violence, ipv, safety · via OpenAlex · [PDF](https://zenodo.org/records/25788611/files/paper1-crisis-detection.pdf)
+
+**Summary:** Consumer relationship-advice applications regularly receive pasted text messages and chat screenshots that cross from ordinary romantic conflict into acute safety emergencies, including suicidal ideation, partner suicide coercion, intimate partner violence (IPV), stalking, non-consensual intimate image (NCII) extortion, minor vulnerability, and explicit sexual-content generation requests. Evaluated on a 200-item stratified benchmark across eight positive and confusable-negative strata alongside a 50-item multimodal regression suite, we measure precision, recall, F1, false-positive rates on …
+
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, multilingual safety, SRH/IPV.
+
+### 27. [Medium] [A Framework for Intelligent Cyberattack Incident Reporting in Low-Resource Nigerian Languages](https://doi.org/10.5281/zenodo.25833809)
+Effiong Victor Inemesit · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 38.0 · matched: audio, benchmark, evaluation, low-resource, multilingual · via OpenAlex
+
+**Summary:** Cybercrime underreporting in Nigeria is driven not only by low awareness of official channels but also by language and literacy barriers on English-only incident-reporting platforms. The benchmark quantifies code-switch detection, threshold sensitivity, language-aware routing, and forensic-gate decisions. Human translation quality, end-to-end LLM latency, and participant usability are explicitly distinguished from the computational benchmark because those measures require execution of the deployed external services and human participants.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
+
+### 28. [Medium] [A cascaded neural English-text-to-Hausa-speech framework for low-resource language processing](https://doi.org/10.53982/aijnas.2026.0604.13-j)
+Josephine Olamatanmi Mebawondu, Tolani Grace Oluwatoki, Damilola Bakare · ABUAD International Journal of Natural and Applied Sciences · 2026-12-31  
+Score 38.0 · matched: asr, low-resource, low-resource language, speech, spoken, test set, text-to-speech, voice · via OpenAlex
+
+**Summary:** Text-to-Speech (TTS) technology supports accessibility, inclusivity, and efficient information delivery, yet most neural TTS systems serve high resource languages.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
+
+### 29. [Low] [Multi-Speaker, Context-Aware Speech Understanding for India's Linguistic Diversity](https://doi.org/10.5281/zenodo.25783337)
+Arabinda Sarkar · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
+Score 38.0 · matched: benchmark, indic, speech · via OpenAlex · [PDF](https://zenodo.org/records/25783339/files/SOBDO-LIPI_PhD_Proposal.pdf)
+
+**Summary:** This research proposal presents SOBDO-LIPI, a speech understanding system for noisy, multi-speaker, code-switched conversations in Indian languages. It focuses on speaker-attributed transcription, dialect adaptation and a proposed benchmark, INDIC-MULTI, with coded phrases in real time live call recordsas a case study.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset, Indic/code-mixed.
+
+### 30. [Low] [Natural Language Processing of Semantic Similarity in Schizophrenia Spectrum Disorder: A Systematic Review and Meta-Analysis](https://doi.org/10.1093/schizbullopen/sgag048)
+Kexin Zhang, Xiaolin Yin, Wen Bian, Chengcheng Pu et al. · Schizophrenia Bulletin Open · 2026-12-30  
+Score 38.0 · matched: clinical, multilingual, speech, spoken · via OpenAlex · [PDF](https://academic.oup.com/schizbullopen/advance-article-pdf/doi/10.1093/schizbullopen/sgag048/75574289/sgag048.pdf)
+
+**Summary:** and Hypothesis Computational semantic similarity is increasingly used to quantify language impairments in schizophrenia spectrum disorders (SSD), but the consistency and task specificity of case–control differences remain unclear.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, health, Indic/code-mixed.
+
+### 31. [Low] [Stakeholder Differences in Perceptions of the Nursing Education–Practice Gap in a Low- Resource Healthcare System: A Cross-Sectional Study in Cameroon](https://doi.org/10.21203/rs.3.rs-11040959/v1)
+Tatah Promise Yosimbi, Mary Bi Suh Atanga, Peter Tambi Agborbechem · Research Square · 2026-12-30  
+Score 37.0 · matched: clinical, healthcare, low-resource, stakeholder · via OpenAlex · [PDF](https://www.researchsquare.com/article/rs-11040959/v1.pdf?c=1798654417000)
+
+**Summary:** The transition from nursing education to professional practice may reveal discrepancies between educational preparation and clinical expectations.
+
+**Why it matters for your benchmarking:** Touches on multilingual, human/stakeholder eval, health.
+
+### 32. [Low] [FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery](https://arxiv.org/abs/2612.50110)
+Yewei Zhou, Xinru Wang, Yihua Teng, Xudong Xie et al. · arXiv · 2026-12-31  
+Score 36.0 · matched: benchmark, benchmarking, evaluating, evaluation, evaluation framework, speech, voice · via arXiv, OpenAlex · [PDF](https://arxiv.org/pdf/2612.50110)
+
+**Summary:** Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
+
+### 33. [Medium] [PAMPA: Photos And Multilingual Polygon Annotations](https://doi.org/10.48550/arxiv.2612.48898)
+Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato, Hugo Riffaud de Turckheim et al. · arXiv · 2026-12-30  
+Score 36.0 · matched: benchmark, multilingual · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.48898)
+
+**Summary:** Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset.
+
+### 34. [High] [A Standardized-Patient Method for Pre-clinical Evaluation of a Patient-Facing Generative AI Chatbot.](https://pubmed.ncbi.nlm.nih.gov/43259683/)
+Tauseef I Mamun, Amogh Ananda Rao, Jennifer W Rhodes, William Martinez et al. · medRxiv : the preprint server for health sciences · 2026  
+Score 36.0 · matched: chatbot, clinical, correction, evaluation, harm, patient, safety, voice · via PubMed · [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501399/pdf/)
+
+**Summary:** Criteria for the evidence needed before a generative AI chatbot enters clinical use are not clearly defined.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, health.
+
+### 35. [Medium] [The Power to Determine Who Counts: Artificial Intelligence and the Selection of Cases in Performance Measurement](https://doi.org/10.5281/zenodo.25829200)
+Alexandra Cary · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 35.0 · matched: benchmark, chatbot, clinical, evaluating, evaluation, patient · via OpenAlex
+
+**Summary:** In October 2024, the United States Social Security Administration reported an average speed of answer of 13 minutes. Telephone performance can be examined against incoming calls, appointment performance against initial requests, software verification against the tests specified before execution, benchmark performance
+
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, Indic/code-mixed.
+
+### 36. [Low] [Mental health literacy and associated mental health challenges among adolescents and young people living with HIV in rural Kenya: A mixed-methods cross-sectional study](https://doi.org/10.1371/journal.pmen.0000652)
+Edna Nyang’echi, Justus O. S. Osero, Ruth Gathoni Mbugua, Joy Anyira · PLOS Mental Health · 2026-12-30  
+Score 35.0 · matched: health information, hiv, mental health, patient, stigma · via OpenAlex · [PDF](https://journals.plos.org/mentalhealth/article/file?id=10.1371/journal.pmen.0000652&type=printable)
+
+**Summary:** Adolescents and young people (AYP) living with HIV are disproportionately affected by mental health challenges, yet evidence on their knowledge and help-seeking behaviour in rural Kenya remains limited.
 
 **Why it matters for your benchmarking:** Touches on health, Indic/code-mixed.
 
-### 58. [Low] [DIGITAL SYMPTOM CHECKERS IN PRIMARY CARE: CLINICAL SAFETY, PATIENT TRUST, AND EQUITY IN DIGITAL TRIAGE](https://doi.org/10.31435/ijitss.4(52).2026.7101)
-Justyna STANEK, Aleksandra Perłowska, Magdalena Sukar, Katarzyna Marszałek et al. · International Journal of Innovative Technologies in Social Science · 2026-12-29  
-Score 30.0 · matched: clinical, evaluation, patient, privacy, safety · via OpenAlex · [PDF](https://rspublisher.org/index.php/ijitss/article/download/7101/5482)
+### 37. [Medium] [Audio Deepfake Detection: A Comprehensive Survey](https://doi.org/10.1145/3878289)
+Raghavendra Ramachandra, P. N. Aravinda Reddy, Pasupuleti Venkatesh, Dileep Aroor Dinesh et al. · ACM Computing Surveys · 2026-12-31  
+Score 35.0 · matched: audio, evaluation, multilingual, speech, voice · via OpenAlex
 
-**Summary:** Symptom checkers may guide care-seeking, but their advice can also affect patient decisions and clinical care. Aim: To review evidence on their accuracy, use, safety, trust, and equity. Results: Accuracy varied by tool, condition, and study design.
+**Summary:** Audio deepfake detection has become an important problem in speech and multimedia forensics as speech synthesis and voice conversion systems have advanced. The results show that low in-domain error does not reliably predict cross condition performance and that In-the-Wild performance varies substantially with training data, adaptation strategy and back end configuration.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, multilingual, benchmark/dataset.
+
+### 38. [Medium] [CIMA: Toolkit for Circuit Investigation and Model Analysis](https://arxiv.org/abs/2612.49266)
+Nura Aljaafari, André Freitas · arXiv · 2026-12-30  
+Score 34.0 · matched: activation patching, benchmark, causal tracing, evaluation, logit lens, mechanistic, probing · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.49266)
+
+**Summary:** Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can generate or import contrastive prompts, filter them for a model, discover candidate circuits with eight methods and evaluate them with benchmark metrics, reference circuits, hypothesis tests and four ablations.
+
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, interpretability.
+
+### 39. [Low] [When more students get a turn: Root cause analysis in multilingual classrooms](https://doi.org/10.5281/zenodo.25778606)
+Martin Tanwie Fonjong · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-29  
+Score 34.0 · matched: multilingual · via OpenAlex · [PDF](https://zenodo.org/records/25778607/files/FEBC_RCA_Working_Paper.pdf)
+
+**Summary:** FEBC Working Paper Series | Version 1.0 | Conceptual working paper — not peer reviewed. The author independently reviewed the manuscript and accepts responsibility for its scholarly content, argument, accuracy and final wording.
+
+**Why it matters for your benchmarking:** Touches on multilingual.
+
+### 40. [Medium] [What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure](https://arxiv.org/abs/2612.50644)
+Hadi Al Khansa, Chaymaa Abbas, Mariette Awad · arXiv · 2026-12-31  
+Score 33.0 · matched: benchmark, evaluation, fairness, multilingual, safety · via arXiv · [PDF](https://arxiv.org/pdf/2612.50644)
+
+**Summary:** As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset.
+
+### 41. [High] [BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers](https://doi.org/10.48550/arxiv.2612.48750)
+A.S. Bochkov · arXiv · 2026-12-30  
+Score 33.0 · matched: multilingual, test set · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.48750)
+
+**Summary:** Published language model tokenizers encode structural information acquired during large-scale vocabulary construction. We show that vocabulary aggregation can eliminate intermediate sequences required for binary byte-level construction and evaluate a deterministic UTF-8 prerequisite recovery procedure. We introduce BVV-ASM, a budget-constrained synthesis method combining normalized cross-tokenizer rank evidence, event-driven dependency scheduling, and optional script-balanced vocabulary allocation.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset.
+
+### 42. [Medium] [DESIGN AND EVALUATION FRAMEWORK OF AN AI-POWERED VOICE-BASED HUMAN–COMPUTER INTERACTION SYSTEM: FOR NIGERIAN ENGLISH SPEAKERS](https://iorms.org.ng/journal/index.php/ijorms/article/view/53)
+Prisca Ijeoma Okochi, Enefiok Etuk, Ugboaja Samuel Gregory, Chioma Grace Nwankwo et al. · IORMS Journal of Operational Research and Management Science · 2026-12-29  
+Score 33.0 · matched: asr, evaluating, evaluation, evaluation framework, speech, spoken, voice · via OpenAlex · [PDF](https://iorms.org.ng/journal/index.php/ijorms/article/download/53/46)
+
+**Summary:** Voice-based AI is changing how people interact with computers, allowing natural speech to replace input methods such as keyboards and touchscreens. The proposed evaluation covers speech-recognition accuracy, Word Error Rate (WER), intent-classification accuracy, task-completion rate, response time and usability, with explicit reporting of speaker-group variation and confidence intervals.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
+
+### 43. [Low] [FROM THE CHILD WHO OBSERVED IN SILENCE TO THE SCIENTIST WHO BUILDS WITHOUT PERMISSION: Academic Manifesto for Intellectual Sovereignty, Open Science, and the Epistemology of Practice from the Global South](https://doi.org/10.17613/zhrhj-rt751)
+Dieudelin Robert, Editorial Committee (IIAEC) International Institutional Academic · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-30  
+Score 33.0 · matched: bias, cultural, multilingual, patient · via OpenAlex · [PDF](https://works.hcommons.org/records/h0dh3-6qd90/files/FROM%20THE%20CHILD%20WHO%20OBSERVED%20IN%20SILENCE%20TO%20THE%20SCIENTIST%20WHO%20BUILDS%20WITHOUT%20PERMISSION.pdf)
+
+**Summary:** FROM THE CHILD WHO OBSERVED IN SILENCE TO THE SCIENTIST WHO BUILDS WITHOUT PERMISSION: Academic Manifesto for Intellectual Sovereignty, Open Science, and the Epistemology of Practice from the Global South | # OFFICIAL DOCUMENTATION OF THE WORK — REGISTRATION FOR SCIENTIFIC AND BIBLIOGRAPHIC REPOSITORIES ## FROM THE CHILD WHO OBSERVED IN SILENCE TO THE SCIENTIST WHO BUILDS WITHOUT PERMISSION ### Academic Manifesto for Intellectual Sovereignty, Open Science, and the Epistemology of Practice from the Global South EDITION: First Official Edition in English — December 2026 (Derived multilingual …
+
+**Why it matters for your benchmarking:** Touches on multilingual, human/stakeholder eval, health, Indic/code-mixed.
+
+### 44. [Medium] [Intentlock-Rag: Detection and Mitigation of Indirect Prompt Injection in Retrieval-Augmented Generation Systems](https://doi.org/10.38124/ijisrt/26dec1203)
+Rishav Bhardwaz, N. D. Patel, Hemraj Shobharam Lamkuche, Devraj Vishnu · International Journal of Innovative Science and Research Technology (IJISRT) · 2026-12-31  
+Score 32.0 · matched: evaluation, hindi, multilingual, test set · via OpenAlex · [PDF](https://www.ijisrt.com/assets/upload/files/IJISRT26DEC1203.pdf)
+
+**Summary:** Retrieval-Augmented Generation (RAG) allows a Large Language Model (LLM) to answer questions using documents fetched from an external knowledge source at query time. The planned measures are attack success rate, benign task success, false positive rate, source accuracy, abstention rate and latency overhead, with 95% confidence intervals and paired statistical tests.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, Indic/code-mixed.
+
+### 45. [High] [Reading Is Not Extracting: A Survey of Vision-Language Models for Handwritten Form Digitisation, Their Failure Modes, and Low-Resource Deployment](https://doi.org/10.5281/zenodo.25803547)
+Lingaswamy Dacharam · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 32.0 · matched: clinical, evaluation, low-resource, privacy · via OpenAlex · [PDF](https://zenodo.org/records/25803548/files/reading-is-not-extracting.pdf)
+
+**Summary:** This survey reviews recent published evidence on how vision-language models perform on handwritten documents, why they fail, and how they can be deployed under hardware and privacy constraints. It covers accuracy on structured clinical forms and unconstrained handwriting, the Prior-Driven Error analysis of model hallucinations, reported costs of commercial and open-source tools, recommended practices for local low-resource deployment, and open research problems.
+
+**Why it matters for your benchmarking:** Touches on multilingual, benchmark/dataset, health.
+
+### 46. [Low] [Developing a Conceptual Framework for Person‐Centred Family Planning Services Using mHealth Applications](https://doi.org/10.1002/nop2.71153)
+Love Bukola Ayamolowo, Nadine N. Rall, Sindiwe James · Nursing Open · 2026-12-31  
+Score 32.0 · matched: family planning, healthcare, patient, stakeholder · via OpenAlex · [PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nop2.71153)
+
+**Summary:** To develop a conceptual framework for strengthening person-centred family planning (FP) services through mobile health (mHealth) applications in rural southwestern Nigeria.
+
+**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health.
+
+### 47. [Medium] [Hidden Tokenization Tax in Masked Diffusion Language Models](https://arxiv.org/abs/2612.50054)
+Ekaterina Alimaskina, Vsevolod Piskunov, Gleb L'vovich Molodtsov, Aleksandr Nikolaevich Beznosikov · arXiv · 2026-12-31  
+Score 32.0 · matched: multilingual, tokenization · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.50054)
+
+**Summary:** Masked diffusion language models generate text by revealing masked tokens, often several at once.
+
+**Why it matters for your benchmarking:** Touches on multilingual.
+
+### 48. [Medium] [Adversarial Machine Learning in Medical and Military AI: A Systematic Cross-Domain Survey of Threat Models, Robustness Evaluation, and Safety Consequences](https://doi.org/10.32604/cmc.2026.086551)
+Meghdad Biyari, Chung-Chian Hsu, Arthur Chang, Shahab S. Band · Computers, Materials & Continua · 2027-01-01  
+Score 32.0 · matched: benchmark, clinical, evaluation, harm, safety · via OpenAlex · [PDF](https://cdn.techscience.cn/files/onlinefirst/2026/11.13/TSP_CMC_86551/TSP_CMC_86551.pdf)
+
+**Summary:** Artificial intelligence has been applied in safety-critical medical and military applications increasingly, where model failure may lead to clinical harm, mission degradation, or unsafe autonomous behavior. The presented survey offers a unified taxonomy of adversarial attack surfaces, a comparison of threat-model realism, a synthesis of defense-evaluation practices, and a cross-domain discussion of future benchmark needs.
+
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, Indic/code-mixed.
+
+### 49. [Medium] [Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety](https://arxiv.org/abs/2612.49823)
+Riyansh Kallu, Renesa Bhardwaj, Nirvaan Kohli, Arjun Monie et al. · arXiv · 2026-12-31  
+Score 32.0 · matched: harm, safety, steering · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.49823)
+
+**Summary:** Activation steering toward refusal makes a language model decline more harmful requests, and applied to every prompt it also refuses ordinary ones. On H2O-Danube2-1.8B-chat, always-on steering raises coherent refusal of should-decline prompts from 35.2% to 70.7%, raises over-refusal of answerable OR-Bench prompts from 4.6% to 43.7%, and lowers MMLU accuracy by 2.65 percentage points.
+
+**Why it matters for your benchmarking:** Touches on interpretability, multilingual safety.
+
+### 50. [Low] [Artificial intelligence and public health strategies for suicide prevention: a scoping review and preventive framework](https://doi.org/10.62992/ec3cav53)
+Emem Udedeh, Chukwuemeka Uhiom, Sulemana Saibu, Chukwunwike Enyi et al. · International Journal of Public Health Asia Pacific (IJPHAP) · 2026-12-31  
+Score 31.0 · matched: community-based, culturally, healthcare, mental health, public health, sensitive · via OpenAlex · [PDF](https://ijphap.com/index.php/home/article/download/191/228)
+
+**Summary:** Suicide prevention requires a comprehensive approach that addresses the complex interplay of factors contributing to suicidal behaviour.
+
+**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health.
+
+### 51. [Low] [Generative AI-Assisted Clinical Documentation: A Critical Review of Effectiveness, Patient Safety, and Conditions for Use in Medical Informatics](https://doi.org/10.56158/jcbcm.2026.1.02.15)
+Cihan Bildirici, Mehmet Demirok, Mehmet Ali Şimşek · Journal of Computational Bioengineering and Clinical Medicine · 2026-12-30  
+Score 31.0 · matched: clinical, patient, safety, speech · via OpenAlex · [PDF](https://www.jcbcm.com/index.php/jcbcm/article/download/16/12)
+
+**Summary:** Clinical documentation is essential for continuity of care and patient safety, but it also accounts for a large share of the time and attention required to work with electronic health records.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, health.
+
+### 52. [Medium] [Scripted Evaluation of Safety Mechanisms and Vulnerabilities in a Small Language Model for an Egyptian Arabic Healthcare Chatbot for Older Adults](https://doi.org/10.66279/njvk3x39)
+Ahmed Yasser, Rana Gebril Mostafa Ali, Waad Mahmoud Mohamed Ali, Salma Abdo Mahrous Said Ahmed · Computational Discovery and Intelligent Systems (CDIS) · 2026-12-31  
+Score 30.0 · matched: chatbot, clinical, evaluation, healthcare, patient, safety · via OpenAlex
+
+**Summary:** Evidence on the safety of health chatbots that converse in Egyptian Arabic is lacking in the sources reviewed.
 
 **Why it matters for your benchmarking:** Touches on health.
 
-### 59. [Low] [When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates](https://doi.org/10.48550/arxiv.2612.46938)
-Yuheng Zhang, Yuxuan Zhou, Xinshuai Guo, Tianchi Xu et al. · arXiv · 2026-12-29  
-Score 30.0 · matched: audio, benchmark, speech · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.46938)
+### 53. [Medium] [Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis](https://doi.org/10.2196/91909)
+Yasi Mojab, Albert Rizzo, Eunjoo H.K. Pacifici, Gauri G. Rao et al. · Journal of Medical Internet Research · 2026-12-31  
+Score 30.0 · matched: chatbot, patient, rubric, safety · via OpenAlex, PubMed · [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7486909/pdf/)
 
-**Summary:** Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. Retaining the first third of the encoder reduces median inference latency by 46\% and achieves a mean equal error rate (EER) of 4.47\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s.
+**Summary:** As generative AI tools become increasingly integrated into health care, their reliability and safety in providing personalized medication counseling have not been assessed. Scoring focused on information accuracy, safety, communication, and referral to a health care provider when necessary. ChatGPT-4o achieved the highest domain-specific scores, with reviewer 1 assigning ≥90% in “accuracy of drug information,” “referral to health care provider,” and “missing dose of medication intervention.” Reviewer 2 similarly rated ChatGPT-4o highly, with scores of 88.8% (3.55/4) for referral to health …
+
+**Why it matters for your benchmarking:** Touches on health, Indic/code-mixed.
+
+### 54. [Low] [Evaluating AI-powered dubbing platforms for Arabic-to-English audiovisual translation](https://doi.org/10.58256/q1t22s61)
+Maysa Ahmad, Mohammed M. Obeidat, Mohammad Alqatawna, Sajjad Shah et al. · Research Journal in Advanced Humanities · 2027-01-01  
+Score 30.0 · matched: culturally, evaluating, speech, voice · via OpenAlex · [PDF](https://royalliteglobal.com/advanced-humanities/article/download/3116/1462/9141)
+
+**Summary:** Artificial intelligence dubbing offers a faster approach to audiovisual localisation by replacing original dialogue with automatically translated and synthesised speech. Using a one-minute excerpt from the Egyptian play العيال كبرت, the study compares translation quality in terms of fluency, accuracy, and style, alongside technical performance in voice quality and speech flow.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, Indic/code-mixed.
+
+### 55. [Low] [Exploring barriers and facilitators of utilization of modern contraceptives among women with disabilities in Apam, Central Region of Ghana](https://doi.org/10.3389/frph.2026.2022921)
+Emmanuella Florence Odi Asiedu, Hephzibah Eyram Gyimah, Abigail Ohemaa Mensah, Yvonne Yawa Battanis et al. · Frontiers in Reproductive Health · 2026-12-31  
+Score 30.0 · matched: audio, family planning, reproductive health, sexual and reproductive, speech · via OpenAlex · [PDF](https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2026.2022921/pdf)
+
+**Summary:** About 1.3 billion people, 16% of the world's population, live with a significant disability.
+
+**Why it matters for your benchmarking:** Touches on voice/speech, human/stakeholder eval, health, SRH/IPV.
+
+### 56. [Low] [Robust Streaming ASR with Decoupled Separation and Recognition](https://arxiv.org/abs/2612.49410)
+Yufeng Yang, Cheng Yu, Vahid Ahmadi Kalkhorani, DeLiang Wang · arXiv · 2026-12-30  
+Score 30.0 · matched: asr, benchmark, speech · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.49410)
+
+**Summary:** Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications. In this work, we propose a decoupled framework that leverages an online speech separation frontend, and a streaming ASR backend trained only on clean speech, for robust streaming ASR. We benchmark the proposed approach on LibriSpeech, CHiME-4, and LibriCSS datasets, and demonstrate that the decoupled framework consistently outperforms the MCT-based baselines for streaming ASR.
 
 **Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
 
-### 60. [Low] [VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders](https://arxiv.org/abs/2612.47688)
-Ruikang Zhan, Yuanjun Zhao, Pengcheng Gong, Yuntao Wu · arXiv · 2026-12-30  
-Score 30.0 · matched: evaluation, representation space, speech, subspace · via OpenAlex · [PDF](https://arxiv.org/pdf/2612.47688)
+### 57. [Low] [Five-Hub Partitioning for Embodied and Long-Lived Intelligent Agents: Memory, Intelligence, Reasoning, Logic, and Affect as Separable Contracts](https://doi.org/10.5281/zenodo.25833286)
+Yao Ling · Zenodo (CERN European Organization for Nuclear Research) · 2026-12-31  
+Score 30.0 · matched: ablation, annotation, evaluation, hallucination, human evaluation, safety · via OpenAlex
 
-**Summary:** Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations.
+**Summary:** Submission status statement (human-dependent items and ethics review: not conducted): no human annotation, human evaluation, user study, or ethics review was conducted (all PENDING); no participants were recruited, no personal data were collected, and no human labels or ratings exist; no ethics application was submitted and no IRB approval was obtained. We propose a five-hub partition: a Memory Hub (M) for encoding, consolidation, versioning/temporal validity, conflict surfacing, retrieval, forgetting/deletion, and consent boundaries of episodic, semantic, procedural, and spatial memory …
 
-**Why it matters for your benchmarking:** Touches on voice/speech, benchmark/dataset.
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, human/stakeholder eval.
+
+### 58. [Low] [Association of Chemsex and Risk of Hepatitis‐C Infections: A Systematic Review and Meta‐Analysis](https://doi.org/10.1002/hsr2.73742)
+Aftab Ullah, Sandeep Jotiram Patil, Shubham Kumar, Wahby Mohammed Babaresh · Health Science Reports · 2026-12-31  
+Score 30.0 · matched: clinical, evaluating, harm, hiv, public health, sexual health · via OpenAlex · [PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.73742)
+
+**Summary:** Hepatitis C virus (HCV) infection remains an important public health concern, particularly among populations exposed to sexual and drug‐related risk factors.
+
+**Why it matters for your benchmarking:** Touches on health, SRH/IPV.
+
+### 59. [Low] [Nursing Workload and Its Implications for Patient Safety and Quality of Care in Hospital Inpatient Settings: A Scoping Review](https://doi.org/10.58723/abdigermas.v4i3.869)
+Ade Rio Suhardani, Irman Somantri, Ati Surya Mediawati · Jurnal Ilmiah Pengabdian Masyarakat Bidang Kesehatan (Abdigermas) · 2026-12-30  
+Score 30.0 · matched: evaluating, patient, public health, safety · via OpenAlex · [PDF](https://ejournal.gomit.id/abdigermas/article/download/869/699)
+
+**Summary:** Although nursing workload spans multiple dimensions and correlates with both patient safety and care quality, inconsistent measurement strategies hinder clear interpretation.
+
+**Why it matters for your benchmarking:** Touches on human/stakeholder eval, health, Indic/code-mixed.
+
+### 60. [Medium] [Artificial Intelligence Chatbots as a Source of Information on Oral Leukoplakia and Related White Lesions: An Evaluation of Quality and Readability.](https://pubmed.ncbi.nlm.nih.gov/43261648/)
+Xue Wang, Chengxi Li · Oral diseases · 2026  
+Score 30.0 · matched: benchmark, chatbot, evaluation, patient · via PubMed
+
+**Summary:** Oral leukoplakia (OL) is a common oral potentially malignant disorder. To compare the quality, accuracy, transparency, and readability of information from five AI chatbots on OL and related white lesions. Responses were assessed using DISCERN, EQIP, GQS, JAMA, CLEAR, blinded expert ratings of accuracy and completeness against query-specific criteria, and six readability indices.
+
+**Why it matters for your benchmarking:** Touches on benchmark/dataset, health, Indic/code-mixed.
 
